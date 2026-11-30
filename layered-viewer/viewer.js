@@ -1,6 +1,6 @@
 import * as THREE from "three";
 import { GLTFLoader } from "./vendor/GLTFLoader.js";
-import { mountFigureGallery } from "./figure-gallery.js?v=ec768f2b0a79";
+import { mountFigureGallery } from "./figure-gallery.js?v=79a8f742e81b";
 
 const CAMERA_TARGET = new THREE.Vector3(0, -0.05, 0);
 const YAW_AXIS = new THREE.Vector3(0, 1, 0);
@@ -614,6 +614,8 @@ export function mountLayeredViewer(container, options) {
     list.className = "project-metadata__list";
     metadataHost.append(list);
     const projectInfo = manifestData.project || {};
+    appendMetadataField("Title", projectInfo.title);
+    appendMetadataField("Subtitle", projectInfo.subtitle);
     appendMetadataField("Project ID", manifestData.project_id);
     appendMetadataField("Description", projectInfo.description);
     appendMetadataField("Revision", manifestData.revision);
