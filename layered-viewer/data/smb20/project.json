@@ -1,0 +1,273 @@
+{
+  "annotations": {
+    "path": "annotations.json"
+  },
+  "axis_mapping": "x=E-originE, y=Z-originZ, z=-(N-originN)",
+  "crs": {
+    "code": "EPSG:27700",
+    "label": "EPSG:27700 British National Grid",
+    "units": "metres"
+  },
+  "defaults": {
+    "layers": {
+      "annotations": {
+        "visible": true
+      },
+      "cloud": {
+        "opacity": 0.2,
+        "visible": false
+      },
+      "contours": {
+        "opacity": 0.04,
+        "visible": true
+      },
+      "mesh": {
+        "opacity": 0.1,
+        "visible": true
+      },
+      "vectors": {
+        "opacity": 0.98,
+        "visible": false
+      }
+    },
+    "view": "preset1"
+  },
+  "figures": {
+    "path": "figures.json"
+  },
+  "layers": [
+    {
+      "asset": "assets/smb20-layered-mesh.glb",
+      "count": {
+        "triangles": 999998
+      },
+      "default_opacity": 0.1,
+      "default_visibility": true,
+      "kind": "mesh",
+      "layer_id": "mesh",
+      "provenance": {
+        "meshes": 1,
+        "primitives": 4,
+        "textures": 4
+      },
+      "render": {
+        "color": "#7d8d99",
+        "depth_test": true,
+        "depth_write": true,
+        "transparent": false
+      },
+      "sha256": "e677600a6615cde690ed7505d35c1dd6b0018cc1006d6b0783c24411593e72e1",
+      "source": {
+        "path": "D:/EXPORTS/SMB20_whole_lowres_2048.dae",
+        "sha256": "5000d35ed07027cebccf3745f294b0ba4b0ede40bedda2a88abdbf19caf9f7c7"
+      },
+      "title": "Textured mesh",
+      "transform": {}
+    },
+    {
+      "asset": "assets/smb20-layered-cloud.glb",
+      "count": {
+        "points": 1922832
+      },
+      "default_opacity": 0.2,
+      "default_visibility": false,
+      "kind": "points",
+      "layer_id": "cloud",
+      "provenance": {
+        "inspection_padding_metres": 15.0,
+        "source_points": 1957608
+      },
+      "render": {
+        "color": "#a9c9d8",
+        "depth_test": true,
+        "depth_write": false,
+        "size": 0.06,
+        "transparent": true
+      },
+      "sha256": "ecfb94f0665a5a3fef9d04a69e1c88f77d84e29e1f9b81f844472fa199e67031",
+      "source": {
+        "path": "D:/EXPORTS/SMB20_full_thin.las",
+        "sha256": "30fb189f30d1675852931f19fcf98f77007f84e70a8e988ace91632ff6b26baf"
+      },
+      "title": "Dense point cloud",
+      "transform": {}
+    },
+    {
+      "asset": "assets/smb20-layered-contours.glb",
+      "count": {
+        "segments": 381725
+      },
+      "default_opacity": 0.04,
+      "default_visibility": true,
+      "kind": "lines",
+      "layer_id": "contours",
+      "provenance": {
+        "simplify_tolerance_metres": 0.08
+      },
+      "render": {
+        "color": "#00b7ff",
+        "depth_test": false,
+        "depth_write": false,
+        "transparent": true
+      },
+      "sha256": "3fcaf7563ce9e49b6b55ea135292493d4ea09542ecda59e202591d69cd09cda4",
+      "source": {
+        "features": 87434,
+        "path": "//Daisyx/x/share/PhotoscanProjects/SMB20_shapes/full_contour/whole_low_res_with_spire.shp"
+      },
+      "title": "Contour lines",
+      "transform": {}
+    },
+    {
+      "asset": "assets/smb20-layered-vectors.glb",
+      "count": {
+        "segments": 971
+      },
+      "default_opacity": 0.98,
+      "default_visibility": false,
+      "kind": "lines",
+      "layer_id": "vectors",
+      "provenance": {
+        "simplify_tolerance_metres": 0.0
+      },
+      "render": {
+        "color": "#ff9f1c",
+        "depth_test": false,
+        "depth_write": false,
+        "transparent": true
+      },
+      "sha256": "8d2a4f1da88dab829f6cc30564feba59931e4e1257f250fb4ada166b08514f53",
+      "source": {
+        "note": "Seven selected shapefiles",
+        "path": "//Daisyx/x/share/PhotoscanProjects/SMB20_shapes/plan_view"
+      },
+      "title": "Survey vectors",
+      "transform": {}
+    },
+    {
+      "default_visibility": true,
+      "kind": "annotations",
+      "layer_id": "annotations",
+      "render": {
+        "color": "#d96c00"
+      },
+      "title": "Feature annotations",
+      "transform": {}
+    }
+  ],
+  "origin": [
+    368190.0,
+    169325.0,
+    20.0
+  ],
+  "presentation": {
+    "fit_scale": 3.4,
+    "nav_ball_default": false,
+    "poster": "smb20-area-poster.jpg",
+    "rotation": [
+      0.48,
+      -0.55,
+      0.0
+    ]
+  },
+  "project": {
+    "description": "Textured mesh, dense laser points, contours and annotated vectors in one aligned scene.",
+    "source_files": [
+      {
+        "kind": "mesh",
+        "path": "D:/EXPORTS/SMB20_whole_lowres_2048.dae"
+      },
+      {
+        "kind": "cloud",
+        "path": "D:/EXPORTS/SMB20_full_thin.las"
+      },
+      {
+        "kind": "contours",
+        "path": "//Daisyx/x/share/PhotoscanProjects/SMB20_shapes/full_contour/whole_low_res_with_spire.shp"
+      },
+      {
+        "kind": "vectors",
+        "note": "Seven selected shapefiles",
+        "path": "//Daisyx/x/share/PhotoscanProjects/SMB20_shapes/plan_view"
+      }
+    ],
+    "subtitle": "St Marys Bitton archaeological survey",
+    "title": "SMB20"
+  },
+  "project_id": "smb20",
+  "provenance": {
+    "coordinate_system": "EPSG:27700",
+    "export_tool": "stratlib.tools.photogrammetry",
+    "inspection_clip_osgb": [
+      368152.631091,
+      169309.142343,
+      368234.774319,
+      169361.383779
+    ],
+    "origin_osgb": [
+      368190.0,
+      169325.0,
+      20.0
+    ],
+    "source_originals_unmodified": true
+  },
+  "revision": "2026-11-29",
+  "schema_version": "1.0",
+  "views": {
+    "preset1": {
+      "anchor": null,
+      "order": 1,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "title": "Side elevation",
+      "zoom": 1.0
+    },
+    "preset2": {
+      "anchor": null,
+      "order": 2,
+      "rotation": [
+        -1.5707963267948966,
+        0.0,
+        0.0
+      ],
+      "title": "Plan",
+      "zoom": 1.05
+    },
+    "preset3": {
+      "anchor": "boundary-wall",
+      "order": 3,
+      "rotation": [
+        0.7,
+        -0.2,
+        0.0
+      ],
+      "title": "Boundary wall",
+      "zoom": 4.5
+    },
+    "preset4": {
+      "anchor": "tp7",
+      "order": 4,
+      "rotation": [
+        0.78,
+        -0.12,
+        0.0
+      ],
+      "title": "TP7",
+      "zoom": 6.0
+    },
+    "preset5": {
+      "anchor": "graveyard",
+      "order": 5,
+      "rotation": [
+        0.62,
+        -0.72,
+        0.0
+      ],
+      "title": "Graveyard",
+      "zoom": 4.5
+    }
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "coordinate_system": "EPSG:27700",
+  "origin_osgb": [368190.0, 169325.0, 20.0],
+  "annotations": [
+    {
+      "id": "graveyard",
+      "offset": [-148, -42],
+      "label": "Graveyard / 52 paving polygons",
+      "source": "//Daisyx/x/share/PhotoscanProjects/SMB20_shapes/plan_view/TR1 gravestone paving.shp",
+      "features": 52,
+      "osgb": [368173.8013356086, 169329.65770435816, 17.920967549704823],
+      "local": [-16.19866439141333, -2.079032450295177, -4.657704358163755]
+    },
+    {
+      "id": "boundary-wall",
+      "offset": [-142, 34],
+      "label": "Boundary wall base",
+      "source": "//Daisyx/x/share/PhotoscanProjects/SMB20_shapes/plan_view/TR1 wall base.shp",
+      "features": 1,
+      "osgb": [368186.5556215995, 169323.9209223144, 18.079014102384473],
+      "local": [-3.4443784005125053, -1.9209858976155267, 1.079077685601078]
+    },
+    {
+      "id": "threshold",
+      "offset": [24, -58],
+      "label": "Threshold",
+      "source": "//Daisyx/x/share/PhotoscanProjects/SMB20_shapes/plan_view/TR1 threshold.shp",
+      "features": 1,
+      "osgb": [368185.83730245236, 169328.04074569634, 18.202514400311962],
+      "local": [-4.1626975476392545, -1.797485599688038, -3.040745696343947]
+    },
+    {
+      "id": "drains",
+      "offset": [26, 30],
+      "label": "Drain inlets / 17 features",
+      "source": "//Daisyx/x/share/PhotoscanProjects/SMB20_shapes/plan_view/TR1 drain inlets.shp",
+      "features": 17,
+      "osgb": [368211.3036335157, 169324.1088417956, 17.946911845368934],
+      "local": [21.30363351572305, -2.053088154631066, 0.8911582044092938]
+    },
+    {
+      "id": "tp7",
+      "offset": [-168, 70],
+      "label": "TP7 / limits of excavation",
+      "source": "//Daisyx/x/share/PhotoscanProjects/SMB20_shapes/plan_view/TP7 LOE main.shp",
+      "features": 4,
+      "osgb": [368185.0635785094, 169326.7304734584, 16.881834094436318],
+      "local": [-4.936421490623616, -3.118165905563682, -1.7304734583885875]
+    },
+    {
+      "id": "tp6",
+      "offset": [30, 78],
+      "label": "TP6 / limits of excavation",
+      "source": "//Daisyx/x/share/PhotoscanProjects/SMB20_shapes/plan_view/TP6 LOE.shp",
+      "features": 9,
+      "osgb": [368188.963014331, 169326.18423242983, 17.9800512538513],
+      "local": [-1.0369856689940207, -2.0199487461486996, -1.1842324298340827]
+    }
+  ]
+}

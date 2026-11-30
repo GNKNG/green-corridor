@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Layered Viewer</title>
+  <link rel="stylesheet" href="./style.css?v=00b7aedab834">
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "./vendor/three.module.js?v=00b7aedab834"
+      }
+    }
+  </script>
+</head>
+<body>
+  <main class="layered-layout" id="app-layout" hidden>
+    <aside class="layer-panel" aria-label="Layer and view controls">
+      <div class="layer-panel__header">
+        <div class="layer-panel__tabs" role="tablist" aria-label="Sidebar panel">
+          <button id="tab-layers" type="button" role="tab" data-panel-tab="layers" class="is-active" aria-selected="true" aria-controls="panel-layers">Layers</button>
+          <button id="tab-gallery" type="button" role="tab" data-panel-tab="gallery" aria-selected="false" aria-controls="panel-gallery">Gallery <span data-gallery-count>0</span></button>
+          <button id="tab-projects" type="button" role="tab" data-panel-tab="projects" aria-selected="false">Projects</button>
+        </div>
+        <h2 data-panel-title>Scene layers</h2>
+        <p data-panel-description>Toggle independently. Opacity applies to the selected geometry layer.</p>
+      </div>
+
+      <div id="panel-layers" data-panel-content="layers" role="tabpanel" aria-labelledby="tab-layers">
+        <section class="layer-panel__section">
+          <h3>Display layers</h3>
+          <div data-layer-controls></div>
+        </section>
+        <section class="layer-panel__section">
+          <h3>View presets</h3>
+          <div class="preset-grid" data-preset-controls></div>
+          <div id="selection-info" class="selection-info" role="status" hidden>
+            <div class="selection-info__header">
+              <h4 id="selection-title"></h4>
+              <button id="selection-close" class="selection-close" type="button" aria-label="Clear selection">Close</button>
+            </div>
+            <p id="selection-body"></p>
+          </div>
+        </section>
+      </div>
+
+      <div id="panel-gallery" data-panel-content="gallery" role="tabpanel" aria-labelledby="tab-gallery" hidden>
+        <section class="layer-panel__section">
+          <div class="layer-panel__section-header">
+            <h3>Survey figures</h3>
+            <button type="button" data-panel-tab="layers">Close</button>
+          </div>
+          <div class="layer-panel__gallery-grid" aria-label="Survey figure gallery"></div>
+        </section>
+      </div>
+    </aside>
+
+    <section class="viewer-column" aria-label="Interactive layered survey">
+      <div
+        id="viewer"
+        class="object-viewer layered-viewer"
+        data-app-version="00b7aedab834">
+        <header class="page-header">
+          <div>
+            <h1 data-project-title hidden></h1>
+            <p data-project-subtitle hidden></p>
+          </div>
+        </header>
+        <img class="object-viewer__poster" src="" alt="" hidden>
+        <canvas
+          class="object-viewer__canvas"
+          tabindex="0"
+          role="img"
+          aria-label="Interactive layered scene"></canvas>
+        <div class="object-viewer__status" role="status">Loading viewer...</div>
+        <div class="object-viewer__error" role="alert" hidden></div>
+        <div class="layered-viewer__annotations" aria-label="Feature annotations"></div>
+        <section id="viewer-figures" class="layered-viewer__figures" aria-label="Survey figures" hidden>
+          <div class="layered-viewer__figures-header">
+            <div>
+              <span class="layered-viewer__figures-kicker">Survey figures</span>
+              <h2 class="layered-viewer__figure-title"></h2>
+            </div>
+            <div class="layered-viewer__figures-actions">
+              <button type="button" data-action="figures-prev" aria-label="Previous figure">Prev</button>
+              <button type="button" data-action="figures-next" aria-label="Next figure">Next</button>
+              <button type="button" data-action="figures-maximize" aria-pressed="false">Maximize</button>
+              <button type="button" data-action="figures-close" aria-label="Close survey figures">Close</button>
+            </div>
+          </div>
+          <div class="layered-viewer__figure-main">
+            <img class="layered-viewer__figure-image" alt="">
+            <p class="layered-viewer__figure-note"></p>
+          </div>
+        </section>
+        <div class="object-viewer__navball" role="slider" tabindex="0" aria-label="Navigation ball: drag to rotate the scene" aria-valuemin="0" aria-valuemax="360" aria-valuenow="0" hidden>
+          <span class="object-viewer__navball-ring object-viewer__navball-ring--x"></span>
+          <span class="object-viewer__navball-ring object-viewer__navball-ring--y"></span>
+          <span class="object-viewer__navball-ring object-viewer__navball-ring--z"></span>
+          <span class="object-viewer__navball-core"></span>
+          <span class="object-viewer__navball-axis object-viewer__navball-axis--x">X</span>
+          <span class="object-viewer__navball-axis object-viewer__navball-axis--y">Y</span>
+          <span class="object-viewer__navball-axis object-viewer__navball-axis--z">Z</span>
+        </div>
+        <div class="object-viewer__controls">
+          <button type="button" data-action="projects">Projects</button>
+          <button type="button" data-action="nav-ball" aria-pressed="false" disabled>Nav ball</button>
+          <button type="button" data-action="zoom-out" aria-label="Zoom out" disabled>-</button>
+          <button type="button" data-action="zoom-in" aria-label="Zoom in" disabled>+</button>
+          <button type="button" data-action="auto" aria-pressed="false" disabled>Auto-rotate</button>
+          <button type="button" data-action="reset" disabled>Reset</button>
+          <button type="button" data-action="help" aria-label="Show viewer help" aria-haspopup="dialog" disabled>?</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <section class="project-index" id="project-index" aria-label="Project index" hidden>
+    <h1>Layered Viewer</h1>
+    <p class="project-index__intro">Select a project to open its read-only layered scene.</p>
+    <div class="project-index__grid" data-project-cards></div>
+    <p class="project-index__error" data-project-error role="alert" hidden></p>
+  </section>
+
+  <dialog id="viewer-help-dialog" aria-labelledby="viewer-help-title">
+    <h2 id="viewer-help-title">Viewer help</h2>
+    <ul>
+      <li>Right-drag rotates the scene inside the fixed camera and lightbox.</li>
+      <li>Middle-drag pans; wheel or +/- zooms from 0.35x to 20x.</li>
+      <li>Middle double-click recenters on the picked surface.</li>
+      <li>Left-click selects a visible layer.</li>
+      <li>N toggles the nav ball; its centre rotates freely and coloured rings lock axes.</li>
+      <li>Keys 1-5 toggle the first five display layers.</li>
+      <li>Gallery cards open a curated figure inset with previous, next, maximize and close controls.</li>
+    </ul>
+    <button type="button" data-action="help-close">Close</button>
+  </dialog>
+
+  <script type="module" src="./app.js?v=00b7aedab834"></script>
+</body>
+</html>

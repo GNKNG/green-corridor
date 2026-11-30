@@ -1,0 +1,26 @@
+[
+  {
+    "id": "interior-dem",
+    "title": "Interior + exterior ground-level DEM",
+    "note": "Elevation-coloured survey of the church interior and surrounding ground levels.",
+    "image": "smb20-interior-dem.jpg",
+    "source": "D:/Pictures/interior_DEM.pdf",
+    "source_page": 1
+  },
+  {
+    "id": "whole-dem",
+    "title": "Whole-area DEM",
+    "note": "Whole-area elevation surface with colour ramp and scale.",
+    "image": "smb20-whole-dem.jpg",
+    "source": "D:/Pictures/DEM_whole.pdf",
+    "source_page": 1
+  },
+  {
+    "id": "georef-production",
+    "title": "Georeferencing production table",
+    "note": "Production table for extents, coordinates, source/target control, distance and slope.",
+    "image": "smb20-georef-production.png",
+    "source": "D:/Pictures/SMB20-PRODUCTION.pdf",
+    "source_page": 1
+  }
+]

@@ -1,0 +1,18 @@
+[
+  {
+    "id": "ridge-plan",
+    "title": "Ridge plan sketch",
+    "note": "Plan-view sample distribution used as the lead gallery item.",
+    "image": "ridge-plan.png",
+    "source": "generated/ridge-plan.svg",
+    "source_page": 1
+  },
+  {
+    "id": "ridge-profile",
+    "title": "Ridge profile sketch",
+    "note": "Cross-section profile with the sample horizon.",
+    "image": "ridge-profile.png",
+    "source": "generated/ridge-profile.svg",
+    "source_page": 1
+  }
+]

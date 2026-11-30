@@ -1,0 +1,17 @@
+{
+  "projects": [
+    {
+      "id": "smb20",
+      "path": "data/smb20/project.json",
+      "summary": "St Marys Bitton archaeological survey",
+      "title": "SMB20"
+    },
+    {
+      "id": "synthetic",
+      "path": "data/synthetic/project.json",
+      "summary": "Synthetic two-project fixture",
+      "title": "Test Ridge Survey"
+    }
+  ],
+  "schema_version": "1.0"
+}

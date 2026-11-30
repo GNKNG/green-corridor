@@ -1,0 +1,187 @@
+{
+  "annotations": {
+    "path": "annotations.json"
+  },
+  "axis_mapping": "local metres, y-up",
+  "crs": {
+    "code": "LOCAL-METRES",
+    "label": "Local metric test frame",
+    "units": "metres"
+  },
+  "defaults": {
+    "layers": {
+      "annotations": {
+        "visible": false
+      },
+      "samples": {
+        "opacity": 0.6,
+        "visible": true
+      },
+      "surface": {
+        "opacity": 0.9,
+        "visible": true
+      },
+      "trace": {
+        "opacity": 1.0,
+        "visible": false
+      }
+    },
+    "view": "overview"
+  },
+  "figures": {
+    "path": "figures.json"
+  },
+  "layers": [
+    {
+      "asset": "assets/ridge-surface.glb",
+      "count": {
+        "triangles": 2
+      },
+      "default_opacity": 0.9,
+      "default_visibility": true,
+      "kind": "mesh",
+      "layer_id": "surface",
+      "provenance": {
+        "generated": true
+      },
+      "render": {
+        "color": "#5f8fa8",
+        "depth_test": true,
+        "depth_write": true,
+        "transparent": false
+      },
+      "sha256": "a74e20aa82e89cd86125a785d924a233f35d22cad9634d04e31d729e34c93d46",
+      "source": {
+        "path": "generated/ridge-surface.glb"
+      },
+      "title": "Ridge surface",
+      "transform": {}
+    },
+    {
+      "asset": "assets/ridge-samples.glb",
+      "count": {
+        "points": 5
+      },
+      "default_opacity": 0.6,
+      "default_visibility": true,
+      "kind": "points",
+      "layer_id": "samples",
+      "provenance": {
+        "generated": true
+      },
+      "render": {
+        "color": "#d98a3d",
+        "depth_test": true,
+        "depth_write": false,
+        "size": 0.09,
+        "transparent": true
+      },
+      "sha256": "b19cc60e88912999579e0d232d567c54950f28c96b9304e0aa43a6711df65118",
+      "source": {
+        "path": "generated/ridge-samples.glb"
+      },
+      "title": "Trial samples",
+      "transform": {}
+    },
+    {
+      "asset": "assets/ridge-trace.glb",
+      "count": {
+        "segments": 2
+      },
+      "default_opacity": 1.0,
+      "default_visibility": false,
+      "kind": "lines",
+      "layer_id": "trace",
+      "provenance": {
+        "generated": true
+      },
+      "render": {
+        "color": "#7a4fa8",
+        "depth_test": false,
+        "depth_write": false,
+        "transparent": true
+      },
+      "sha256": "d15188b7259950b7c3e744d09fdc20bd3919717622a4b406c6780c65e6916d0d",
+      "source": {
+        "path": "generated/ridge-trace.glb"
+      },
+      "title": "Survey trace",
+      "transform": {}
+    },
+    {
+      "default_visibility": false,
+      "kind": "annotations",
+      "layer_id": "annotations",
+      "render": {
+        "color": "#d96c00"
+      },
+      "title": "Feature notes",
+      "transform": {}
+    }
+  ],
+  "origin": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "presentation": {
+    "fit_scale": 2.5,
+    "nav_ball_default": false,
+    "poster": null,
+    "rotation": [
+      0.2,
+      -0.3,
+      0.0
+    ]
+  },
+  "project": {
+    "description": "Small generated scene used to prove that the app shell is data-driven.",
+    "source_files": [
+      {
+        "kind": "surface",
+        "path": "generated/ridge-surface.glb"
+      },
+      {
+        "kind": "samples",
+        "path": "generated/ridge-samples.glb"
+      },
+      {
+        "kind": "trace",
+        "path": "generated/ridge-trace.glb"
+      }
+    ],
+    "subtitle": "Synthetic two-project fixture",
+    "title": "Test Ridge Survey"
+  },
+  "project_id": "synthetic",
+  "provenance": {
+    "generated": true,
+    "purpose": "generic app-shell verification"
+  },
+  "revision": "fixture-1",
+  "schema_version": "1.0",
+  "views": {
+    "overview": {
+      "anchor": null,
+      "order": 1,
+      "rotation": [
+        0.2,
+        -0.3,
+        0.0
+      ],
+      "title": "Oblique overview",
+      "zoom": 1.2
+    },
+    "section": {
+      "anchor": "ridge-note",
+      "order": 2,
+      "rotation": [
+        -1.2,
+        0.0,
+        0.0
+      ],
+      "title": "Cross-section",
+      "zoom": 2.0
+    }
+  }
+}
