@@ -1,0 +1,101 @@
+[
+  {
+    "id": "axe-overview",
+    "title": "Quartzite Axe - Overview",
+    "note": "Textured overview render from the final canonical PhotoScan derivative.",
+    "image": "figures/axe-overview.jpg",
+    "source": "generated from D:\\DOCUMENTS\\PYTHON_STUFF\\arcstrat\\stratlib\\tools\\layered_viewer\\fixtures\\axe\\assets\\axe-textured.glb",
+    "source_page": null,
+    "source_sha256": "9b92e3fe4fd48288023748c57853a47d9b00e868030dec69fe6da16831e127c0",
+    "source_dimensions": [
+      1400,
+      1000
+    ],
+    "output_dimensions": [
+      1400,
+      1000
+    ],
+    "output_sha256": "0ac528f8711abde51a1427eef415d1de6fe4487530027b23232eff9e4de0dad3",
+    "source_render": "axe-overview.png",
+    "generation": {
+      "renderer": "PyVista/VTK offscreen technical render",
+      "camera_direction_local": [
+        1.2,
+        0.9,
+        1.4
+      ],
+      "source_assets": [
+        {
+          "path": "D:\\DOCUMENTS\\PYTHON_STUFF\\arcstrat\\stratlib\\tools\\layered_viewer\\fixtures\\axe\\assets\\axe-textured.glb",
+          "sha256": "fa9c3c4d91f17ec40a7376e078d894e424ca09c601a00ef54cf7dc3dd4807ba1"
+        }
+      ]
+    }
+  },
+  {
+    "id": "axe-profile",
+    "title": "Quartzite Axe - Profile",
+    "note": "Textured profile render from the final canonical PhotoScan derivative.",
+    "image": "figures/axe-profile.jpg",
+    "source": "generated from D:\\DOCUMENTS\\PYTHON_STUFF\\arcstrat\\stratlib\\tools\\layered_viewer\\fixtures\\axe\\assets\\axe-textured.glb",
+    "source_page": null,
+    "source_sha256": "900c355609f341275fdf7a7c2dfcaac2a1e38777e3dc93aa644e93de2dd7f6f9",
+    "source_dimensions": [
+      1400,
+      1000
+    ],
+    "output_dimensions": [
+      1400,
+      1000
+    ],
+    "output_sha256": "7fe4d717e2db134bd23e63d8a5ad26f53a4380e7d6d78fbd6c77463975896645",
+    "source_render": "axe-profile.png",
+    "generation": {
+      "renderer": "PyVista/VTK offscreen technical render",
+      "camera_direction_local": [
+        1.8,
+        0.35,
+        0.25
+      ],
+      "source_assets": [
+        {
+          "path": "D:\\DOCUMENTS\\PYTHON_STUFF\\arcstrat\\stratlib\\tools\\layered_viewer\\fixtures\\axe\\assets\\axe-textured.glb",
+          "sha256": "fa9c3c4d91f17ec40a7376e078d894e424ca09c601a00ef54cf7dc3dd4807ba1"
+        }
+      ]
+    }
+  },
+  {
+    "id": "axe-reverse",
+    "title": "Quartzite Axe - Reverse",
+    "note": "Textured reverse render from the final canonical PhotoScan derivative.",
+    "image": "figures/axe-reverse.jpg",
+    "source": "generated from D:\\DOCUMENTS\\PYTHON_STUFF\\arcstrat\\stratlib\\tools\\layered_viewer\\fixtures\\axe\\assets\\axe-textured.glb",
+    "source_page": null,
+    "source_sha256": "4261816b04ff6db09b22f0051371e7f4f793906dc3e65bc983e04f3c22ef6493",
+    "source_dimensions": [
+      1400,
+      1000
+    ],
+    "output_dimensions": [
+      1400,
+      1000
+    ],
+    "output_sha256": "bea0be6dae15552ca4fcf387fd40050291a9833a40ec76399ab55e81469329b6",
+    "source_render": "axe-reverse.png",
+    "generation": {
+      "renderer": "PyVista/VTK offscreen technical render",
+      "camera_direction_local": [
+        -1.2,
+        0.8,
+        -1.4
+      ],
+      "source_assets": [
+        {
+          "path": "D:\\DOCUMENTS\\PYTHON_STUFF\\arcstrat\\stratlib\\tools\\layered_viewer\\fixtures\\axe\\assets\\axe-textured.glb",
+          "sha256": "fa9c3c4d91f17ec40a7376e078d894e424ca09c601a00ef54cf7dc3dd4807ba1"
+        }
+      ]
+    }
+  }
+]

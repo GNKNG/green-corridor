@@ -1,0 +1,153 @@
+{
+  "annotations": {
+    "path": "annotations.json"
+  },
+  "axis_mapping": "source x,y,z -> viewer x,z,-y; centred on source bounds",
+  "crs": {
+    "code": "LOCAL-METRES",
+    "label": "Metashape local coordinates (metres)",
+    "units": "metres"
+  },
+  "defaults": {
+    "layers": {
+      "annotations": {
+        "visible": true
+      },
+      "mesh": {
+        "opacity": 1.0,
+        "visible": true
+      }
+    },
+    "view": "overview"
+  },
+  "figures": {
+    "path": "figures.json"
+  },
+  "layers": [
+    {
+      "asset": "assets/axe-textured.glb",
+      "count": {
+        "triangles": 400000
+      },
+      "default_opacity": 1.0,
+      "default_visibility": true,
+      "kind": "mesh",
+      "layer_id": "mesh",
+      "provenance": {
+        "materials": 6,
+        "mixed_material_triangles_before_majority": 0,
+        "output_triangles": 400000,
+        "output_vertices": 228438,
+        "source_triangles": 6330100,
+        "source_vertices": 3165052,
+        "texture_policy": "Source textures embedded as deterministic JPEG, max 2048px, quality 90; per-face UVs and texture pages preserved.",
+        "textures": 6
+      },
+      "render": {
+        "color": "#7d8d99",
+        "depth_test": true,
+        "depth_write": true,
+        "transparent": false
+      },
+      "sha256": "fa9c3c4d91f17ec40a7376e078d894e424ca09c601a00ef54cf7dc3dd4807ba1",
+      "source": {
+        "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\AXE_NEW.files\\28\\0\\model.1\\model.zip",
+        "sha256": "a24739312d47e898ee3046a93c16a1ab4274c3ecaa078cc6a739e90709133dc8"
+      },
+      "title": "Quartzite Axe",
+      "transform": {}
+    },
+    {
+      "default_visibility": true,
+      "kind": "annotations",
+      "layer_id": "annotations",
+      "render": {
+        "color": "#d96c00"
+      },
+      "title": "Feature annotations",
+      "transform": {}
+    }
+  ],
+  "origin": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "presentation": {
+    "fit_scale": 3.2,
+    "mode": "object",
+    "nav_ball_default": false,
+    "poster": "figures/axe-overview.jpg",
+    "rotation": [
+      0.35,
+      -0.55,
+      0.0
+    ]
+  },
+  "project": {
+    "description": "Textured photogrammetric quartzite axe model from the active AXE_NEW PhotoScan chunk.",
+    "source_files": [
+      {
+        "kind": "photoscan-model",
+        "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\AXE_NEW.files\\28\\0\\model.1\\model.zip"
+      },
+      {
+        "kind": "photoscan-project",
+        "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\AXE_NEW.files\\project.zip"
+      },
+      {
+        "kind": "photoscan-chunk",
+        "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\AXE_NEW.files\\28\\chunk.zip"
+      }
+    ],
+    "subtitle": "Canonical PhotoScan model / AXE_NEW active chunk 28",
+    "title": "Quartzite Axe"
+  },
+  "project_id": "axe",
+  "provenance": {
+    "coordinate_system": "Local Coordinates (m)",
+    "embedded_textures": 6,
+    "evidence": "provenance.json",
+    "output_triangles": 400000,
+    "source_model": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\AXE_NEW.files\\28\\0\\model.1\\model.zip",
+    "source_project": "PhotoScan",
+    "source_triangles": 6330100
+  },
+  "revision": "2026-11-30-canonical-1",
+  "schema_version": "1.0",
+  "views": {
+    "overview": {
+      "anchor": "model",
+      "order": 1,
+      "rotation": [
+        0.35,
+        -0.55,
+        0.0
+      ],
+      "title": "Overview",
+      "zoom": 1.1
+    },
+    "profile": {
+      "anchor": "model",
+      "order": 2,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "title": "Profile",
+      "zoom": 1.15
+    },
+    "reverse": {
+      "anchor": "model",
+      "order": 3,
+      "rotation": [
+        0.35,
+        2.65,
+        0.0
+      ],
+      "title": "Reverse",
+      "zoom": 1.15
+    }
+  }
+}

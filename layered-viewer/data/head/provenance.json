@@ -1,0 +1,257 @@
+{
+  "schema_version": "1.0",
+  "project_id": "head",
+  "coordinate_frame": {
+    "source_reference": "Local Coordinates (m)",
+    "source_bounds": {
+      "min": [
+        -0.998945415019989,
+        -1.0189825296401978,
+        -7.8294677734375
+      ],
+      "max": [
+        1.4522948265075684,
+        0.910000205039978,
+        -5.479902267456055
+      ]
+    },
+    "output_bounds": {
+      "min": [
+        -1.2255734205245972,
+        -1.1747255325317383,
+        -0.9646521210670471
+      ],
+      "max": [
+        1.225693702697754,
+        1.1747782230377197,
+        0.9644537568092346
+      ]
+    },
+    "axis_mapping": "source x,y,z -> viewer x,z,-y; centred on source bounds",
+    "units": "metres",
+    "origin_local": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "software": {
+    "numpy": "2.2.6",
+    "pyvista": "0.47.1",
+    "vtk": "9.6.2",
+    "pillow": "12.1.1"
+  },
+  "builders": [
+    {
+      "path": "D:\\DOCUMENTS\\PYTHON_STUFF\\arcstrat\\stratlib\\scripts\\build_photoscan_artifact_projects.py",
+      "sha256": "38df58b3e259cce4850fb4d3672db9bb7ad623d222751cf04df0fbd234d8b731"
+    }
+  ],
+  "build_inputs": [
+    {
+      "path": "C:\\Users\\trowe\\AppData\\Local\\Temp\\opencode\\project-audit-2026-11-28\\photoscan-artifact-build.json",
+      "sha256": "0ff5cde75c6913aa015b883db081fa59f003f157c47ba5fa379ba0ce644930f5"
+    },
+    {
+      "path": "C:\\Users\\trowe\\AppData\\Local\\Temp\\opencode\\project-audit-2026-11-28\\photoscan-artifact-renders\\render-evidence.json",
+      "sha256": "8436be1a8b829df8f877368daab2c19158be49acd90a39967f2f81fbe4d5be14"
+    }
+  ],
+  "source": {
+    "model": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\headII.files\\3\\0\\model.1\\model.zip",
+    "model_sha256": "7183c1ef716608dd86e9d8d8b9a3bc9f0e15f4deb29c45fefaf81bb4dd5debcf",
+    "project": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\headII.files\\project.zip",
+    "project_sha256": "30f2a85efb346218cd6e8465fc0ad2bb7d807825c32e10ac6941d5450bfd5b99",
+    "chunk": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\headII.files\\3\\chunk.zip",
+    "chunk_sha256": "fd1e476acd8d5a0e9e5dbdf25c9fe31fb1a59d4902a30c863019365a6d0c13d7",
+    "mesh_sha256": "d75db36b2e1a653a204145a40c24f9edfef890162786f7fd5b6e9af47325d6a7",
+    "model_doc": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<model version=\"1.2.0\">\n  <mesh path=\"mesh.ply\">\n    <faceCount>8984422</faceCount>\n    <vertexCount>4492293</vertexCount>\n    <hasVertexColors>false</hasVertexColors>\n    <hasVertexConfidence>false</hasVertexConfidence>\n    <hasUV>true</hasUV>\n  </mesh>\n  <texture path=\"texture_0.tif\"/>\n  <texture path=\"texture_1.tif\" id=\"1\"/>\n  <texture path=\"texture_2.tif\" id=\"2\"/>\n  <texture path=\"texture_3.tif\" id=\"3\"/>\n  <params>\n    <dataType>uint8</dataType>\n    <bands>\n      <band label=\"Red\"/>\n      <band label=\"Green\"/>\n      <band label=\"Blue\"/>\n    </bands>\n    <color>#ff8080b0</color>\n  </params>\n  <meta>\n    <property name=\"BuildDepthMaps/downscale\" value=\"1\"/>\n    <property name=\"BuildDepthMaps/duration\" value=\"4789.025\"/>\n    <property name=\"BuildDepthMaps/filter_mode\" value=\"3\"/>\n    <property name=\"BuildDepthMaps/max_neighbors\" value=\"-1\"/>\n    <property name=\"BuildDepthMaps/max_workgroup_size\" value=\"100\"/>\n    <property name=\"BuildDepthMaps/ram_used\" value=\"15442776064\"/>\n    <property name=\"BuildDepthMaps/reuse_depth\" value=\"false\"/>\n    <property name=\"BuildDepthMaps/subdivide_task\" value=\"true\"/>\n    <property name=\"BuildDepthMaps/workitem_size_cameras\" value=\"20\"/>\n    <property name=\"BuildModel/duration\" value=\"2384.439\"/>\n    <property name=\"BuildModel/face_count\" value=\"3\"/>\n    <property name=\"BuildModel/face_count_custom\" value=\"200000\"/>\n    <property name=\"BuildModel/interpolation\" value=\"1\"/>\n    <property name=\"BuildModel/keep_depth\" value=\"true\"/>\n    <property name=\"BuildModel/max_workgroup_size\" value=\"100\"/>\n    <property name=\"BuildModel/ram_used\" value=\"24983842816\"/>\n    <property name=\"BuildModel/resolution\" value=\"0.000670318675350499\"/>\n    <property name=\"BuildModel/source_data\" value=\"1\"/>\n    <property name=\"BuildModel/subdivide_task\" value=\"true\"/>\n    <property name=\"BuildModel/surface_type\" value=\"0\"/>\n    <property name=\"BuildModel/trimming_radius\" value=\"10\"/>\n    <property name=\"BuildModel/vertex_colors\" value=\"false\"/>\n    <property name=\"BuildModel/vertex_confidence\" value=\"true\"/>\n    <property name=\"BuildModel/volumetric_masks\" value=\"false\"/>\n    <property name=\"BuildModel/workitem_size_cameras\" value=\"20\"/>\n    <property name=\"BuildTexture/blending_mode\" value=\"3\"/>\n    <property name=\"BuildTexture/cameras\" value=\"\"/>\n    <property name=\"BuildTexture/duration\" value=\"3784.893\"/>\n    <property name=\"BuildTexture/fill_holes\" value=\"true\"/>\n    <property name=\"BuildTexture/ghosting_filter\" value=\"true\"/>\n    <property name=\"BuildTexture/ram_used\" value=\"12832755712\"/>\n    <property name=\"BuildTexture/source_model\" value=\"4294967295\"/>\n    <property name=\"BuildTexture/texture_size\" value=\"4096\"/>\n    <property name=\"BuildTexture/transfer_texture\" value=\"false\"/>\n    <property name=\"BuildUV/camera\" value=\"4294967295\"/>\n    <property name=\"BuildUV/duration\" value=\"414.268\"/>\n    <property name=\"BuildUV/mapping_mode\" value=\"1\"/>\n    <property name=\"BuildUV/page_count\" value=\"4\"/>\n    <property name=\"BuildUV/ram_used\" value=\"3901599744\"/>\n    <property name=\"BuildUV/texture_size\" value=\"4096\"/>\n    <property name=\"Info/LastSavedDateTime\" value=\"2021:05:09 17:14:06\"/>\n    <property name=\"Info/LastSavedSoftwareVersion\" value=\"1.7.1.11797\"/>\n    <property name=\"Info/OriginalDateTime\" value=\"2021:05:09 14:19:38\"/>\n    <property name=\"Info/OriginalSoftwareVersion\" value=\"1.7.1.11797\"/>\n  </meta>\n</model>\n"
+  },
+  "mesh": {
+    "source_triangles": 8984422,
+    "source_vertices": 4492293,
+    "source_unique_uv_vertices": 4529766,
+    "output_triangles": 399999,
+    "output_vertices": 237466,
+    "output_uv_vertices": 237466,
+    "output": "D:\\DOCUMENTS\\PYTHON_STUFF\\arcstrat\\stratlib\\tools\\layered_viewer\\fixtures\\head\\assets\\head-textured.glb",
+    "output_sha256": "208c6c5edbf1ee7acfbe0283307b4f21ead82a88417655007cfa68b0e21b7f22",
+    "output_bytes": 16176936,
+    "materials": 4,
+    "textures": [
+      {
+        "source_name": "texture_0.tif",
+        "source_bytes": 82177941,
+        "source_sha256": "271818828048b81d8949aeb45d50f754b3a82621660766efcf8d007739fcfd0a",
+        "source_dimensions": [
+          4096,
+          4096
+        ],
+        "output_dimensions": [
+          2048,
+          2048
+        ],
+        "embedded_bytes": 980623,
+        "embedded_sha256": "54b246876f08d42ff0a82f716abfd606082179071cf474425e17bcebde2d5adb",
+        "max_dimension": 2048,
+        "jpeg_quality": 90
+      },
+      {
+        "source_name": "texture_1.tif",
+        "source_bytes": 81539253,
+        "source_sha256": "cc4aef4f41a66295ad2c211d2a62c190136538b681097df9e6fc5538e74b9ac1",
+        "source_dimensions": [
+          4096,
+          4096
+        ],
+        "output_dimensions": [
+          2048,
+          2048
+        ],
+        "embedded_bytes": 949023,
+        "embedded_sha256": "547bcd5b38ea2b7148768a6e0dd9407266cb9b9af509afea2fd5210d18792c4f",
+        "max_dimension": 2048,
+        "jpeg_quality": 90
+      },
+      {
+        "source_name": "texture_2.tif",
+        "source_bytes": 79979631,
+        "source_sha256": "d4674a70e7c856881b1518ea984b09d3cca2029f5c0eddd3fc0a2654fb6defea",
+        "source_dimensions": [
+          4096,
+          4096
+        ],
+        "output_dimensions": [
+          2048,
+          2048
+        ],
+        "embedded_bytes": 992129,
+        "embedded_sha256": "03c654102377c6b303436a798f71ab383dd55eef64cf10bae8fcd980a0d27c24",
+        "max_dimension": 2048,
+        "jpeg_quality": 90
+      },
+      {
+        "source_name": "texture_3.tif",
+        "source_bytes": 77510388,
+        "source_sha256": "b2741bc159b7f9033e4d1825620654a16ca1ccd294fb9d43f5155391eb5de196",
+        "source_dimensions": [
+          4096,
+          4096
+        ],
+        "output_dimensions": [
+          2048,
+          2048
+        ],
+        "embedded_bytes": 853032,
+        "embedded_sha256": "e149e6190f7db1a88da49828d863de98b968076f18ff938908cf514cc008988d",
+        "max_dimension": 2048,
+        "jpeg_quality": 90
+      }
+    ],
+    "mixed_material_triangles_before_majority": 0,
+    "decimation_algorithm": "VTK vtkQuadricDecimation with TCoords attribute error metric",
+    "material_assignment": "Rounded point texture-page ID followed by per-triangle majority; mixed-boundary count recorded",
+    "texture_policy": "Source textures embedded as deterministic JPEG, max 2048px, quality 90; per-face UVs and texture pages preserved."
+  },
+  "figures": [
+    {
+      "id": "head-overview",
+      "title": "Head - Overview",
+      "note": "Textured overview render from the final canonical PhotoScan derivative.",
+      "image": "figures/head-overview.jpg",
+      "source": "generated from D:\\DOCUMENTS\\PYTHON_STUFF\\arcstrat\\stratlib\\tools\\layered_viewer\\fixtures\\head\\assets\\head-textured.glb",
+      "source_page": null,
+      "source_sha256": "2cdd93ceb651b29aefa0d0325fdc4db3b709ee9f0019207a9855583caddb6aad",
+      "source_dimensions": [
+        1400,
+        1000
+      ],
+      "output_dimensions": [
+        1400,
+        1000
+      ],
+      "output_sha256": "93641709aa07fa3b16f4c3028c9f85c5b8c87530d6b19b0341bf06454f18323d",
+      "source_render": "head-overview.png",
+      "generation": {
+        "renderer": "PyVista/VTK offscreen technical render",
+        "camera_direction_local": [
+          1.2,
+          0.9,
+          1.4
+        ],
+        "source_assets": [
+          {
+            "path": "D:\\DOCUMENTS\\PYTHON_STUFF\\arcstrat\\stratlib\\tools\\layered_viewer\\fixtures\\head\\assets\\head-textured.glb",
+            "sha256": "208c6c5edbf1ee7acfbe0283307b4f21ead82a88417655007cfa68b0e21b7f22"
+          }
+        ]
+      }
+    },
+    {
+      "id": "head-profile",
+      "title": "Head - Profile",
+      "note": "Textured profile render from the final canonical PhotoScan derivative.",
+      "image": "figures/head-profile.jpg",
+      "source": "generated from D:\\DOCUMENTS\\PYTHON_STUFF\\arcstrat\\stratlib\\tools\\layered_viewer\\fixtures\\head\\assets\\head-textured.glb",
+      "source_page": null,
+      "source_sha256": "15dd01e933754c77cf3c1ebf53a43621a2b51081b2dc871348415b61d4277515",
+      "source_dimensions": [
+        1400,
+        1000
+      ],
+      "output_dimensions": [
+        1400,
+        1000
+      ],
+      "output_sha256": "1ae0c587a86171300eec9450642627cf6c9f5cbca87e88950560920d301f5e04",
+      "source_render": "head-profile.png",
+      "generation": {
+        "renderer": "PyVista/VTK offscreen technical render",
+        "camera_direction_local": [
+          1.8,
+          0.35,
+          0.25
+        ],
+        "source_assets": [
+          {
+            "path": "D:\\DOCUMENTS\\PYTHON_STUFF\\arcstrat\\stratlib\\tools\\layered_viewer\\fixtures\\head\\assets\\head-textured.glb",
+            "sha256": "208c6c5edbf1ee7acfbe0283307b4f21ead82a88417655007cfa68b0e21b7f22"
+          }
+        ]
+      }
+    },
+    {
+      "id": "head-reverse",
+      "title": "Head - Reverse",
+      "note": "Textured reverse render from the final canonical PhotoScan derivative.",
+      "image": "figures/head-reverse.jpg",
+      "source": "generated from D:\\DOCUMENTS\\PYTHON_STUFF\\arcstrat\\stratlib\\tools\\layered_viewer\\fixtures\\head\\assets\\head-textured.glb",
+      "source_page": null,
+      "source_sha256": "20415b6ed2db3686043e9224f837323e323eca058ce24bc258c12305181f8f48",
+      "source_dimensions": [
+        1400,
+        1000
+      ],
+      "output_dimensions": [
+        1400,
+        1000
+      ],
+      "output_sha256": "85fb714aa5e78e16ac307572fd0b2931797abd2f16e20caf21f1667a66cdb174",
+      "source_render": "head-reverse.png",
+      "generation": {
+        "renderer": "PyVista/VTK offscreen technical render",
+        "camera_direction_local": [
+          -1.2,
+          0.8,
+          -1.4
+        ],
+        "source_assets": [
+          {
+            "path": "D:\\DOCUMENTS\\PYTHON_STUFF\\arcstrat\\stratlib\\tools\\layered_viewer\\fixtures\\head\\assets\\head-textured.glb",
+            "sha256": "208c6c5edbf1ee7acfbe0283307b4f21ead82a88417655007cfa68b0e21b7f22"
+          }
+        ]
+      }
+    }
+  ]
+}

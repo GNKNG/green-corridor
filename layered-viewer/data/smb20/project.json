@@ -17,13 +17,61 @@
         "opacity": 0.2,
         "visible": false
       },
+      "context-outlines": {
+        "opacity": 0.9,
+        "visible": false
+      },
+      "context-polygons": {
+        "opacity": 0.28,
+        "visible": false
+      },
       "contours": {
         "opacity": 0.04,
         "visible": true
       },
+      "hachures": {
+        "opacity": 0.85,
+        "visible": false
+      },
       "mesh": {
         "opacity": 0.1,
         "visible": true
+      },
+      "site-outline": {
+        "opacity": 0.45,
+        "visible": false
+      },
+      "spit-outlines": {
+        "opacity": 0.72,
+        "visible": false
+      },
+      "tp1-north-west": {
+        "opacity": 0.88,
+        "visible": false
+      },
+      "tp1-south-east": {
+        "opacity": 0.88,
+        "visible": false
+      },
+      "tp6-foundations": {
+        "opacity": 0.9,
+        "visible": false
+      },
+      "tp7-7-20-surface": {
+        "opacity": 0.9,
+        "visible": false
+      },
+      "tp7-7-24-surface": {
+        "opacity": 0.9,
+        "visible": false
+      },
+      "tp7-contours": {
+        "opacity": 0.55,
+        "visible": false
+      },
+      "tp7-full": {
+        "opacity": 0.22,
+        "visible": false
       },
       "vectors": {
         "opacity": 0.98,
@@ -153,6 +201,390 @@
       },
       "title": "Feature annotations",
       "transform": {}
+    },
+    {
+      "asset": "assets/tp7-full-textured.glb",
+      "count": {
+        "triangles": 300000
+      },
+      "default_opacity": 0.22,
+      "default_visibility": false,
+      "kind": "mesh",
+      "layer_id": "tp7-full",
+      "provenance": {
+        "decimated": true,
+        "materials": 4,
+        "mixed_material_triangles_before_majority": 0,
+        "output_triangles": 300000,
+        "source_triangles": 5000000,
+        "source_vertices": 15000000,
+        "texture_policy": "Source textures embedded as deterministic JPEG, max 2048px, quality 90; UV/material seams preserved.",
+        "textures": 4,
+        "uv_vertices": 297913
+      },
+      "render": {
+        "color": "#5c7a94",
+        "depth_test": true,
+        "depth_write": true,
+        "transparent": true
+      },
+      "sha256": "4bacb6bc4e5ec74946b93b29a7533e72673af22b8803540dfddb07e842cfdeef",
+      "source": {
+        "path": "D:\\EXPORTS\\tp7_whole.obj",
+        "sha256": "f0975ae1e9ba2c7e2ada3f9b7e696faa119cd08cbd5fe3d3a4ad7eb84a8a184f"
+      },
+      "title": "TP7 full mesh",
+      "transform": {}
+    },
+    {
+      "asset": "assets/tp7-7-20-surface-textured.glb",
+      "count": {
+        "triangles": 250000
+      },
+      "default_opacity": 0.9,
+      "default_visibility": false,
+      "kind": "mesh",
+      "layer_id": "tp7-7-20-surface",
+      "provenance": {
+        "decimated": true,
+        "materials": 6,
+        "mixed_material_triangles_before_majority": 0,
+        "output_triangles": 250000,
+        "source_triangles": 405022,
+        "source_vertices": 203768,
+        "texture_policy": "Source textures embedded as deterministic JPEG, max 2048px, quality 90; UV/material seams preserved.",
+        "textures": 6,
+        "uv_vertices": 128876
+      },
+      "render": {
+        "color": "#f2731f",
+        "depth_test": true,
+        "depth_write": true,
+        "transparent": true
+      },
+      "sha256": "a4ccfb59ef53c70edf384e3b4f240c0b5b5c8c7e111228b039bc484636ac0a7f",
+      "source": {
+        "path": "D:\\EXPORTS\\SMB20_TP7_7_20_surface.dae",
+        "sha256": "5f2db0fe3bfa19e5dcdd0d344cf7482cad84dd7f73d3dde841c1e42d46490e2c"
+      },
+      "title": "Context 7_20 surface",
+      "transform": {}
+    },
+    {
+      "asset": "assets/tp7-7-24-surface-textured.glb",
+      "count": {
+        "triangles": 299998
+      },
+      "default_opacity": 0.9,
+      "default_visibility": false,
+      "kind": "mesh",
+      "layer_id": "tp7-7-24-surface",
+      "provenance": {
+        "decimated": true,
+        "materials": 8,
+        "mixed_material_triangles_before_majority": 0,
+        "output_triangles": 299998,
+        "source_triangles": 533744,
+        "source_vertices": 268428,
+        "texture_policy": "Source textures embedded as deterministic JPEG, max 2048px, quality 90; UV/material seams preserved.",
+        "textures": 8,
+        "uv_vertices": 156525
+      },
+      "render": {
+        "color": "#0da6d9",
+        "depth_test": true,
+        "depth_write": true,
+        "transparent": true
+      },
+      "sha256": "1057ff1fbbf87a6b7ef8ea104bebd3aa03c2ef4278affed8dbdb3d8c527b6933",
+      "source": {
+        "path": "D:\\EXPORTS\\SMB20_TP7_7_24_surface.dae",
+        "sha256": "c60b8e64145dab949d4c5609e231b586769fbbf210d94d3700776986b5160171"
+      },
+      "title": "Context 7_24 surface",
+      "transform": {}
+    },
+    {
+      "asset": "assets/context-polygons.glb",
+      "count": {
+        "triangles": 2049
+      },
+      "default_opacity": 0.28,
+      "default_visibility": false,
+      "kind": "mesh",
+      "layer_id": "context-polygons",
+      "provenance": {
+        "output_triangles": 2049,
+        "source_crs": "EPSG:7405",
+        "source_features": 564,
+        "source_shapefiles": 9,
+        "triangulation": "Shapely Delaunay candidates retained only when covered by the source polygon"
+      },
+      "render": {
+        "color": "#1f8cb8",
+        "depth_test": true,
+        "depth_write": true,
+        "transparent": true
+      },
+      "sha256": "6ce6caabc61336dc15820107f5475e51671747510d380c9150786fb2d37c0495",
+      "source": {
+        "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\plan_view\\1_06 plan.shp",
+        "sha256": "4cbd61739e0631c41a9743e34652cba7e47f93285292f6b1ffea5d9fe959a63a"
+      },
+      "title": "Context polygons",
+      "transform": {}
+    },
+    {
+      "asset": "assets/context-outlines.glb",
+      "count": {
+        "segments": 3368
+      },
+      "default_opacity": 0.9,
+      "default_visibility": false,
+      "kind": "lines",
+      "layer_id": "context-outlines",
+      "provenance": {
+        "output_segments": 3368,
+        "simplification_tolerance_m": 0.0,
+        "source_crs": "EPSG:7405",
+        "source_features": 564,
+        "source_shapefiles": 9
+      },
+      "render": {
+        "color": "#1f8fb2",
+        "depth_test": false,
+        "depth_write": false,
+        "transparent": true
+      },
+      "sha256": "a2766bea6f07ecd9a62ae9c4b7f61652e7a2705c4a82f5c0ecf6e7eeb749dc6f",
+      "source": {
+        "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\plan_view\\1_06 plan.shp",
+        "sha256": "4cbd61739e0631c41a9743e34652cba7e47f93285292f6b1ffea5d9fe959a63a"
+      },
+      "title": "Context outlines",
+      "transform": {}
+    },
+    {
+      "asset": "assets/hachures.glb",
+      "count": {
+        "segments": 302
+      },
+      "default_opacity": 0.85,
+      "default_visibility": false,
+      "kind": "lines",
+      "layer_id": "hachures",
+      "provenance": {
+        "output_segments": 302,
+        "simplification_tolerance_m": 0.0,
+        "source_crs": "EPSG:7405",
+        "source_features": 61,
+        "source_shapefiles": 9
+      },
+      "render": {
+        "color": "#f2941f",
+        "depth_test": false,
+        "depth_write": false,
+        "transparent": true
+      },
+      "sha256": "b3d0c1bc022e1269b50c833ce2d9f4aa9789b4f99cc7f15b1de16e1ba020e6c3",
+      "source": {
+        "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\plan_view\\2_02 hachure.shp",
+        "sha256": "c99bf2ee27ea699117ef5a00662667d2628afe93175f6ea37adae5345b7a8ce8"
+      },
+      "title": "Hachures",
+      "transform": {}
+    },
+    {
+      "asset": "assets/spit-outlines.glb",
+      "count": {
+        "segments": 1393
+      },
+      "default_opacity": 0.72,
+      "default_visibility": false,
+      "kind": "lines",
+      "layer_id": "spit-outlines",
+      "provenance": {
+        "output_segments": 1393,
+        "simplification_tolerance_m": 0.0,
+        "source_crs": "EPSG:7405",
+        "source_features": 108,
+        "source_shapefiles": 43
+      },
+      "render": {
+        "color": "#9452aa",
+        "depth_test": false,
+        "depth_write": false,
+        "transparent": true
+      },
+      "sha256": "facbf8e48203f8125a2190fa58964455a5f404d76acdf6d1f9671e9fee834646",
+      "source": {
+        "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\1_04.shp",
+        "sha256": "f4b728859a214ab7e9382a0e18a356785f557e04a94b0359bd3bbb0d31ea25af"
+      },
+      "title": "3D spit outlines",
+      "transform": {}
+    },
+    {
+      "asset": "assets/tp7-contours.glb",
+      "count": {
+        "segments": 453
+      },
+      "default_opacity": 0.55,
+      "default_visibility": false,
+      "kind": "lines",
+      "layer_id": "tp7-contours",
+      "provenance": {
+        "output_segments": 453,
+        "simplification_tolerance_m": 0.003,
+        "source_crs": "EPSG:7405",
+        "source_features": 56,
+        "source_shapefiles": 1
+      },
+      "render": {
+        "color": "#00b8e8",
+        "depth_test": false,
+        "depth_write": false,
+        "transparent": true
+      },
+      "sha256": "7ab5aa9cab50acb919b5b83752243a72306df33cb31608e68eeb7ef19c7c87a2",
+      "source": {
+        "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\plan_view\\7_20 contours.shp",
+        "sha256": "e530e08ef5db0225ff34fe70da18e7eae4c340a03b0639fa9d15758b2137cb00"
+      },
+      "title": "TP7 contours",
+      "transform": {}
+    },
+    {
+      "asset": "assets/site-outline.glb",
+      "count": {
+        "segments": 351298
+      },
+      "default_opacity": 0.45,
+      "default_visibility": false,
+      "kind": "lines",
+      "layer_id": "site-outline",
+      "provenance": {
+        "output_segments": 351298,
+        "simplification_tolerance_m": 0.5,
+        "source_crs": "EPSG:7405",
+        "source_features": 87434,
+        "source_shapefiles": 1
+      },
+      "render": {
+        "color": "#525f6b",
+        "depth_test": false,
+        "depth_write": false,
+        "transparent": true
+      },
+      "sha256": "b9c4bdba5ae9ee2be6718d6d86bd3eb1c077e6650a10482453ea2bb70d5d757e",
+      "source": {
+        "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\full_contour\\whole_low_res_with_spire.shp",
+        "sha256": "4d212cea872f768fdc12caed78ea8058ac15d79d57f6130c160ebffa481acd84"
+      },
+      "title": "Site outline",
+      "transform": {}
+    },
+    {
+      "asset": "assets/tp6-foundations-textured.glb",
+      "count": {
+        "triangles": 220000
+      },
+      "default_opacity": 0.9,
+      "default_visibility": false,
+      "kind": "mesh",
+      "layer_id": "tp6-foundations",
+      "provenance": {
+        "decimated": true,
+        "materials": 4,
+        "mixed_material_triangles_before_majority": 0,
+        "output_triangles": 220000,
+        "source_triangles": 4721791,
+        "source_vertices": 14165373,
+        "texture_policy": "Source textures embedded as deterministic JPEG, max 2048px, quality 90; UV/material seams preserved.",
+        "textures": 4,
+        "uv_vertices": 168845
+      },
+      "render": {
+        "color": "#9452ad",
+        "depth_test": true,
+        "depth_write": true,
+        "transparent": true
+      },
+      "sha256": "a24bca83cc5f46327fda14085d8b779a9e4743fde0dada8915d41d4a84b3b8c5",
+      "source": {
+        "path": "D:\\EXPORTS\\SMB20_TP6_foundations.obj",
+        "sha256": "3c9ce669aa796da8c390bdf6aaeeb6d142b40102f2cb558fb91521f9bad2814d"
+      },
+      "title": "TP6 foundations",
+      "transform": {}
+    },
+    {
+      "asset": "assets/tp1-north-west-sections-textured.glb",
+      "count": {
+        "triangles": 180000
+      },
+      "default_opacity": 0.88,
+      "default_visibility": false,
+      "kind": "mesh",
+      "layer_id": "tp1-north-west",
+      "provenance": {
+        "decimated": true,
+        "materials": 6,
+        "mixed_material_triangles_before_majority": 0,
+        "output_triangles": 180000,
+        "source_triangles": 1627979,
+        "source_vertices": 817258,
+        "texture_policy": "Source textures embedded as deterministic JPEG, max 2048px, quality 90; UV/material seams preserved.",
+        "textures": 6,
+        "uv_vertices": 103948
+      },
+      "render": {
+        "color": "#40a661",
+        "depth_test": true,
+        "depth_write": true,
+        "transparent": true
+      },
+      "sha256": "dd883b04775d1cad25430f4a8e2e1e2daf73c5490a02b344f37201bf90251182",
+      "source": {
+        "path": "D:\\EXPORTS\\tp1\\smb20@north_and_west_TP1_sec@.dae",
+        "sha256": "6babde65401eb2e62c551606846641ba47383c500219cb9d89f7fd980811e489"
+      },
+      "title": "TP1 north and west sections",
+      "transform": {}
+    },
+    {
+      "asset": "assets/tp1-south-east-sections-textured.glb",
+      "count": {
+        "triangles": 180000
+      },
+      "default_opacity": 0.88,
+      "default_visibility": false,
+      "kind": "mesh",
+      "layer_id": "tp1-south-east",
+      "provenance": {
+        "decimated": true,
+        "materials": 6,
+        "mixed_material_triangles_before_majority": 0,
+        "output_triangles": 180000,
+        "source_triangles": 1272792,
+        "source_vertices": 639159,
+        "texture_policy": "Source textures embedded as deterministic JPEG, max 2048px, quality 90; UV/material seams preserved.",
+        "textures": 6,
+        "uv_vertices": 103084
+      },
+      "render": {
+        "color": "#2e854c",
+        "depth_test": true,
+        "depth_write": true,
+        "transparent": true
+      },
+      "sha256": "72d54563e32a39d0dfc3dc36a4aa6908dd7decb3336906f910e769bb11ba0139",
+      "source": {
+        "path": "D:\\EXPORTS\\tp1\\smb20@south_and_east_TP1_sec@.dae",
+        "sha256": "3d3b3c5de6030e9d50b39f5e160b5b2be5ef6fe9f2168f176799b554332d272d"
+      },
+      "title": "TP1 south and east sections",
+      "transform": {}
     }
   ],
   "origin": [
@@ -162,6 +594,7 @@
   ],
   "presentation": {
     "fit_scale": 3.4,
+    "mode": "scene",
     "nav_ball_default": false,
     "poster": "smb20-area-poster.jpg",
     "rotation": [
@@ -171,7 +604,7 @@
     ]
   },
   "project": {
-    "description": "Textured mesh, dense laser points, contours and annotated vectors in one aligned scene.",
+    "description": "Original textured whole-site mesh, dense point cloud, contours and survey vectors, with optional test-pit stage/full meshes and GIS interpretation.",
     "source_files": [
       {
         "kind": "mesh",
@@ -189,6 +622,30 @@
         "kind": "vectors",
         "note": "Seven selected shapefiles",
         "path": "//Daisyx/x/share/PhotoscanProjects/SMB20_shapes/plan_view"
+      },
+      {
+        "kind": "gis",
+        "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes"
+      },
+      {
+        "kind": "mesh",
+        "path": "D:\\EXPORTS\\tp7_whole.obj"
+      },
+      {
+        "kind": "mesh",
+        "path": "D:\\EXPORTS\\SMB20_TP7_7_20_surface.dae"
+      },
+      {
+        "kind": "mesh",
+        "path": "D:\\EXPORTS\\SMB20_TP7_7_24_surface.dae"
+      },
+      {
+        "kind": "mesh",
+        "path": "D:\\EXPORTS\\SMB20_TP6_foundations.obj"
+      },
+      {
+        "kind": "mesh",
+        "path": "D:/EXPORTS/tp1"
       }
     ],
     "subtitle": "St Marys Bitton archaeological survey",
@@ -196,7 +653,9 @@
   },
   "project_id": "smb20",
   "provenance": {
+    "additive_rule": "Original mesh/cloud/contours/vectors/annotations, defaults, presets and gallery are preserved; detail geometry layers are appended and default off.",
     "coordinate_system": "EPSG:27700",
+    "detail_evidence": "detail-provenance.json",
     "export_tool": "stratlib.tools.photogrammetry",
     "inspection_clip_osgb": [
       368152.631091,
@@ -211,9 +670,75 @@
     ],
     "source_originals_unmodified": true
   },
-  "revision": "2026-11-29",
+  "revision": "2026-11-30-additive-1",
   "schema_version": "1.0",
   "views": {
+    "detail-gis": {
+      "anchor": "detail-context",
+      "order": 11,
+      "rotation": [
+        -1.5707963267948966,
+        0.0,
+        0.0
+      ],
+      "title": "GIS interpretation",
+      "zoom": 2.2
+    },
+    "detail-overview": {
+      "anchor": "detail-tp7-full",
+      "order": 6,
+      "rotation": [
+        0.62,
+        -0.38,
+        0.0
+      ],
+      "title": "TP7 and GIS overview",
+      "zoom": 1.25
+    },
+    "detail-plan": {
+      "anchor": "detail-tp7-full",
+      "order": 7,
+      "rotation": [
+        -1.5707963267948966,
+        0.0,
+        0.0
+      ],
+      "title": "Plan and context polygons",
+      "zoom": 1.8
+    },
+    "detail-tp1": {
+      "anchor": "detail-tp1",
+      "order": 10,
+      "rotation": [
+        0.72,
+        -0.25,
+        0.0
+      ],
+      "title": "TP1 sections",
+      "zoom": 4.0
+    },
+    "detail-tp6": {
+      "anchor": "detail-tp6",
+      "order": 9,
+      "rotation": [
+        0.7,
+        -0.2,
+        0.0
+      ],
+      "title": "TP6 foundations",
+      "zoom": 4.0
+    },
+    "detail-tp7": {
+      "anchor": "detail-tp7-full",
+      "order": 8,
+      "rotation": [
+        0.78,
+        -0.12,
+        0.0
+      ],
+      "title": "TP7 stage surfaces",
+      "zoom": 3.2
+    },
     "preset1": {
       "anchor": null,
       "order": 1,

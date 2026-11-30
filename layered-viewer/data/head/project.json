@@ -1,0 +1,153 @@
+{
+  "annotations": {
+    "path": "annotations.json"
+  },
+  "axis_mapping": "source x,y,z -> viewer x,z,-y; centred on source bounds",
+  "crs": {
+    "code": "LOCAL-METRES",
+    "label": "Metashape local coordinates (metres)",
+    "units": "metres"
+  },
+  "defaults": {
+    "layers": {
+      "annotations": {
+        "visible": true
+      },
+      "mesh": {
+        "opacity": 1.0,
+        "visible": true
+      }
+    },
+    "view": "overview"
+  },
+  "figures": {
+    "path": "figures.json"
+  },
+  "layers": [
+    {
+      "asset": "assets/head-textured.glb",
+      "count": {
+        "triangles": 399999
+      },
+      "default_opacity": 1.0,
+      "default_visibility": true,
+      "kind": "mesh",
+      "layer_id": "mesh",
+      "provenance": {
+        "materials": 4,
+        "mixed_material_triangles_before_majority": 0,
+        "output_triangles": 399999,
+        "output_vertices": 237466,
+        "source_triangles": 8984422,
+        "source_vertices": 4492293,
+        "texture_policy": "Source textures embedded as deterministic JPEG, max 2048px, quality 90; per-face UVs and texture pages preserved.",
+        "textures": 4
+      },
+      "render": {
+        "color": "#7d8d99",
+        "depth_test": true,
+        "depth_write": true,
+        "transparent": false
+      },
+      "sha256": "208c6c5edbf1ee7acfbe0283307b4f21ead82a88417655007cfa68b0e21b7f22",
+      "source": {
+        "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\headII.files\\3\\0\\model.1\\model.zip",
+        "sha256": "7183c1ef716608dd86e9d8d8b9a3bc9f0e15f4deb29c45fefaf81bb4dd5debcf"
+      },
+      "title": "Head",
+      "transform": {}
+    },
+    {
+      "default_visibility": true,
+      "kind": "annotations",
+      "layer_id": "annotations",
+      "render": {
+        "color": "#d96c00"
+      },
+      "title": "Feature annotations",
+      "transform": {}
+    }
+  ],
+  "origin": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "presentation": {
+    "fit_scale": 3.2,
+    "mode": "object",
+    "nav_ball_default": false,
+    "poster": "figures/head-overview.jpg",
+    "rotation": [
+      0.35,
+      -0.55,
+      0.0
+    ]
+  },
+  "project": {
+    "description": "Textured photogrammetric head model from the active headII PhotoScan chunk.",
+    "source_files": [
+      {
+        "kind": "photoscan-model",
+        "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\headII.files\\3\\0\\model.1\\model.zip"
+      },
+      {
+        "kind": "photoscan-project",
+        "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\headII.files\\project.zip"
+      },
+      {
+        "kind": "photoscan-chunk",
+        "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\headII.files\\3\\chunk.zip"
+      }
+    ],
+    "subtitle": "Canonical PhotoScan model / headII active chunk 3",
+    "title": "Head"
+  },
+  "project_id": "head",
+  "provenance": {
+    "coordinate_system": "Local Coordinates (m)",
+    "embedded_textures": 4,
+    "evidence": "provenance.json",
+    "output_triangles": 399999,
+    "source_model": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\headII.files\\3\\0\\model.1\\model.zip",
+    "source_project": "PhotoScan",
+    "source_triangles": 8984422
+  },
+  "revision": "2026-11-30-canonical-1",
+  "schema_version": "1.0",
+  "views": {
+    "overview": {
+      "anchor": "model",
+      "order": 1,
+      "rotation": [
+        0.35,
+        -0.55,
+        0.0
+      ],
+      "title": "Overview",
+      "zoom": 1.1
+    },
+    "profile": {
+      "anchor": "model",
+      "order": 2,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "title": "Profile",
+      "zoom": 1.15
+    },
+    "reverse": {
+      "anchor": "model",
+      "order": 3,
+      "rotation": [
+        0.35,
+        2.65,
+        0.0
+      ],
+      "title": "Reverse",
+      "zoom": 1.15
+    }
+  }
+}

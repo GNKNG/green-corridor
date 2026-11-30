@@ -1,0 +1,3621 @@
+{
+  "schema_version": "1.0",
+  "project_id": "smb20-test-pits",
+  "coordinate_frame": {
+    "source_crs": "EPSG:7405",
+    "source_crs_label": "OSGB36 / British National Grid + ODN height",
+    "horizontal_reference": "EPSG:27700",
+    "origin_osgb": [
+      368190.0,
+      169325.0,
+      20.0
+    ],
+    "axis_mapping": "x=E-originE, y=Z-originZ, z=-(N-originN)",
+    "units": "metres",
+    "horizontal_transform_check": {
+      "from": "EPSG:7405",
+      "to": "EPSG:27700",
+      "input_xy": [
+        368190.0,
+        169325.0
+      ],
+      "output_xy": [
+        368190.0,
+        169325.0
+      ],
+      "identity": true
+    },
+    "mesh_frame_adoption": "Mesh exports have no embedded CRS; their OSGB metric coordinates are aligned to the EPSG:7405 GIS frame and shared origin."
+  },
+  "software": {
+    "numpy": "2.2.6",
+    "pyogrio": "0.12.1",
+    "pyproj": "3.7.1",
+    "pyvista": "0.47.1",
+    "vtk": "9.6.2",
+    "shapely": "2.1.2",
+    "pillow": "12.1.1"
+  },
+  "builders": [
+    {
+      "path": "D:\\DOCUMENTS\\PYTHON_STUFF\\arcstrat\\stratlib\\scripts\\build_smb20_test_pit_meshes.py",
+      "sha256": "da5766becc93a6fe6f94a72839483def20d1dccfd7011dce4b751d313b865c45"
+    },
+    {
+      "path": "D:\\DOCUMENTS\\PYTHON_STUFF\\arcstrat\\stratlib\\scripts\\build_smb20_test_pit_gis.py",
+      "sha256": "2796fbcad698d86ae58c8d0b7f47eb11a40855b0fb749601b63235071e083ad0"
+    },
+    {
+      "path": "D:\\DOCUMENTS\\PYTHON_STUFF\\arcstrat\\stratlib\\scripts\\package_smb20_test_pit_project.py",
+      "sha256": "8b0bd405081b0ad8ad29f7b0296a8a566b90aa51e7f922e1f935b3e7b834de00"
+    },
+    {
+      "path": "D:\\DOCUMENTS\\PYTHON_STUFF\\arcstrat\\stratlib\\scripts\\build_smb20_textured_meshes.py",
+      "sha256": "57f616be1342d001d864313d427304a65d0b621683a91c8df730cbcfe3fdd3e4"
+    }
+  ],
+  "build_inputs": [
+    {
+      "path": "C:\\Users\\trowe\\AppData\\Local\\Temp\\opencode\\project-audit-2026-11-28\\smb20-mesh-build.json",
+      "sha256": "882aa49c4bed2244109eac8f70ad679feb401e21867871ba1334dda72df7f01a"
+    },
+    {
+      "path": "C:\\Users\\trowe\\AppData\\Local\\Temp\\opencode\\project-audit-2026-11-28\\smb20-gis-build.json",
+      "sha256": "56218c708517e115bd356e49c7bb01fd9319a1b0d58b28d0d04dc4973b9dec3b"
+    },
+    {
+      "path": "C:\\Users\\trowe\\AppData\\Local\\Temp\\opencode\\project-audit-2026-11-28\\smb20-detail-renders\\render-evidence.json",
+      "sha256": "9f4a23bd6460c62059f9307875598c4902d3dac0aead2193a47ef626ac031757"
+    },
+    {
+      "path": "C:\\Users\\trowe\\AppData\\Local\\Temp\\opencode\\project-audit-2026-11-28\\smb20-textured-mesh-build.json",
+      "sha256": "59032ea0066f76829548371fde587a9e9c9a861e95083eeb76165445fb3a209e"
+    }
+  ],
+  "mesh_sources": [
+    {
+      "source": "D:\\EXPORTS\\tp7_whole.obj",
+      "source_sha256": "f0975ae1e9ba2c7e2ada3f9b7e696faa119cd08cbd5fe3d3a4ad7eb84a8a184f",
+      "source_components": [
+        {
+          "path": "D:\\EXPORTS\\tp7_whole.obj",
+          "sha256": "f0975ae1e9ba2c7e2ada3f9b7e696faa119cd08cbd5fe3d3a4ad7eb84a8a184f"
+        },
+        {
+          "path": "D:\\EXPORTS\\tp7_whole.mtl",
+          "sha256": "573244a09dbe7841b546d75b19fc9c5829d8de99404ef74734f0c2ee28da67ae"
+        }
+      ],
+      "texture_policy": "Source textures embedded as deterministic JPEG, max 2048px, quality 90; UV/material seams preserved.",
+      "decimation_algorithm": "VTK vtkQuadricDecimation with TCoords attribute error metric",
+      "source_triangles": 5000000,
+      "source_vertices": 15000000,
+      "output": "D:\\DOCUMENTS\\PYTHON_STUFF\\arcstrat\\stratlib\\tools\\layered_viewer\\fixtures\\smb20-test-pits\\assets\\tp7-full-textured.glb",
+      "bytes": 18162916,
+      "vertices": 297913,
+      "triangles": 300000,
+      "sha256": "4bacb6bc4e5ec74946b93b29a7533e72673af22b8803540dfddb07e842cfdeef",
+      "colour": [
+        0.36,
+        0.48,
+        0.58,
+        1.0
+      ],
+      "bounds": {
+        "min": [
+          -10.500535011291504,
+          -5.192226409912109,
+          -5.348625659942627
+        ],
+        "max": [
+          0.06600295007228851,
+          3.9853734970092773,
+          0.33490848541259766
+        ]
+      },
+      "output_triangles": 300000,
+      "output_vertices": 297913,
+      "output_uv_vertices": 297913,
+      "mixed_material_triangles_before_majority": 0,
+      "material_assignment": "Rounded point MaterialId followed by per-triangle majority; mixed-boundary count recorded",
+      "materials": 4,
+      "textures": [
+        {
+          "source": "D:\\EXPORTS\\tp7_whole.jpg",
+          "source_sha256": "a1de8b077288c1b1cda44876c154e223a604f77e3339ccacad233cd17004ffaf",
+          "source_dimensions": [
+            4096,
+            4096
+          ],
+          "output_dimensions": [
+            2048,
+            2048
+          ],
+          "embedded_bytes": 1262120,
+          "embedded_sha256": "7191466339c0423ff8aa5626292a8380286a44e4335fc934c8e19b3363ade8f5",
+          "max_dimension": 2048,
+          "jpeg_quality": 90
+        },
+        {
+          "source": "D:\\EXPORTS\\tp7_whole1.jpg",
+          "source_sha256": "781da4ffc52c88b652fac7fb3958e5f0e9a65ec6dc627ef4099e1a9f6d5bdceb",
+          "source_dimensions": [
+            4096,
+            4096
+          ],
+          "output_dimensions": [
+            2048,
+            2048
+          ],
+          "embedded_bytes": 1218968,
+          "embedded_sha256": "144227aab457b025109329e65a5cb6610f089f608ac8b63ec45f1c8d84f9bb2e",
+          "max_dimension": 2048,
+          "jpeg_quality": 90
+        },
+        {
+          "source": "D:\\EXPORTS\\tp7_whole2.jpg",
+          "source_sha256": "451f56f4962af6e6e5a9d5fc30e9cfc660a135bf02d7153ee829de07b4ea101d",
+          "source_dimensions": [
+            4096,
+            4096
+          ],
+          "output_dimensions": [
+            2048,
+            2048
+          ],
+          "embedded_bytes": 1248618,
+          "embedded_sha256": "eb1743a0694ec5b5aeb93a56de8d52076ccb7da617dc18326b28e3436ca2ae4f",
+          "max_dimension": 2048,
+          "jpeg_quality": 90
+        },
+        {
+          "source": "D:\\EXPORTS\\tp7_whole3.jpg",
+          "source_sha256": "b5c1bcb50e9cf7e254a513ca0d4f6c3b136eea29317e48db343f889b5c7013cb",
+          "source_dimensions": [
+            4096,
+            4096
+          ],
+          "output_dimensions": [
+            2048,
+            2048
+          ],
+          "embedded_bytes": 1296723,
+          "embedded_sha256": "c5cbb9a4353246073a9f290553cee39ec41cdce7d4f6e7140c2f1c6a9d08f213",
+          "max_dimension": 2048,
+          "jpeg_quality": 90
+        }
+      ]
+    },
+    {
+      "source": "D:\\EXPORTS\\SMB20_TP7_7_20_surface.dae",
+      "source_sha256": "5f2db0fe3bfa19e5dcdd0d344cf7482cad84dd7f73d3dde841c1e42d46490e2c",
+      "source_components": [
+        {
+          "path": "D:\\EXPORTS\\SMB20_TP7_7_20_surface.dae",
+          "sha256": "5f2db0fe3bfa19e5dcdd0d344cf7482cad84dd7f73d3dde841c1e42d46490e2c"
+        }
+      ],
+      "texture_policy": "Source textures embedded as deterministic JPEG, max 2048px, quality 90; UV/material seams preserved.",
+      "decimation_algorithm": "VTK vtkQuadricDecimation with TCoords attribute error metric",
+      "source_triangles": 405022,
+      "source_vertices": 203768,
+      "output": "D:\\DOCUMENTS\\PYTHON_STUFF\\arcstrat\\stratlib\\tools\\layered_viewer\\fixtures\\smb20-test-pits\\assets\\tp7-7-20-surface-textured.glb",
+      "bytes": 13763116,
+      "vertices": 128876,
+      "triangles": 250000,
+      "sha256": "a4ccfb59ef53c70edf384e3b4f240c0b5b5c8c7e111228b039bc484636ac0a7f",
+      "colour": [
+        0.95,
+        0.45,
+        0.12,
+        1.0
+      ],
+      "bounds": {
+        "min": [
+          -5.332904815673828,
+          -3.396656036376953,
+          -2.256226062774658
+        ],
+        "max": [
+          -4.755002021789551,
+          -2.9729559421539307,
+          -0.8713390231132507
+        ]
+      },
+      "output_triangles": 250000,
+      "output_vertices": 128876,
+      "output_uv_vertices": 128876,
+      "mixed_material_triangles_before_majority": 0,
+      "material_assignment": "Rounded point MaterialId followed by per-triangle majority; mixed-boundary count recorded",
+      "materials": 6,
+      "textures": [
+        {
+          "source": "D:\\EXPORTS\\SMB20_TP7_7_20_surface.jpg",
+          "source_sha256": "596be5a573a193abeabe5ca8b3a09cbd8b9b105afff6e75eb7ba2d8e327f2625",
+          "source_dimensions": [
+            4096,
+            4096
+          ],
+          "output_dimensions": [
+            2048,
+            2048
+          ],
+          "embedded_bytes": 1136692,
+          "embedded_sha256": "28b9bd2ce69545ec6fd241046d3a2edefb9f2856d5cc468f732e7b277b927fb9",
+          "max_dimension": 2048,
+          "jpeg_quality": 90
+        },
+        {
+          "source": "D:\\EXPORTS\\SMB20_TP7_7_20_surface1.jpg",
+          "source_sha256": "28e61b3b04cf2762d4c86413eb297fa48acf51b81e61dade91d575e7ae3fb191",
+          "source_dimensions": [
+            4096,
+            4096
+          ],
+          "output_dimensions": [
+            2048,
+            2048
+          ],
+          "embedded_bytes": 1095497,
+          "embedded_sha256": "dd4de61b66f7b70729142002ea2b239373b79abbc0ad0f6e8ff907d114d7b0bc",
+          "max_dimension": 2048,
+          "jpeg_quality": 90
+        },
+        {
+          "source": "D:\\EXPORTS\\SMB20_TP7_7_20_surface2.jpg",
+          "source_sha256": "5ab121b485b280754a18dab7440b2d4a88b38d471e87b0ce06b87a6741e6e1d3",
+          "source_dimensions": [
+            4096,
+            4096
+          ],
+          "output_dimensions": [
+            2048,
+            2048
+          ],
+          "embedded_bytes": 1086305,
+          "embedded_sha256": "1f44d3ea03bbc8d0530576ab93f8e515da92b2e75c8b800211a85f939d69718f",
+          "max_dimension": 2048,
+          "jpeg_quality": 90
+        },
+        {
+          "source": "D:\\EXPORTS\\SMB20_TP7_7_20_surface4.jpg",
+          "source_sha256": "4db0482879244939dd7cce06d431e50c8bceb5c4c0582dbcaaf649556abff662",
+          "source_dimensions": [
+            4096,
+            4096
+          ],
+          "output_dimensions": [
+            2048,
+            2048
+          ],
+          "embedded_bytes": 1104677,
+          "embedded_sha256": "df8c7096b8bf84c977a51967a31a6930a409f45d722a04b8c27408c28a7623cf",
+          "max_dimension": 2048,
+          "jpeg_quality": 90
+        },
+        {
+          "source": "D:\\EXPORTS\\SMB20_TP7_7_20_surface6.jpg",
+          "source_sha256": "5b8456156586701104617ec854c150b1ce161634b928116c28ea53ff6bd27503",
+          "source_dimensions": [
+            4096,
+            4096
+          ],
+          "output_dimensions": [
+            2048,
+            2048
+          ],
+          "embedded_bytes": 1145442,
+          "embedded_sha256": "319b23a2085a9ba4d246f6300e62d6bdc8f1a54432065d2cdb00253b234b2852",
+          "max_dimension": 2048,
+          "jpeg_quality": 90
+        },
+        {
+          "source": "D:\\EXPORTS\\SMB20_TP7_7_20_surface7.jpg",
+          "source_sha256": "c80bafced6db25b794c1b7e9112d2560539dc457cd4646878067847624e54180",
+          "source_dimensions": [
+            4096,
+            4096
+          ],
+          "output_dimensions": [
+            2048,
+            2048
+          ],
+          "embedded_bytes": 1066139,
+          "embedded_sha256": "f2a78b08281463532eac564376156edde538d43d3962237744b7279328723550",
+          "max_dimension": 2048,
+          "jpeg_quality": 90
+        }
+      ]
+    },
+    {
+      "source": "D:\\EXPORTS\\SMB20_TP7_7_24_surface.dae",
+      "source_sha256": "c60b8e64145dab949d4c5609e231b586769fbbf210d94d3700776986b5160171",
+      "source_components": [
+        {
+          "path": "D:\\EXPORTS\\SMB20_TP7_7_24_surface.dae",
+          "sha256": "c60b8e64145dab949d4c5609e231b586769fbbf210d94d3700776986b5160171"
+        }
+      ],
+      "texture_policy": "Source textures embedded as deterministic JPEG, max 2048px, quality 90; UV/material seams preserved.",
+      "decimation_algorithm": "VTK vtkQuadricDecimation with TCoords attribute error metric",
+      "source_triangles": 533744,
+      "source_vertices": 268428,
+      "output": "D:\\DOCUMENTS\\PYTHON_STUFF\\arcstrat\\stratlib\\tools\\layered_viewer\\fixtures\\smb20-test-pits\\assets\\tp7-7-24-surface-textured.glb",
+      "bytes": 18223020,
+      "vertices": 156525,
+      "triangles": 299998,
+      "sha256": "1057ff1fbbf87a6b7ef8ea104bebd3aa03c2ef4278affed8dbdb3d8c527b6933",
+      "colour": [
+        0.05,
+        0.65,
+        0.85,
+        1.0
+      ],
+      "bounds": {
+        "min": [
+          -5.33892822265625,
+          -3.4998600482940674,
+          -2.2354190349578857
+        ],
+        "max": [
+          -4.899208068847656,
+          -3.0878419876098633,
+          -0.9318209886550903
+        ]
+      },
+      "output_triangles": 299998,
+      "output_vertices": 156525,
+      "output_uv_vertices": 156525,
+      "mixed_material_triangles_before_majority": 0,
+      "material_assignment": "Rounded point MaterialId followed by per-triangle majority; mixed-boundary count recorded",
+      "materials": 8,
+      "textures": [
+        {
+          "source": "D:\\EXPORTS\\SMB20_TP7_7_24_surface.jpg",
+          "source_sha256": "2bc80f6e2b3a454273e971c6300f8db021f6ccf567e5e4af3d6d93e9dd3b86c5",
+          "source_dimensions": [
+            4096,
+            4096
+          ],
+          "output_dimensions": [
+            2048,
+            2048
+          ],
+          "embedded_bytes": 1257083,
+          "embedded_sha256": "59cdb0b66bb0fa4782c837eb725d195b5a637c1f64116c2eb88d5c8b304bcbde",
+          "max_dimension": 2048,
+          "jpeg_quality": 90
+        },
+        {
+          "source": "D:\\EXPORTS\\SMB20_TP7_7_24_surface1.jpg",
+          "source_sha256": "b12deb7ff5f52bd2b164e9f8fb8d6c940811169b7b16f3cf9792cc8d8875c5c0",
+          "source_dimensions": [
+            4096,
+            4096
+          ],
+          "output_dimensions": [
+            2048,
+            2048
+          ],
+          "embedded_bytes": 1268064,
+          "embedded_sha256": "356cfb191f9c1e4d5504ebe481e76b0df6fa92b8ff4cccb0001638d4c1302ff1",
+          "max_dimension": 2048,
+          "jpeg_quality": 90
+        },
+        {
+          "source": "D:\\EXPORTS\\SMB20_TP7_7_24_surface2.jpg",
+          "source_sha256": "1f4e2743c6c790c09d20078702691b2dccc20fe741b852c444b1c1aaf1806d87",
+          "source_dimensions": [
+            4096,
+            4096
+          ],
+          "output_dimensions": [
+            2048,
+            2048
+          ],
+          "embedded_bytes": 1225490,
+          "embedded_sha256": "90298e36085143f6a43f591a92a1cedbfa3427cf9f20da96b935a12692b9a6f0",
+          "max_dimension": 2048,
+          "jpeg_quality": 90
+        },
+        {
+          "source": "D:\\EXPORTS\\SMB20_TP7_7_24_surface3.jpg",
+          "source_sha256": "f0d3f5be80263879336c8bff168e6f019802c158124279e5fbf832fe7aeea7a7",
+          "source_dimensions": [
+            4096,
+            4096
+          ],
+          "output_dimensions": [
+            2048,
+            2048
+          ],
+          "embedded_bytes": 1181406,
+          "embedded_sha256": "f0af70324004d1d30d21d5111f3041360221d2e08b14aeb4aa09147e1b9ba629",
+          "max_dimension": 2048,
+          "jpeg_quality": 90
+        },
+        {
+          "source": "D:\\EXPORTS\\SMB20_TP7_7_24_surface4.jpg",
+          "source_sha256": "19d8843143b37976bfcfc2944d59f6b553c03d37087fe60ca083857d20b555ba",
+          "source_dimensions": [
+            4096,
+            4096
+          ],
+          "output_dimensions": [
+            2048,
+            2048
+          ],
+          "embedded_bytes": 1167991,
+          "embedded_sha256": "4ca34187509996b15eba32eda3ea550c1935564e516b5f7ebb412a448885bd7d",
+          "max_dimension": 2048,
+          "jpeg_quality": 90
+        },
+        {
+          "source": "D:\\EXPORTS\\SMB20_TP7_7_24_surface5.jpg",
+          "source_sha256": "78cd1d7521e4f7b9dee653dc1aad1b1ff9bcb2ef46774becbaf28b614681e933",
+          "source_dimensions": [
+            4096,
+            4096
+          ],
+          "output_dimensions": [
+            2048,
+            2048
+          ],
+          "embedded_bytes": 1162352,
+          "embedded_sha256": "6a60d52cdd215570b5e23c6dc0b1a3d5ef30344eec33f5c703c711750c9961c5",
+          "max_dimension": 2048,
+          "jpeg_quality": 90
+        },
+        {
+          "source": "D:\\EXPORTS\\SMB20_TP7_7_24_surface6.jpg",
+          "source_sha256": "88f567867f18b3abe887951d11cf1119a5a811a9ec1c1dc387d018a0279a11ae",
+          "source_dimensions": [
+            4096,
+            4096
+          ],
+          "output_dimensions": [
+            2048,
+            2048
+          ],
+          "embedded_bytes": 1229736,
+          "embedded_sha256": "71ab0d30f914cad7a6f46546c9291beb822379b2a8ec429497566d2102ef915e",
+          "max_dimension": 2048,
+          "jpeg_quality": 90
+        },
+        {
+          "source": "D:\\EXPORTS\\SMB20_TP7_7_24_surface7.jpg",
+          "source_sha256": "33f1d1203ea5c1a6b06fea797747c642119b872f8d1d028959332293f41f527c",
+          "source_dimensions": [
+            4096,
+            4096
+          ],
+          "output_dimensions": [
+            2048,
+            2048
+          ],
+          "embedded_bytes": 1116778,
+          "embedded_sha256": "c4a317a362e49d73869377722e369bef7c0e0e7ac2760c04c099addb38d8fd91",
+          "max_dimension": 2048,
+          "jpeg_quality": 90
+        }
+      ]
+    },
+    {
+      "source": "D:\\EXPORTS\\SMB20_TP6_foundations.obj",
+      "source_sha256": "3c9ce669aa796da8c390bdf6aaeeb6d142b40102f2cb558fb91521f9bad2814d",
+      "source_components": [
+        {
+          "path": "D:\\EXPORTS\\SMB20_TP6_foundations.obj",
+          "sha256": "3c9ce669aa796da8c390bdf6aaeeb6d142b40102f2cb558fb91521f9bad2814d"
+        },
+        {
+          "path": "D:\\EXPORTS\\SMB20_TP6_foundations.mtl",
+          "sha256": "3be67eb03e53f84582ea84ff214c1f4974f28ee442ac8cb9febe43dbe8689a50"
+        }
+      ],
+      "texture_policy": "Source textures embedded as deterministic JPEG, max 2048px, quality 90; UV/material seams preserved.",
+      "decimation_algorithm": "VTK vtkQuadricDecimation with TCoords attribute error metric",
+      "source_triangles": 4721791,
+      "source_vertices": 14165373,
+      "output": "D:\\DOCUMENTS\\PYTHON_STUFF\\arcstrat\\stratlib\\tools\\layered_viewer\\fixtures\\smb20-test-pits\\assets\\tp6-foundations-textured.glb",
+      "bytes": 12014172,
+      "vertices": 168845,
+      "triangles": 220000,
+      "sha256": "a24bca83cc5f46327fda14085d8b779a9e4743fde0dada8915d41d4a84b3b8c5",
+      "colour": [
+        0.58,
+        0.32,
+        0.68,
+        1.0
+      ],
+      "bounds": {
+        "min": [
+          -2.481666088104248,
+          -3.179029941558838,
+          -2.5622923374176025
+        ],
+        "max": [
+          -0.29624900221824646,
+          -1.3433749675750732,
+          -1.3630130290985107
+        ]
+      },
+      "output_triangles": 220000,
+      "output_vertices": 168845,
+      "output_uv_vertices": 168845,
+      "mixed_material_triangles_before_majority": 0,
+      "material_assignment": "Rounded point MaterialId followed by per-triangle majority; mixed-boundary count recorded",
+      "materials": 4,
+      "textures": [
+        {
+          "source": "D:\\EXPORTS\\SMB20_TP6_foundations.jpg",
+          "source_sha256": "295a975c6581eed0fe3158bcf1c1d568740403aeaa5d109de38dabaebbd19035",
+          "source_dimensions": [
+            4096,
+            4096
+          ],
+          "output_dimensions": [
+            2048,
+            2048
+          ],
+          "embedded_bytes": 1004895,
+          "embedded_sha256": "099465752fd2364756981b43b1217e470815b6b226c577cf172e9ea492b1534c",
+          "max_dimension": 2048,
+          "jpeg_quality": 90
+        },
+        {
+          "source": "D:\\EXPORTS\\SMB20_TP6_foundations1.jpg",
+          "source_sha256": "e939602dfec28e06199fe302ab0c0f793c4cb47012320f527e5fad147c96ec6c",
+          "source_dimensions": [
+            4096,
+            4096
+          ],
+          "output_dimensions": [
+            2048,
+            2048
+          ],
+          "embedded_bytes": 967932,
+          "embedded_sha256": "2fa6d3715fc92e2f4cea251f1536a3392d51760870ff0963d395e67d155daecd",
+          "max_dimension": 2048,
+          "jpeg_quality": 90
+        },
+        {
+          "source": "D:\\EXPORTS\\SMB20_TP6_foundations2.jpg",
+          "source_sha256": "f65733863623e9fa6c2a293f5dca7129cf9a40ae5bf0b7144bc50172abff4e6a",
+          "source_dimensions": [
+            4096,
+            4096
+          ],
+          "output_dimensions": [
+            2048,
+            2048
+          ],
+          "embedded_bytes": 941705,
+          "embedded_sha256": "6ac34cf5f1165f7edade4b2ac9ad63d5d002826fbcbac9a0b13a5d800c7a3dc9",
+          "max_dimension": 2048,
+          "jpeg_quality": 90
+        },
+        {
+          "source": "D:\\EXPORTS\\SMB20_TP6_foundations3.jpg",
+          "source_sha256": "75255e4cccd19a4c2325942c758e98ed59c53daa23b4d83f0cf61dcec1cbbc8d",
+          "source_dimensions": [
+            4096,
+            4096
+          ],
+          "output_dimensions": [
+            2048,
+            2048
+          ],
+          "embedded_bytes": 1053357,
+          "embedded_sha256": "bb4644eba24483fd910f9bc9568bc0be46e40fc9fc59566ba865f1359dce58c9",
+          "max_dimension": 2048,
+          "jpeg_quality": 90
+        }
+      ]
+    },
+    {
+      "source": "D:\\EXPORTS\\tp1\\smb20@north_and_west_TP1_sec@.dae",
+      "source_sha256": "6babde65401eb2e62c551606846641ba47383c500219cb9d89f7fd980811e489",
+      "source_components": [
+        {
+          "path": "D:\\EXPORTS\\tp1\\smb20@north_and_west_TP1_sec@.dae",
+          "sha256": "6babde65401eb2e62c551606846641ba47383c500219cb9d89f7fd980811e489"
+        },
+        {
+          "path": "D:\\EXPORTS\\tp1\\smb20@north_and_west_TP1_sec@.mtl",
+          "sha256": "70a9983b283402614b8a6295c4dd6b3f559591cd58f345b2a8f81487d5e416ad"
+        }
+      ],
+      "texture_policy": "Source textures embedded as deterministic JPEG, max 2048px, quality 90; UV/material seams preserved.",
+      "decimation_algorithm": "VTK vtkQuadricDecimation with TCoords attribute error metric",
+      "source_triangles": 1627979,
+      "source_vertices": 817258,
+      "output": "D:\\DOCUMENTS\\PYTHON_STUFF\\arcstrat\\stratlib\\tools\\layered_viewer\\fixtures\\smb20-test-pits\\assets\\tp1-north-west-sections-textured.glb",
+      "bytes": 11840172,
+      "vertices": 103948,
+      "triangles": 180000,
+      "sha256": "dd883b04775d1cad25430f4a8e2e1e2daf73c5490a02b344f37201bf90251182",
+      "colour": [
+        0.25,
+        0.65,
+        0.38,
+        1.0
+      ],
+      "bounds": {
+        "min": [
+          4.774630069732666,
+          -3.173927068710327,
+          -2.0262691974639893
+        ],
+        "max": [
+          7.049948215484619,
+          -1.1932790279388428,
+          -0.40141400694847107
+        ]
+      },
+      "output_triangles": 180000,
+      "output_vertices": 103948,
+      "output_uv_vertices": 103948,
+      "mixed_material_triangles_before_majority": 0,
+      "material_assignment": "Rounded point MaterialId followed by per-triangle majority; mixed-boundary count recorded",
+      "materials": 6,
+      "textures": [
+        {
+          "source": "D:\\EXPORTS\\tp1\\smb20@north_and_west_TP1_sec@.jpg",
+          "source_sha256": "69a2d96f8c770067368d8606346d07fe7905a429ebbe90bdef22b1520aaf5d53",
+          "source_dimensions": [
+            4096,
+            4096
+          ],
+          "output_dimensions": [
+            2048,
+            2048
+          ],
+          "embedded_bytes": 1083962,
+          "embedded_sha256": "d794e8a82dad2128d0ca7928517da69c72fa7c75c682d1dea24cc302ecaec2b5",
+          "max_dimension": 2048,
+          "jpeg_quality": 90
+        },
+        {
+          "source": "D:\\EXPORTS\\tp1\\smb20@north_and_west_TP1_sec@1.jpg",
+          "source_sha256": "045eab4c2ad8fed80bd3a6e5ea29221d57551d91532d3c5a904e77e79f0dde80",
+          "source_dimensions": [
+            4096,
+            4096
+          ],
+          "output_dimensions": [
+            2048,
+            2048
+          ],
+          "embedded_bytes": 1235340,
+          "embedded_sha256": "158afe2adb94f39edcf257eb11e80eb8d58c027fbcb0e53deca109df9d804f3f",
+          "max_dimension": 2048,
+          "jpeg_quality": 90
+        },
+        {
+          "source": "D:\\EXPORTS\\tp1\\smb20@north_and_west_TP1_sec@2.jpg",
+          "source_sha256": "905f756c26403d9f5961de6de412a6a904de8069c7d81e3bbc09085ac3a86315",
+          "source_dimensions": [
+            4096,
+            4096
+          ],
+          "output_dimensions": [
+            2048,
+            2048
+          ],
+          "embedded_bytes": 1105082,
+          "embedded_sha256": "7a05287e4d947a76cdf545915023a177f40954bc141361b6b820560aa2bf0863",
+          "max_dimension": 2048,
+          "jpeg_quality": 90
+        },
+        {
+          "source": "D:\\EXPORTS\\tp1\\smb20@north_and_west_TP1_sec@3.jpg",
+          "source_sha256": "198170b8a1f1ef4321e5e91908997580bad4489d5244833a5b4bc17968ac7fa8",
+          "source_dimensions": [
+            4096,
+            4096
+          ],
+          "output_dimensions": [
+            2048,
+            2048
+          ],
+          "embedded_bytes": 1040611,
+          "embedded_sha256": "36e4bcc3bea8851934fdbfe942fb76bfc6e65d5d35e0c609d2a828a5e4bf29ce",
+          "max_dimension": 2048,
+          "jpeg_quality": 90
+        },
+        {
+          "source": "D:\\EXPORTS\\tp1\\smb20@north_and_west_TP1_sec@4.jpg",
+          "source_sha256": "b1b5409fe3a87ee938f8b40319a2f4e834d6eef143751c568e8d739e57c181d4",
+          "source_dimensions": [
+            4096,
+            4096
+          ],
+          "output_dimensions": [
+            2048,
+            2048
+          ],
+          "embedded_bytes": 1012907,
+          "embedded_sha256": "2706b660649674e4eefaeb09c47f4dbf8f8dcacc6e309a9f1377c4c4a6a5a781",
+          "max_dimension": 2048,
+          "jpeg_quality": 90
+        },
+        {
+          "source": "D:\\EXPORTS\\tp1\\smb20@north_and_west_TP1_sec@5.jpg",
+          "source_sha256": "dbb71571d0c43478fe72c0e3071094f82ceadecd48cbce3e32486b695b08defa",
+          "source_dimensions": [
+            4096,
+            4096
+          ],
+          "output_dimensions": [
+            2048,
+            2048
+          ],
+          "embedded_bytes": 871623,
+          "embedded_sha256": "5c62e542e5966486064d9581056a387ceec8f9ec139bd0a0b76eb22bc0d653fc",
+          "max_dimension": 2048,
+          "jpeg_quality": 90
+        }
+      ]
+    },
+    {
+      "source": "D:\\EXPORTS\\tp1\\smb20@south_and_east_TP1_sec@.dae",
+      "source_sha256": "3d3b3c5de6030e9d50b39f5e160b5b2be5ef6fe9f2168f176799b554332d272d",
+      "source_components": [
+        {
+          "path": "D:\\EXPORTS\\tp1\\smb20@south_and_east_TP1_sec@.dae",
+          "sha256": "3d3b3c5de6030e9d50b39f5e160b5b2be5ef6fe9f2168f176799b554332d272d"
+        }
+      ],
+      "texture_policy": "Source textures embedded as deterministic JPEG, max 2048px, quality 90; UV/material seams preserved.",
+      "decimation_algorithm": "VTK vtkQuadricDecimation with TCoords attribute error metric",
+      "source_triangles": 1272792,
+      "source_vertices": 639159,
+      "output": "D:\\DOCUMENTS\\PYTHON_STUFF\\arcstrat\\stratlib\\tools\\layered_viewer\\fixtures\\smb20-test-pits\\assets\\tp1-south-east-sections-textured.glb",
+      "bytes": 11812516,
+      "vertices": 103084,
+      "triangles": 180000,
+      "sha256": "72d54563e32a39d0dfc3dc36a4aa6908dd7decb3336906f910e769bb11ba0139",
+      "colour": [
+        0.18,
+        0.52,
+        0.3,
+        1.0
+      ],
+      "bounds": {
+        "min": [
+          4.903720855712891,
+          -3.5172479152679443,
+          -2.00113844871521
+        ],
+        "max": [
+          6.654058933258057,
+          -1.1933170557022095,
+          -0.40229299664497375
+        ]
+      },
+      "output_triangles": 180000,
+      "output_vertices": 103084,
+      "output_uv_vertices": 103084,
+      "mixed_material_triangles_before_majority": 0,
+      "material_assignment": "Rounded point MaterialId followed by per-triangle majority; mixed-boundary count recorded",
+      "materials": 6,
+      "textures": [
+        {
+          "source": "D:\\EXPORTS\\tp1\\smb20@south_and_east_TP1_sec@.jpg",
+          "source_sha256": "69a2d96f8c770067368d8606346d07fe7905a429ebbe90bdef22b1520aaf5d53",
+          "source_dimensions": [
+            4096,
+            4096
+          ],
+          "output_dimensions": [
+            2048,
+            2048
+          ],
+          "embedded_bytes": 1083962,
+          "embedded_sha256": "d794e8a82dad2128d0ca7928517da69c72fa7c75c682d1dea24cc302ecaec2b5",
+          "max_dimension": 2048,
+          "jpeg_quality": 90
+        },
+        {
+          "source": "D:\\EXPORTS\\tp1\\smb20@south_and_east_TP1_sec@1.jpg",
+          "source_sha256": "045eab4c2ad8fed80bd3a6e5ea29221d57551d91532d3c5a904e77e79f0dde80",
+          "source_dimensions": [
+            4096,
+            4096
+          ],
+          "output_dimensions": [
+            2048,
+            2048
+          ],
+          "embedded_bytes": 1235340,
+          "embedded_sha256": "158afe2adb94f39edcf257eb11e80eb8d58c027fbcb0e53deca109df9d804f3f",
+          "max_dimension": 2048,
+          "jpeg_quality": 90
+        },
+        {
+          "source": "D:\\EXPORTS\\tp1\\smb20@south_and_east_TP1_sec@2.jpg",
+          "source_sha256": "905f756c26403d9f5961de6de412a6a904de8069c7d81e3bbc09085ac3a86315",
+          "source_dimensions": [
+            4096,
+            4096
+          ],
+          "output_dimensions": [
+            2048,
+            2048
+          ],
+          "embedded_bytes": 1105082,
+          "embedded_sha256": "7a05287e4d947a76cdf545915023a177f40954bc141361b6b820560aa2bf0863",
+          "max_dimension": 2048,
+          "jpeg_quality": 90
+        },
+        {
+          "source": "D:\\EXPORTS\\tp1\\smb20@south_and_east_TP1_sec@3.jpg",
+          "source_sha256": "198170b8a1f1ef4321e5e91908997580bad4489d5244833a5b4bc17968ac7fa8",
+          "source_dimensions": [
+            4096,
+            4096
+          ],
+          "output_dimensions": [
+            2048,
+            2048
+          ],
+          "embedded_bytes": 1040611,
+          "embedded_sha256": "36e4bcc3bea8851934fdbfe942fb76bfc6e65d5d35e0c609d2a828a5e4bf29ce",
+          "max_dimension": 2048,
+          "jpeg_quality": 90
+        },
+        {
+          "source": "D:\\EXPORTS\\tp1\\smb20@south_and_east_TP1_sec@4.jpg",
+          "source_sha256": "b1b5409fe3a87ee938f8b40319a2f4e834d6eef143751c568e8d739e57c181d4",
+          "source_dimensions": [
+            4096,
+            4096
+          ],
+          "output_dimensions": [
+            2048,
+            2048
+          ],
+          "embedded_bytes": 1012907,
+          "embedded_sha256": "2706b660649674e4eefaeb09c47f4dbf8f8dcacc6e309a9f1377c4c4a6a5a781",
+          "max_dimension": 2048,
+          "jpeg_quality": 90
+        },
+        {
+          "source": "D:\\EXPORTS\\tp1\\smb20@south_and_east_TP1_sec@5.jpg",
+          "source_sha256": "dbb71571d0c43478fe72c0e3071094f82ceadecd48cbce3e32486b695b08defa",
+          "source_dimensions": [
+            4096,
+            4096
+          ],
+          "output_dimensions": [
+            2048,
+            2048
+          ],
+          "embedded_bytes": 871623,
+          "embedded_sha256": "5c62e542e5966486064d9581056a387ceec8f9ec139bd0a0b76eb22bc0d653fc",
+          "max_dimension": 2048,
+          "jpeg_quality": 90
+        }
+      ]
+    }
+  ],
+  "gis_sources": {
+    "context": {
+      "name": "context",
+      "source_crs": "EPSG:7405",
+      "source_features": 564,
+      "sources": [
+        {
+          "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\plan_view\\1_06 plan.shp",
+          "crs": "EPSG:7405",
+          "geometry_type": "Polygon Z",
+          "features": 108,
+          "has_z": true,
+          "bounds_xy": [
+            368195.68817017716,
+            169325.7409818707,
+            368196.5348942879,
+            169326.73667920748
+          ],
+          "sha256": "4cbd61739e0631c41a9743e34652cba7e47f93285292f6b1ffea5d9fe959a63a",
+          "components": [
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\plan_view\\1_06 plan.dbf",
+              "bytes": 2365,
+              "sha256": "09933c4fccad1fcc5bfdfbd2544f10c2cfe9903cc1904ad5ad430a2323e26d50"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\plan_view\\1_06 plan.prj",
+              "bytes": 874,
+              "sha256": "2a19f04dce0dca31cf9fede41d1fa73271731a793653341b6d19caff0a36f91d"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\plan_view\\1_06 plan.shp",
+              "bytes": 26380,
+              "sha256": "1003ae097a93b5b0f3dc2f41147a2c3cab9072ef659bab10ef44d5c830f20b9d"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\plan_view\\1_06 plan.shx",
+              "bytes": 964,
+              "sha256": "a3ef2f2aa9bdce38baff8b5e286451f9933e85bfe11945d5b88585b273b21dfc"
+            }
+          ]
+        },
+        {
+          "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\plan_view\\2_06.shp",
+          "crs": "EPSG:7405",
+          "geometry_type": "Polygon Z",
+          "features": 35,
+          "has_z": true,
+          "bounds_xy": [
+            368195.4968104037,
+            169323.2201800705,
+            368196.49617161177,
+            169324.14840117036
+          ],
+          "sha256": "7aaecb621fd2e467220a4222a9f41ba7920dea28f02fb761b35590df9f1bd363",
+          "components": [
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\plan_view\\2_06.dbf",
+              "bytes": 657,
+              "sha256": "43aa23025a5edfdb07fd48a3f1d1958205284344fcb4b7019100edba709086df"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\plan_view\\2_06.prj",
+              "bytes": 874,
+              "sha256": "2a19f04dce0dca31cf9fede41d1fa73271731a793653341b6d19caff0a36f91d"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\plan_view\\2_06.shp",
+              "bytes": 11620,
+              "sha256": "d1edf658f91c514e0390a5365c00d05a6772ecf5282ef0f6eff2d13568a27a1d"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\plan_view\\2_06.shx",
+              "bytes": 380,
+              "sha256": "481de82132f4b62d7460c5362f08572cb9860cbab96caed07c1ad386e5cb25be"
+            }
+          ]
+        },
+        {
+          "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\plan_view\\3_06 plan.shp",
+          "crs": "EPSG:7405",
+          "geometry_type": "Polygon Z",
+          "features": 4,
+          "has_z": true,
+          "bounds_xy": [
+            368186.44309628697,
+            169323.9762183827,
+            368187.00662621524,
+            169324.59267098646
+          ],
+          "sha256": "ac07c714dc4b0b8fffd9fef59150c4de47539970457adc7df90b643dbf161c2b",
+          "components": [
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\plan_view\\3_06 plan.dbf",
+              "bytes": 181,
+              "sha256": "45643113477139ab4a9770b0fcf9139ecea5816dc4f2402e8200024fb83ad0cc"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\plan_view\\3_06 plan.prj",
+              "bytes": 874,
+              "sha256": "2a19f04dce0dca31cf9fede41d1fa73271731a793653341b6d19caff0a36f91d"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\plan_view\\3_06 plan.shp",
+              "bytes": 1108,
+              "sha256": "0bc7c8fa9310db853b804426a05bddc01049783ada37e1310a5d8f8df7564f4b"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\plan_view\\3_06 plan.shx",
+              "bytes": 132,
+              "sha256": "dd8046ad463af407e7dfe6f2819335a9f79762b8df4b34e8e9dddb997c60167c"
+            }
+          ]
+        },
+        {
+          "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\plan_view\\3_06 section edge.shp",
+          "crs": "EPSG:7405",
+          "geometry_type": "Polygon Z",
+          "features": 4,
+          "has_z": true,
+          "bounds_xy": [
+            368187.0090694443,
+            169323.9387127976,
+            368187.2886902846,
+            169324.9407178301
+          ],
+          "sha256": "3f3e7737a074cd80faf959a142a91dd2cc6b81397d54f96275da07bbcb85e7f4",
+          "components": [
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\plan_view\\3_06 section edge.dbf",
+              "bytes": 213,
+              "sha256": "2841ff594a0e2940d9119c7fcaa271d566cb668514027023c16935486e1186b6"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\plan_view\\3_06 section edge.prj",
+              "bytes": 874,
+              "sha256": "2a19f04dce0dca31cf9fede41d1fa73271731a793653341b6d19caff0a36f91d"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\plan_view\\3_06 section edge.shp",
+              "bytes": 1180,
+              "sha256": "cbf2c3a77a3668945304f0fb102ed1320ef6a1b1ad8c29ae52f93fcbfbe915dd"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\plan_view\\3_06 section edge.shx",
+              "bytes": 132,
+              "sha256": "36b139e2931dedc4a429402d44463539ab0ff8993d8526c05d2c746862f8c329"
+            }
+          ]
+        },
+        {
+          "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\plan_view\\3_12 plan.shp",
+          "crs": "EPSG:7405",
+          "geometry_type": "Polygon Z",
+          "features": 125,
+          "has_z": true,
+          "bounds_xy": [
+            368186.5956900587,
+            169324.18695383007,
+            368187.0565246766,
+            169324.66289237357
+          ],
+          "sha256": "4ecc4630a171a95e1a93fbded1a86936b353249bbc585fa84962aa03a043596b",
+          "components": [
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\plan_view\\3_12 plan.dbf",
+              "bytes": 2722,
+              "sha256": "c02661ad4df46e319cee1313235ea0514d20b97e64108d114b1f7b7297fbd872"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\plan_view\\3_12 plan.prj",
+              "bytes": 874,
+              "sha256": "2a19f04dce0dca31cf9fede41d1fa73271731a793653341b6d19caff0a36f91d"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\plan_view\\3_12 plan.shp",
+              "bytes": 28060,
+              "sha256": "c0a02c5428ab80c2c25f71dcae5f16d73855125de171542467e1e38fe6087a3b"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\plan_view\\3_12 plan.shx",
+              "bytes": 1100,
+              "sha256": "c9a9ed7ee45c57a8928fb1dac5afe6583c6faa0e57de71b4e756e42c3ba56ad1"
+            }
+          ]
+        },
+        {
+          "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\plan_view\\4_10.shp",
+          "crs": "EPSG:7405",
+          "geometry_type": "Polygon Z",
+          "features": 29,
+          "has_z": true,
+          "bounds_xy": [
+            368174.04487503757,
+            169325.0086330613,
+            368174.7561954936,
+            169325.58067169506
+          ],
+          "sha256": "d7ed1d8b53bbeaf839bd31ecdbf80640e55e304bfd6326b5889026210a985407",
+          "components": [
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\plan_view\\4_10.dbf",
+              "bytes": 561,
+              "sha256": "587c3e25eac95a6c648b940b4c1fa97e86df906a23af68b7c25b72ef8285321d"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\plan_view\\4_10.prj",
+              "bytes": 874,
+              "sha256": "2a19f04dce0dca31cf9fede41d1fa73271731a793653341b6d19caff0a36f91d"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\plan_view\\4_10.shp",
+              "bytes": 7900,
+              "sha256": "37d185140889065b503b77e8b781e08e27e26450fa9e417afee55b5a81f2f36e"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\plan_view\\4_10.shx",
+              "bytes": 332,
+              "sha256": "d5f82fb90fc53a067e238f9bae1dd603b5da4e518d2ab16720e66c09f4babdc0"
+            }
+          ]
+        },
+        {
+          "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\plan_view\\6_17.shp",
+          "crs": "EPSG:7405",
+          "geometry_type": "Polygon Z",
+          "features": 206,
+          "has_z": true,
+          "bounds_xy": [
+            368188.1436866441,
+            169326.34847184303,
+            368189.1541595362,
+            169327.22729950285
+          ],
+          "sha256": "679e08c053f79f1305abff202ec750cc7fb6bc029c0f8b02bb2ebe704b3d3c9c",
+          "components": [
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\plan_view\\6_17.dbf",
+              "bytes": 3393,
+              "sha256": "2302a733ff3fb16aebc9fa3b03a102c48d89ba1f3a1e3dee137a0d6e12dcc304"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\plan_view\\6_17.prj",
+              "bytes": 874,
+              "sha256": "2a19f04dce0dca31cf9fede41d1fa73271731a793653341b6d19caff0a36f91d"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\plan_view\\6_17.shp",
+              "bytes": 48172,
+              "sha256": "b0ddb1458291f45911e8570fda3684cb904c12b45d81d383b8641c24d6696c5f"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\plan_view\\6_17.shx",
+              "bytes": 1748,
+              "sha256": "e277e9c55943b7d08c17794726910c743c79492bcd1deaf0387cb0d75ba6810a"
+            }
+          ]
+        },
+        {
+          "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\plan_view\\TR1 cobbles.shp",
+          "crs": "EPSG:7405",
+          "geometry_type": "Polygon Z",
+          "features": 1,
+          "has_z": true,
+          "bounds_xy": [
+            368169.381292146,
+            169330.07666762645,
+            368172.82494862843,
+            169333.26590982103
+          ],
+          "sha256": "cd9840d80b45c5f710ef027388f9e837e6429f37b0a104270ea30c20ac466cc6",
+          "components": [
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\plan_view\\TR1 cobbles.dbf",
+              "bytes": 120,
+              "sha256": "8670261af1a730d4bcea2029560b3eb6bce759c5aca2bf8e51331f050cf9ba97"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\plan_view\\TR1 cobbles.prj",
+              "bytes": 874,
+              "sha256": "2a19f04dce0dca31cf9fede41d1fa73271731a793653341b6d19caff0a36f91d"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\plan_view\\TR1 cobbles.shp",
+              "bytes": 460,
+              "sha256": "3a60847216964d11b7a2057327a4070081b6666df9afeaa1b19c43432b99e4cc"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\plan_view\\TR1 cobbles.shx",
+              "bytes": 108,
+              "sha256": "78cfccec9da50e71b840acda03477009e1d10ec2b3f789b2505a3f8273bf9507"
+            }
+          ]
+        },
+        {
+          "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\plan_view\\TR1 gravestone paving.shp",
+          "crs": "EPSG:7405",
+          "geometry_type": "Polygon Z",
+          "features": 52,
+          "has_z": true,
+          "bounds_xy": [
+            368169.545283738,
+            169326.29702449043,
+            368177.22155875724,
+            169330.20413190383
+          ],
+          "sha256": "a3f6386ff40ed70e170c0ce0f6aaff0760c90eba7e95ab20f2505dd8848e78f6",
+          "components": [
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\plan_view\\TR1 gravestone paving.dbf",
+              "bytes": 1813,
+              "sha256": "972c923e7a8ee4675fbb292e343e2be17d7d696e3c8517e0d356b0481daaf66d"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\plan_view\\TR1 gravestone paving.prj",
+              "bytes": 874,
+              "sha256": "2a19f04dce0dca31cf9fede41d1fa73271731a793653341b6d19caff0a36f91d"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\plan_view\\TR1 gravestone paving.shp",
+              "bytes": 10996,
+              "sha256": "0d77cc3f82bc4ef289729fd2f32f064fb4c9d98024d2c60b337cdffdc856ee48"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\plan_view\\TR1 gravestone paving.shx",
+              "bytes": 516,
+              "sha256": "3e49a3b0be88a31f7203073e7e22efef8f3c8ce1e6e0f5bb8d3255fe1444565d"
+            }
+          ]
+        }
+      ],
+      "fill": {
+        "path": "D:\\DOCUMENTS\\PYTHON_STUFF\\arcstrat\\stratlib\\tools\\layered_viewer\\fixtures\\smb20-test-pits\\assets\\context-polygons.glb",
+        "sha256": "6ce6caabc61336dc15820107f5475e51671747510d380c9150786fb2d37c0495",
+        "bytes": 173280,
+        "vertices": 6147,
+        "triangles": 2049,
+        "bounds": {
+          "min": [
+            -20.61870765686035,
+            -2.928941488265991,
+            -8.265910148620605
+          ],
+          "max": [
+            6.5348944664001465,
+            -1.7665258646011353,
+            1.7798199653625488
+          ]
+        }
+      },
+      "outline": {
+        "path": "D:\\DOCUMENTS\\PYTHON_STUFF\\arcstrat\\stratlib\\tools\\layered_viewer\\fixtures\\smb20-test-pits\\assets\\context-outlines.glb",
+        "sha256": "a2766bea6f07ecd9a62ae9c4b7f61652e7a2705c4a82f5c0ecf6e7eeb749dc6f",
+        "bytes": 81552,
+        "segments": 3368,
+        "vertices": 6736,
+        "bounds": {
+          "min": [
+            -20.61870765686035,
+            -2.928941488265991,
+            -8.265910148620605
+          ],
+          "max": [
+            6.5348944664001465,
+            -1.7665258646011353,
+            1.7798199653625488
+          ]
+        }
+      }
+    },
+    "hachures": {
+      "name": "hachures",
+      "source_crs": "EPSG:7405",
+      "source_features": 61,
+      "simplification_tolerance_m": 0.0,
+      "sources": [
+        {
+          "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\plan_view\\2_02 hachure.shp",
+          "crs": "EPSG:7405",
+          "geometry_type": "Polygon Z",
+          "features": 3,
+          "has_z": true,
+          "bounds_xy": [
+            368195.59395906643,
+            169323.28573574373,
+            368196.36552094645,
+            169323.54231736995
+          ],
+          "sha256": "c99bf2ee27ea699117ef5a00662667d2628afe93175f6ea37adae5345b7a8ce8",
+          "components": [
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\plan_view\\2_02 hachure.dbf",
+              "bytes": 169,
+              "sha256": "bb818a428e0461ee1d0ad2b8d835a48d9b97a6f5642055df676bdbe754c8496e"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\plan_view\\2_02 hachure.prj",
+              "bytes": 874,
+              "sha256": "2a19f04dce0dca31cf9fede41d1fa73271731a793653341b6d19caff0a36f91d"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\plan_view\\2_02 hachure.shp",
+              "bytes": 748,
+              "sha256": "0c6ac4594861ef2ae5a0a031e63ee1ea07c15b4701008a4534b31a09aee78b74"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\plan_view\\2_02 hachure.shx",
+              "bytes": 124,
+              "sha256": "4aaa4bc897f4b2cad86b26f707e021d6328bcb7e354338977d4621218b01ee13"
+            }
+          ]
+        },
+        {
+          "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\plan_view\\2_04 hachure.shp",
+          "crs": "EPSG:7405",
+          "geometry_type": "Polygon Z",
+          "features": 3,
+          "has_z": true,
+          "bounds_xy": [
+            368195.6140975322,
+            169323.63652193738,
+            368196.3785302271,
+            169323.78514832206
+          ],
+          "sha256": "77fc653d4cc7de9ee3edae0e6398ab04b9de544f319f00816ad4799012d1156b",
+          "components": [
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\plan_view\\2_04 hachure.dbf",
+              "bytes": 169,
+              "sha256": "7c38b086574b88aa06c66365201e2ed52f2c5d7fe9b565efec64a9156f89719d"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\plan_view\\2_04 hachure.prj",
+              "bytes": 874,
+              "sha256": "2a19f04dce0dca31cf9fede41d1fa73271731a793653341b6d19caff0a36f91d"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\plan_view\\2_04 hachure.shp",
+              "bytes": 748,
+              "sha256": "3177bb603032d5c45e1f415343bbf85557de180c81a490c79b40ff42652a9bf1"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\plan_view\\2_04 hachure.shx",
+              "bytes": 124,
+              "sha256": "4aaa4bc897f4b2cad86b26f707e021d6328bcb7e354338977d4621218b01ee13"
+            }
+          ]
+        },
+        {
+          "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\plan_view\\6_03 hachure.shp",
+          "crs": "EPSG:7405",
+          "geometry_type": "Polygon Z",
+          "features": 6,
+          "has_z": true,
+          "bounds_xy": [
+            368188.3599557154,
+            169326.92855369544,
+            368189.1247665933,
+            169327.07350095967
+          ],
+          "sha256": "1f198269142f0f3846735e2842cd78c2de217cc2733ad4b7c3db60d008ac1251",
+          "components": [
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\plan_view\\6_03 hachure.dbf",
+              "bytes": 241,
+              "sha256": "fbbbe2f86fa85304d9d405be4086fe77fbe33fab38d423b5f84af8b40b27eab5"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\plan_view\\6_03 hachure.prj",
+              "bytes": 874,
+              "sha256": "2a19f04dce0dca31cf9fede41d1fa73271731a793653341b6d19caff0a36f91d"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\plan_view\\6_03 hachure.shp",
+              "bytes": 1396,
+              "sha256": "3197dd844c90e267e08d443640fdcd6f9f684be81aa29e7b8c71eb383ebf5b44"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\plan_view\\6_03 hachure.shx",
+              "bytes": 148,
+              "sha256": "e31f19a6067ae7c55095ccb90c50e6082fd3dacefda7adc77dceef5473997f69"
+            }
+          ]
+        },
+        {
+          "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\plan_view\\6_05 hachure.shp",
+          "crs": "EPSG:7405",
+          "geometry_type": "Polygon Z",
+          "features": 6,
+          "has_z": true,
+          "bounds_xy": [
+            368188.12419954984,
+            169326.37347748925,
+            368188.40043914306,
+            169326.998723753
+          ],
+          "sha256": "d7b0148fbde1f32d825a922ef7738f592dfb7b2799d828ed393b06717889061a",
+          "components": [
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\plan_view\\6_05 hachure.dbf",
+              "bytes": 241,
+              "sha256": "7308bf927e573c5c015ed8f7649d10381baf7b142e9cee0527c1faaf35782038"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\plan_view\\6_05 hachure.prj",
+              "bytes": 874,
+              "sha256": "2a19f04dce0dca31cf9fede41d1fa73271731a793653341b6d19caff0a36f91d"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\plan_view\\6_05 hachure.shp",
+              "bytes": 1420,
+              "sha256": "a56d9f1420b83d1a989d0c677b4b7b97c1f448bff608156e5729850e178013c7"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\plan_view\\6_05 hachure.shx",
+              "bytes": 148,
+              "sha256": "1dcf50b812ab9cb51b5d153128b102904d5c06caf2cd604f9bca42831cf00b1f"
+            }
+          ]
+        },
+        {
+          "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\plan_view\\6_10 hachure.shp",
+          "crs": "EPSG:7405",
+          "geometry_type": "Polygon Z",
+          "features": 4,
+          "has_z": true,
+          "bounds_xy": [
+            368188.7851637417,
+            169326.53790310427,
+            368188.9642640815,
+            169326.75641964554
+          ],
+          "sha256": "0b4c29d20f8a543301c57191fd0d235c58d6936937a90774e786bc280a688852",
+          "components": [
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\plan_view\\6_10 hachure.dbf",
+              "bytes": 193,
+              "sha256": "852a1c708f535b8016003aaa6bc44805fd9e278c691161b351ce21a2c23c678a"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\plan_view\\6_10 hachure.prj",
+              "bytes": 874,
+              "sha256": "2a19f04dce0dca31cf9fede41d1fa73271731a793653341b6d19caff0a36f91d"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\plan_view\\6_10 hachure.shp",
+              "bytes": 1060,
+              "sha256": "8c1ff1a8114cf08653bdf5feabdadced9bfcf690bd0dbf11c4e1816da4c9b183"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\plan_view\\6_10 hachure.shx",
+              "bytes": 132,
+              "sha256": "b69865fd3c82c2a6e091137f0b3a94b4ea9859975caa9334590f9e208d34bd55"
+            }
+          ]
+        },
+        {
+          "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\plan_view\\7_03 hachure.shp",
+          "crs": "EPSG:7405",
+          "geometry_type": "Polygon Z",
+          "features": 9,
+          "has_z": true,
+          "bounds_xy": [
+            368184.88002735254,
+            169327.2845452679,
+            368185.49918278266,
+            169328.0320566456
+          ],
+          "sha256": "8924f085bb94d2cdd645c0bf2d06abea206f0ef512add73549118bf6383c3a50",
+          "components": [
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\plan_view\\7_03 hachure.dbf",
+              "bytes": 313,
+              "sha256": "3f091df52761c7bc31965441ea1ac204d2dc5f5e8cbdaabcef745c5bea810e02"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\plan_view\\7_03 hachure.prj",
+              "bytes": 874,
+              "sha256": "2a19f04dce0dca31cf9fede41d1fa73271731a793653341b6d19caff0a36f91d"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\plan_view\\7_03 hachure.shp",
+              "bytes": 2212,
+              "sha256": "24846665d1f397deccbffa06999d177ec03ea22cf02d90b099b63f061f81937f"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\plan_view\\7_03 hachure.shx",
+              "bytes": 172,
+              "sha256": "c5231b11467b7d6c35d75b048caa4b8cebcb3d25ce2373f6c913416748d79492"
+            }
+          ]
+        },
+        {
+          "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\plan_view\\7_05 hachure.shp",
+          "crs": "EPSG:7405",
+          "geometry_type": "Polygon Z",
+          "features": 17,
+          "has_z": true,
+          "bounds_xy": [
+            368184.9090601417,
+            169327.28631135178,
+            368185.55151408,
+            169328.03327117005
+          ],
+          "sha256": "34a3822ca3300cdcf9c91946c8b0da3fd141cb7408c1942e82379258f998fb4f",
+          "components": [
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\plan_view\\7_05 hachure.dbf",
+              "bytes": 505,
+              "sha256": "0449ffc2575796881b84a80cfe7418f5caed4b19ed618cbd1a34c52fb60d85b9"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\plan_view\\7_05 hachure.prj",
+              "bytes": 874,
+              "sha256": "2a19f04dce0dca31cf9fede41d1fa73271731a793653341b6d19caff0a36f91d"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\plan_view\\7_05 hachure.shp",
+              "bytes": 3604,
+              "sha256": "555dcde8fabbb0e5c57c4239fc041c7b35413680c0c6d6657a91e9ecc6db91a5"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\plan_view\\7_05 hachure.shx",
+              "bytes": 236,
+              "sha256": "0294365ae3db1ea664ebb9de249c46a24465ebbdaa0d9850ceff45f5fd113c97"
+            }
+          ]
+        },
+        {
+          "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\plan_view\\7_24 hachure.shp",
+          "crs": "EPSG:7405",
+          "geometry_type": "Polygon Z",
+          "features": 9,
+          "has_z": true,
+          "bounds_xy": [
+            368184.6917507793,
+            169325.9553621106,
+            368185.05625975115,
+            169326.75169781188
+          ],
+          "sha256": "5db1971689fa8359ed18aae7d64be11f02c7fac77063d954d378987b03bc7417",
+          "components": [
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\plan_view\\7_24 hachure.dbf",
+              "bytes": 313,
+              "sha256": "c4a4b32a8a9de119117d069d5a58dc74d426acbcf88a1953f215a5a7500576b5"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\plan_view\\7_24 hachure.prj",
+              "bytes": 874,
+              "sha256": "2a19f04dce0dca31cf9fede41d1fa73271731a793653341b6d19caff0a36f91d"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\plan_view\\7_24 hachure.shp",
+              "bytes": 2044,
+              "sha256": "f652599f7950ad50822425c897076986af5f469cb23118b86948c1fe5a61f78c"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\plan_view\\7_24 hachure.shx",
+              "bytes": 172,
+              "sha256": "8237bc8270f1f7001e5282f8117fee47224c756a84f577162981cff9f875e491"
+            }
+          ]
+        },
+        {
+          "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\plan_view\\TP6 feature hachure.shp",
+          "crs": "EPSG:7405",
+          "geometry_type": "Polygon Z",
+          "features": 4,
+          "has_z": true,
+          "bounds_xy": [
+            368188.311287008,
+            169326.40058525288,
+            368189.04147025157,
+            169327.2064666012
+          ],
+          "sha256": "90473bb934e9b42d4860c7f29161cb4196a66bbdd77f42266b72702210202dff",
+          "components": [
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\plan_view\\TP6 feature hachure.dbf",
+              "bytes": 221,
+              "sha256": "5a1b40f403502302e4f82f07986f7cfeb12da59e625ee5998ed91b9c21e68ce9"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\plan_view\\TP6 feature hachure.prj",
+              "bytes": 874,
+              "sha256": "2a19f04dce0dca31cf9fede41d1fa73271731a793653341b6d19caff0a36f91d"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\plan_view\\TP6 feature hachure.shp",
+              "bytes": 772,
+              "sha256": "4eb51b678f02114668c24668eeaf1cbfd4095b17c7d2fee741d01d4489e51790"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\plan_view\\TP6 feature hachure.shx",
+              "bytes": 132,
+              "sha256": "ea77d3fb07ab470f17e5d90ab5c5f464c000f581c75fbc69be5ffe496de68c5d"
+            }
+          ]
+        }
+      ],
+      "path": "D:\\DOCUMENTS\\PYTHON_STUFF\\arcstrat\\stratlib\\tools\\layered_viewer\\fixtures\\smb20-test-pits\\assets\\hachures.glb",
+      "sha256": "b3d0c1bc022e1269b50c833ce2d9f4aa9789b4f99cc7f15b1de16e1ba020e6c3",
+      "bytes": 7956,
+      "segments": 302,
+      "vertices": 604,
+      "bounds": {
+        "min": [
+          -5.308248996734619,
+          -3.4877376556396484,
+          -3.033271074295044
+        ],
+        "max": [
+          6.378530025482178,
+          -2.013132333755493,
+          1.7142642736434937
+        ]
+      }
+    },
+    "spits": {
+      "name": "spit-outlines",
+      "source_crs": "EPSG:7405",
+      "source_features": 108,
+      "simplification_tolerance_m": 0.0,
+      "sources": [
+        {
+          "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\1_04.shp",
+          "crs": "EPSG:7405",
+          "geometry_type": "Polygon Z",
+          "features": 1,
+          "has_z": true,
+          "bounds_xy": [
+            368195.7106094896,
+            169326.0533955835,
+            368196.5506618339,
+            169326.7993965175
+          ],
+          "sha256": "f4b728859a214ab7e9382a0e18a356785f557e04a94b0359bd3bbb0d31ea25af",
+          "components": [
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\1_04.dbf",
+              "bytes": 113,
+              "sha256": "16cfb61cb7fa98c12bb811ba18884a9a30b79ba3349650e997d1a5ef0a3e7dbe"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\1_04.prj",
+              "bytes": 874,
+              "sha256": "2a19f04dce0dca31cf9fede41d1fa73271731a793653341b6d19caff0a36f91d"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\1_04.shp",
+              "bytes": 508,
+              "sha256": "8c875d6b5b94c480692a38800b401e7436e05ca2e6738fe1bc28198d4f4e9a16"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\1_04.shx",
+              "bytes": 108,
+              "sha256": "317d2630b6af27bb72ad910fb7c80df7e406ffe1331fc7c766bdf3524fc80f82"
+            }
+          ]
+        },
+        {
+          "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\1_05.shp",
+          "crs": "EPSG:7405",
+          "geometry_type": "Polygon Z",
+          "features": 1,
+          "has_z": true,
+          "bounds_xy": [
+            368195.6943943045,
+            169325.70119322554,
+            368196.5879544189,
+            169326.77385226192
+          ],
+          "sha256": "54c17b363aa84ee7eb04a9eda2ac0b7b105bd6667c323a7580621b0cdda7c753",
+          "components": [
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\1_05.dbf",
+              "bytes": 113,
+              "sha256": "fa887cefd1081c3cbf58e6d9d160f5049f15707b2dc39d37568c5f51a89f1dac"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\1_05.prj",
+              "bytes": 874,
+              "sha256": "2a19f04dce0dca31cf9fede41d1fa73271731a793653341b6d19caff0a36f91d"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\1_05.shp",
+              "bytes": 1276,
+              "sha256": "d42a2e7b365679cca335bd9f50b5dc1337fbacfdb5ca396289380f42d2c9444e"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\1_05.shx",
+              "bytes": 108,
+              "sha256": "cedf4d6ae5e862b79cd6d553f6f52b50bf33bb2a3bb80e0441c237d0d1dd0991"
+            }
+          ]
+        },
+        {
+          "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\1_07.shp",
+          "crs": "EPSG:7405",
+          "geometry_type": "Polygon Z",
+          "features": 1,
+          "has_z": true,
+          "bounds_xy": [
+            368195.7789176308,
+            169325.7886134892,
+            368196.55031563644,
+            169326.7356260831
+          ],
+          "sha256": "5455ade0995aff7835db6366ff67494f332b2514c84f49644a3ad3d84809cc2d",
+          "components": [
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\1_07.dbf",
+              "bytes": 113,
+              "sha256": "98673e3abc39ce2a8d19cc7e41f71a0e34aa7f607780a71261dca4453594a834"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\1_07.prj",
+              "bytes": 874,
+              "sha256": "2a19f04dce0dca31cf9fede41d1fa73271731a793653341b6d19caff0a36f91d"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\1_07.shp",
+              "bytes": 1348,
+              "sha256": "ab1b091e139bd422b0cc9053490ba03c2cf99bb28195bae820b4b7c609cfa496"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\1_07.shx",
+              "bytes": 108,
+              "sha256": "4b37d85e326d49c1d0c0d4b6da468f86b497345ebfbe87fa41b3ba0aacddb893"
+            }
+          ]
+        },
+        {
+          "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\1_09.shp",
+          "crs": "EPSG:7405",
+          "geometry_type": "Polygon Z",
+          "features": 1,
+          "has_z": true,
+          "bounds_xy": [
+            368195.8414947083,
+            169325.89407515305,
+            368196.4834719369,
+            169326.73314000835
+          ],
+          "sha256": "eae089007c6bcd6d8cda385b98a54da0f9597e4036675e823b58aaf980055665",
+          "components": [
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\1_09.dbf",
+              "bytes": 113,
+              "sha256": "8424aa950408c0760a006af801007fb7f9cbcb9f63c74679f007b5f3ef584e94"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\1_09.prj",
+              "bytes": 874,
+              "sha256": "2a19f04dce0dca31cf9fede41d1fa73271731a793653341b6d19caff0a36f91d"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\1_09.shp",
+              "bytes": 1108,
+              "sha256": "7782f549488547758d728f123b038b093125565e7a3ae55be43a93002641d644"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\1_09.shx",
+              "bytes": 108,
+              "sha256": "f963914889b6e6973decee64f0748edbddc3b464d19b5bf3207d8f615dee4b56"
+            }
+          ]
+        },
+        {
+          "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\2_03.shp",
+          "crs": "EPSG:7405",
+          "geometry_type": "Polygon Z",
+          "features": 1,
+          "has_z": true,
+          "bounds_xy": [
+            368195.56262061925,
+            169323.18579182855,
+            368196.3863485782,
+            169323.5106269162
+          ],
+          "sha256": "9ecf1a1b2949aa9d32281a028cdd27543aa62ebd6c9c406a0406ce4f590ed77b",
+          "components": [
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\2_03.dbf",
+              "bytes": 113,
+              "sha256": "772522eab000b903a39473f993ba043b29b7792ebec34da47391b0ab3009a228"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\2_03.prj",
+              "bytes": 874,
+              "sha256": "2a19f04dce0dca31cf9fede41d1fa73271731a793653341b6d19caff0a36f91d"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\2_03.shp",
+              "bytes": 652,
+              "sha256": "93f46314684cd73877e4d1bfc621e8c9e3c7d7f2e3bcd846d077cd3d2c1b3a63"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\2_03.shx",
+              "bytes": 108,
+              "sha256": "c5cb38a578308cedcc29ef3bc7ebe91354b33507fcfa2fdafb47096f82c9b0ff"
+            }
+          ]
+        },
+        {
+          "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\2_04.shp",
+          "crs": "EPSG:7405",
+          "geometry_type": "Polygon Z",
+          "features": 1,
+          "has_z": true,
+          "bounds_xy": [
+            368195.5283385294,
+            169323.6290389927,
+            368196.4193213376,
+            169324.13132498876
+          ],
+          "sha256": "79fee35e7e79047bc79e4481ebb698be698dcb8bc0c4c3a4b8f14cafe7c60301",
+          "components": [
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\2_04.dbf",
+              "bytes": 113,
+              "sha256": "437a271f4507e3b8516cf4936e4582dc87bb6f5e37bd09779ae253fb7227feff"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\2_04.prj",
+              "bytes": 874,
+              "sha256": "2a19f04dce0dca31cf9fede41d1fa73271731a793653341b6d19caff0a36f91d"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\2_04.shp",
+              "bytes": 628,
+              "sha256": "c54e6c8b5ac55946a2006a41b1a3e30f7b882ae391c0f9ae5d148c201a443565"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\2_04.shx",
+              "bytes": 108,
+              "sha256": "74db2ad668a95baec60764493145f89c640e73e0afd28bbfc4468870b7908c57"
+            }
+          ]
+        },
+        {
+          "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\2_05.shp",
+          "crs": "EPSG:7405",
+          "geometry_type": "Polygon Z",
+          "features": 1,
+          "has_z": true,
+          "bounds_xy": [
+            368195.5278412019,
+            169323.35739403634,
+            368196.4093207435,
+            169323.73138281956
+          ],
+          "sha256": "dadfe9713193ca1eeab9a7c86e31169158983a3a810169d6f730161c833bc69b",
+          "components": [
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\2_05.dbf",
+              "bytes": 113,
+              "sha256": "11246ef96b610fb0da86ca17df3d5a70a70ae05c07d2e361e859755cad13d594"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\2_05.prj",
+              "bytes": 874,
+              "sha256": "2a19f04dce0dca31cf9fede41d1fa73271731a793653341b6d19caff0a36f91d"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\2_05.shp",
+              "bytes": 532,
+              "sha256": "9fec8c6a1d5d5ecda8a33ab9bd4d12b089e2f782e84d07976b92233d845f156b"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\2_05.shx",
+              "bytes": 108,
+              "sha256": "bcb2cf877af15b289bfe041014f65a3cc570f974dcb0bbe7778f3f899cbf7519"
+            }
+          ]
+        },
+        {
+          "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\2_06_lower.shp",
+          "crs": "EPSG:7405",
+          "geometry_type": "Polygon Z",
+          "features": 15,
+          "has_z": true,
+          "bounds_xy": [
+            368195.5073105769,
+            169323.27908626475,
+            368196.4477415167,
+            169324.0900696036
+          ],
+          "sha256": "5ffab78db65df2e1652dc9d16352de46f7d5063d400a7eaa38b02520f8fd522d",
+          "components": [
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\2_06_lower.dbf",
+              "bytes": 427,
+              "sha256": "f4612aec7dcae826de38aa4d60957798c223bd55a984f9172fa19f0f378b3548"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\2_06_lower.prj",
+              "bytes": 874,
+              "sha256": "2a19f04dce0dca31cf9fede41d1fa73271731a793653341b6d19caff0a36f91d"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\2_06_lower.shp",
+              "bytes": 4420,
+              "sha256": "6453a17850968d87dace3548fb2f40c4b29da2c261e87d8cc1376e6308471fa7"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\2_06_lower.shx",
+              "bytes": 220,
+              "sha256": "17ad92aa15837a0c66406b79fe15aa159ec602e790f07c2e30e937f880d4dd18"
+            }
+          ]
+        },
+        {
+          "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\3_02.shp",
+          "crs": "EPSG:7405",
+          "geometry_type": "Polygon Z",
+          "features": 1,
+          "has_z": true,
+          "bounds_xy": [
+            368186.36127049907,
+            169323.88941268253,
+            368187.3963175597,
+            169325.07044169254
+          ],
+          "sha256": "147a9d550226612fcaf975c984716d30e7f318910c76cf9335f8e55bd416c339",
+          "components": [
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\3_02.dbf",
+              "bytes": 113,
+              "sha256": "aac0f6885435c1c47b9f16c338f56fcac2744fabfe3984b73b588bb051a1e548"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\3_02.prj",
+              "bytes": 874,
+              "sha256": "2a19f04dce0dca31cf9fede41d1fa73271731a793653341b6d19caff0a36f91d"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\3_02.shp",
+              "bytes": 772,
+              "sha256": "d2dcd3c5ae8d80f532bdc2fc56a2658d9f501508c0ed30b41dcbb9d25eb567fa"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\3_02.shx",
+              "bytes": 108,
+              "sha256": "d91e3db9e6bef47c6121da5faf2efc9025f280816f21ab2a52670b26cd60113e"
+            }
+          ]
+        },
+        {
+          "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\3_03.shp",
+          "crs": "EPSG:7405",
+          "geometry_type": "Polygon Z",
+          "features": 1,
+          "has_z": true,
+          "bounds_xy": [
+            368186.35347265366,
+            169323.91054198574,
+            368187.2716579812,
+            169325.00433524474
+          ],
+          "sha256": "d76b072f064bc14f2be98135a733045b683aa844ccb2d66fa65bb2b2d7c98e29",
+          "components": [
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\3_03.dbf",
+              "bytes": 113,
+              "sha256": "838233fd91cf2eb24eae8d95df666389c0044b258f05c6e68af5261dfe5d0b02"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\3_03.prj",
+              "bytes": 874,
+              "sha256": "2a19f04dce0dca31cf9fede41d1fa73271731a793653341b6d19caff0a36f91d"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\3_03.shp",
+              "bytes": 892,
+              "sha256": "93e448627b14d27013c346daf501c840fd984e527535362aa22decb0623bd549"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\3_03.shx",
+              "bytes": 108,
+              "sha256": "6005e6de53b26dd837d8be1235ed745588c928b43bce64457c7d06dbd8b6f6a5"
+            }
+          ]
+        },
+        {
+          "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\3_04cut.shp",
+          "crs": "EPSG:7405",
+          "geometry_type": "LineString Z",
+          "features": 1,
+          "has_z": true,
+          "bounds_xy": [
+            368186.3946791653,
+            169324.20932116424,
+            368187.18280338595,
+            169324.3030365958
+          ],
+          "sha256": "c70e230fa8e5a55ff9753863e62a7d5c5920f77eedfc979457de3f995b17f56d",
+          "components": [
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\3_04cut.dbf",
+              "bytes": 116,
+              "sha256": "c2b1de454f4e88ac734fe9e183b06979620855889bab14ebd9b4ff37e290cf85"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\3_04cut.prj",
+              "bytes": 874,
+              "sha256": "2a19f04dce0dca31cf9fede41d1fa73271731a793653341b6d19caff0a36f91d"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\3_04cut.shp",
+              "bytes": 412,
+              "sha256": "f3e7bc09417e9c606bb4fd319c43c6dfe1d0924d1680bba21e856e962aa85484"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\3_04cut.shx",
+              "bytes": 108,
+              "sha256": "6af6c97d27a0c412f4831d9202daec4da3ccc622c197d3787dedfe4492126423"
+            }
+          ]
+        },
+        {
+          "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\3_04layer.shp",
+          "crs": "EPSG:7405",
+          "geometry_type": "Polygon Z",
+          "features": 1,
+          "has_z": true,
+          "bounds_xy": [
+            368186.3817416571,
+            169324.0164443414,
+            368187.23757452716,
+            169324.79282316306
+          ],
+          "sha256": "f99ca7c8d131f248a5ecc3cf05c8f64ee31f4e30cd06b74a726ab3de9ba520b3",
+          "components": [
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\3_04layer.dbf",
+              "bytes": 118,
+              "sha256": "6fbd0e1d4ff4f4cdddde9f9a24f42d4ad628b6e5d1f403e0f7fbece237ffebb3"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\3_04layer.prj",
+              "bytes": 874,
+              "sha256": "2a19f04dce0dca31cf9fede41d1fa73271731a793653341b6d19caff0a36f91d"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\3_04layer.shp",
+              "bytes": 772,
+              "sha256": "d50563634e0eb6cdee5e3cd98f9bbbecdb565a1987ea077f31f9641e4eebf305"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\3_04layer.shx",
+              "bytes": 108,
+              "sha256": "d91e3db9e6bef47c6121da5faf2efc9025f280816f21ab2a52670b26cd60113e"
+            }
+          ]
+        },
+        {
+          "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\3_05.shp",
+          "crs": "EPSG:7405",
+          "geometry_type": "Polygon Z",
+          "features": 1,
+          "has_z": true,
+          "bounds_xy": [
+            368186.36272564385,
+            169323.92401244835,
+            368187.18994562206,
+            169324.86078404996
+          ],
+          "sha256": "975c276e756b96de4691d5238e1ac4e6c70b1aba1068ecd5ab09d602a79bffd5",
+          "components": [
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\3_05.dbf",
+              "bytes": 113,
+              "sha256": "dcac3b94676ea36daeee051e85d4f3baef42be258eec74efd3675e3d72241562"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\3_05.prj",
+              "bytes": 874,
+              "sha256": "2a19f04dce0dca31cf9fede41d1fa73271731a793653341b6d19caff0a36f91d"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\3_05.shp",
+              "bytes": 652,
+              "sha256": "d11ace6d65d82abbd358332732f82c7f41a3f7b90276906316d2b25a2cbca1ce"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\3_05.shx",
+              "bytes": 108,
+              "sha256": "c5cb38a578308cedcc29ef3bc7ebe91354b33507fcfa2fdafb47096f82c9b0ff"
+            }
+          ]
+        },
+        {
+          "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\3_07.shp",
+          "crs": "EPSG:7405",
+          "geometry_type": "Polygon Z",
+          "features": 1,
+          "has_z": true,
+          "bounds_xy": [
+            368186.45451424323,
+            169323.9997533748,
+            368187.1910396343,
+            169324.91601764955
+          ],
+          "sha256": "be50c032cfe514eb593528f559e4aa6b83a3057d50f5ef23d85ac8a4314f1d2a",
+          "components": [
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\3_07.dbf",
+              "bytes": 113,
+              "sha256": "5d4dbd360e80858adbdb177572c91db107226175536a57faadd200d51b46858d"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\3_07.prj",
+              "bytes": 874,
+              "sha256": "2a19f04dce0dca31cf9fede41d1fa73271731a793653341b6d19caff0a36f91d"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\3_07.shp",
+              "bytes": 556,
+              "sha256": "489ef3b98dd49969b735fa7e162aadc0302353ad9dddb2eb354093e18bcb9a5e"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\3_07.shx",
+              "bytes": 108,
+              "sha256": "d468d49d8c186010a05a9d6df2622072dccf6a72b107f353dcda3068ae72b30e"
+            }
+          ]
+        },
+        {
+          "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\3_08-7 mortar.shp",
+          "crs": "EPSG:7405",
+          "geometry_type": "Polygon Z",
+          "features": 1,
+          "has_z": true,
+          "bounds_xy": [
+            368186.4531932018,
+            169324.02213681286,
+            368187.1522704789,
+            169324.87194864618
+          ],
+          "sha256": "a6dbbfba91a2e6f2b6086aaedcb398faa3614eb1b3c2a1722a25c4a912c329d2",
+          "components": [
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\3_08-7 mortar.dbf",
+              "bytes": 122,
+              "sha256": "4d97550bc44c04c92606d89f4c766d7827f1a8de7966fca96051b011a854f482"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\3_08-7 mortar.prj",
+              "bytes": 874,
+              "sha256": "2a19f04dce0dca31cf9fede41d1fa73271731a793653341b6d19caff0a36f91d"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\3_08-7 mortar.shp",
+              "bytes": 700,
+              "sha256": "71d713c2cb01b7893b527d12c868298199177008dd3c89b969b7f38069a62566"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\3_08-7 mortar.shx",
+              "bytes": 108,
+              "sha256": "1a55149467480cf8f1f38120f47d2572fd92a3b738cdbbac479e7786643e33f1"
+            }
+          ]
+        },
+        {
+          "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\3_08.shp",
+          "crs": "EPSG:7405",
+          "geometry_type": "Polygon Z",
+          "features": 1,
+          "has_z": true,
+          "bounds_xy": [
+            368186.53060436645,
+            169324.04604385947,
+            368187.10402355605,
+            169324.8326990755
+          ],
+          "sha256": "dccf2575411c44298ee2026a709dbd13609bae74cd87bc3e254caa496a5d7125",
+          "components": [
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\3_08.dbf",
+              "bytes": 113,
+              "sha256": "55e03fbe68b8476e6455c1047056e0e1380000aaa48de1de5745223b6d759f01"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\3_08.prj",
+              "bytes": 874,
+              "sha256": "2a19f04dce0dca31cf9fede41d1fa73271731a793653341b6d19caff0a36f91d"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\3_08.shp",
+              "bytes": 676,
+              "sha256": "c1576b040b1f3d49517078a5f32dc4115bbd1a7626b91188c4f8ca98ea88ea31"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\3_08.shx",
+              "bytes": 108,
+              "sha256": "dfa1bdbbec185cd12641f9f5bf820cba3f033f1b0d2ef3d92e00a0ffa5cf9f02"
+            }
+          ]
+        },
+        {
+          "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\3_09.shp",
+          "crs": "EPSG:7405",
+          "geometry_type": "Polygon Z",
+          "features": 33,
+          "has_z": true,
+          "bounds_xy": [
+            368186.5388691104,
+            169324.06646615406,
+            368187.06594610476,
+            169324.78468016713
+          ],
+          "sha256": "fddb09249c5885e63068bdc3cacba31837234b993caa9a0054dbc0e87e999cca",
+          "components": [
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\3_09.dbf",
+              "bytes": 625,
+              "sha256": "f95e4799891ed9e24750dd3c8fd0c241a8e96b9e5d3074d14c59c3b5c783c2c5"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\3_09.prj",
+              "bytes": 874,
+              "sha256": "2a19f04dce0dca31cf9fede41d1fa73271731a793653341b6d19caff0a36f91d"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\3_09.shp",
+              "bytes": 8764,
+              "sha256": "3dee8141b617252b55978ad8e40639b1f5166402d284a2847081181931e56981"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\3_09.shx",
+              "bytes": 364,
+              "sha256": "19772203af49bd6bdb3fd051b01437798713c710542af9317372679e7b568803"
+            }
+          ]
+        },
+        {
+          "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\3_10.shp",
+          "crs": "EPSG:7405",
+          "geometry_type": "Polygon Z",
+          "features": 18,
+          "has_z": true,
+          "bounds_xy": [
+            368186.5589653161,
+            169324.2171926742,
+            368186.9812222317,
+            169324.71237064354
+          ],
+          "sha256": "3a7eb1c6dc00ab4414076e6ffeed2f687ff5ac1d320201a85370ae94063df88f",
+          "components": [
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\3_10.dbf",
+              "bytes": 385,
+              "sha256": "02019e637db259dd9e1cbd4f744968efc35e2d7e62b3d48027815110886a22f1"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\3_10.prj",
+              "bytes": 874,
+              "sha256": "2a19f04dce0dca31cf9fede41d1fa73271731a793653341b6d19caff0a36f91d"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\3_10.shp",
+              "bytes": 4564,
+              "sha256": "44999d96a7bde8e60c43fd18fe61e914666d6f41ff52320c582702581a2f33fd"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\3_10.shx",
+              "bytes": 244,
+              "sha256": "879e0e481a053c7be0a199a39f44d4b20ae78f5dfc5766996167670a69bf47d4"
+            }
+          ]
+        },
+        {
+          "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\3_11.shp",
+          "crs": "EPSG:7405",
+          "geometry_type": "Polygon Z",
+          "features": 1,
+          "has_z": true,
+          "bounds_xy": [
+            368186.56968810176,
+            169324.1427596236,
+            368187.08657572157,
+            169324.69264349734
+          ],
+          "sha256": "da88f2c23b6b8e350d21e0d8de40348df8e16a969b8b02a8ae8f69bee54a98de",
+          "components": [
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\3_11.dbf",
+              "bytes": 113,
+              "sha256": "71fbc91462029f42869dc073e4808efb7ca9852c5fb22effdb7cf93913c9f9a8"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\3_11.prj",
+              "bytes": 874,
+              "sha256": "2a19f04dce0dca31cf9fede41d1fa73271731a793653341b6d19caff0a36f91d"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\3_11.shp",
+              "bytes": 628,
+              "sha256": "34d1fb29a7ca77f97195634109dbd3b09ec3784d7c285dc800276207e5c0cbad"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\3_11.shx",
+              "bytes": 108,
+              "sha256": "74db2ad668a95baec60764493145f89c640e73e0afd28bbfc4468870b7908c57"
+            }
+          ]
+        },
+        {
+          "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\3_13.shp",
+          "crs": "EPSG:7405",
+          "geometry_type": "Polygon Z",
+          "features": 1,
+          "has_z": true,
+          "bounds_xy": [
+            368186.62492702535,
+            169324.2374218901,
+            368187.0583457139,
+            169324.7272067996
+          ],
+          "sha256": "6439925ec0bd8d3b79e41a8b02588773ac2910bc7391f684be16f07f9ba591d1",
+          "components": [
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\3_13.dbf",
+              "bytes": 113,
+              "sha256": "be54076e1ffe643ffad243afe32a5227c86942f79addadd78096de0ff355a8bb"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\3_13.prj",
+              "bytes": 874,
+              "sha256": "2a19f04dce0dca31cf9fede41d1fa73271731a793653341b6d19caff0a36f91d"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\3_13.shp",
+              "bytes": 628,
+              "sha256": "9cb9fca01908d070668be10c80ecdac12e8d3e869a9dfaea329a078d88461584"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\3_13.shx",
+              "bytes": 108,
+              "sha256": "74db2ad668a95baec60764493145f89c640e73e0afd28bbfc4468870b7908c57"
+            }
+          ]
+        },
+        {
+          "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\3_14.shp",
+          "crs": "EPSG:7405",
+          "geometry_type": "Polygon Z",
+          "features": 1,
+          "has_z": true,
+          "bounds_xy": [
+            368186.6392636631,
+            169324.2808812794,
+            368186.97951279115,
+            169324.6702427494
+          ],
+          "sha256": "89baefc790d441e5ba554d3bf6d48589cc843f03a3a9b916f12b7877bff501d3",
+          "components": [
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\3_14.dbf",
+              "bytes": 113,
+              "sha256": "a76e6ee2f558f1693d492449a832517b456b96d702aa80300f63c4010024e44b"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\3_14.prj",
+              "bytes": 874,
+              "sha256": "2a19f04dce0dca31cf9fede41d1fa73271731a793653341b6d19caff0a36f91d"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\3_14.shp",
+              "bytes": 484,
+              "sha256": "33e5fa57d7ed1ab7598dfd5dc9cce4a9319d988571fd94b55e5745cd428103a1"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\3_14.shx",
+              "bytes": 108,
+              "sha256": "71d02f77f5c5eabfda840c63f0d2d370e6de12f529926df8896300a89dd85c35"
+            }
+          ]
+        },
+        {
+          "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\3_15top.shp",
+          "crs": "EPSG:7405",
+          "geometry_type": "Polygon Z",
+          "features": 1,
+          "has_z": true,
+          "bounds_xy": [
+            368186.6668099378,
+            169324.36273806644,
+            368186.9498105099,
+            169324.64145429299
+          ],
+          "sha256": "430f2285843577fcc44a6bfb9ac9a7dfd1da7e415a542e23a2cddc17f2bb5c22",
+          "components": [
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\3_15top.dbf",
+              "bytes": 116,
+              "sha256": "6a6eabd5a7c021ecbd5e48f9c66c77766251fdddc7755a560572474320c98460"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\3_15top.prj",
+              "bytes": 874,
+              "sha256": "2a19f04dce0dca31cf9fede41d1fa73271731a793653341b6d19caff0a36f91d"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\3_15top.shp",
+              "bytes": 1372,
+              "sha256": "7b4a04930a9b1199a1b83d536d714b2f603aac73b4e59a5e9b6b33baf3886320"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\3_15top.shx",
+              "bytes": 108,
+              "sha256": "dae9fb298dfce3713d17e4e9d3c3c1127a0023b7745fde87efdaa746f8ecf6fe"
+            }
+          ]
+        },
+        {
+          "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\4_02.shp",
+          "crs": "EPSG:7405",
+          "geometry_type": "Polygon Z",
+          "features": 2,
+          "has_z": true,
+          "bounds_xy": [
+            368174.0945492594,
+            169324.91906848244,
+            368174.7048817243,
+            169325.71946995382
+          ],
+          "sha256": "32f51bcfbd6f4b826168cc19982c8e4193cf3cf9c5f3d647fe8cb3a0a40cf560",
+          "components": [
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\4_02.dbf",
+              "bytes": 129,
+              "sha256": "bf609db34c37d0e79bc588b0e53f4b4c0577defa6ef40814308d64ec1d933e15"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\4_02.prj",
+              "bytes": 874,
+              "sha256": "2a19f04dce0dca31cf9fede41d1fa73271731a793653341b6d19caff0a36f91d"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\4_02.shp",
+              "bytes": 484,
+              "sha256": "c75735dc34fd39b96d2b180716adc268c38d4d251a3f6f2a108cee23b08ce8fb"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\4_02.shx",
+              "bytes": 116,
+              "sha256": "6168cb8b11e21a9c84b622d64b2b23d924bc687382fccff696a0b6ae7cfc0842"
+            }
+          ]
+        },
+        {
+          "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\4_03.shp",
+          "crs": "EPSG:7405",
+          "geometry_type": "Polygon Z",
+          "features": 2,
+          "has_z": true,
+          "bounds_xy": [
+            368173.1990165202,
+            169324.8493051815,
+            368175.0245022508,
+            169326.58569296074
+          ],
+          "sha256": "9ec17fa1a51a838284daf34411832a04e2439d1bfae6a35fbd631620a114f706",
+          "components": [
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\4_03.dbf",
+              "bytes": 129,
+              "sha256": "c2d430dd29d22500ce3fc5c556aefc83abf89cc5fe5186146f0793e483557155"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\4_03.prj",
+              "bytes": 874,
+              "sha256": "2a19f04dce0dca31cf9fede41d1fa73271731a793653341b6d19caff0a36f91d"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\4_03.shp",
+              "bytes": 1564,
+              "sha256": "f8a2a6556db7d85688af7abf07484b7f318949728f54fdb100684d2447fd742f"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\4_03.shx",
+              "bytes": 116,
+              "sha256": "fc65db97617a68c2e95beb737f6679ff8a562f53f84675d3b8e46036f5078ab7"
+            }
+          ]
+        },
+        {
+          "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\4_04.shp",
+          "crs": "EPSG:7405",
+          "geometry_type": "Polygon Z",
+          "features": 1,
+          "has_z": true,
+          "bounds_xy": [
+            368173.9909746455,
+            169324.87509105183,
+            368174.82458281075,
+            169325.6553392307
+          ],
+          "sha256": "824e8404c126d83abe1adafdcc0172e5c9489e4b1832833f3e71fb963e5b8646",
+          "components": [
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\4_04.dbf",
+              "bytes": 113,
+              "sha256": "8800752af2e79fa7032e10375a5b2b5ed10650866c2e28720d4ae4825616e23f"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\4_04.prj",
+              "bytes": 874,
+              "sha256": "2a19f04dce0dca31cf9fede41d1fa73271731a793653341b6d19caff0a36f91d"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\4_04.shp",
+              "bytes": 628,
+              "sha256": "8409c94e547ef79b9bb501e071c76e59839fa01f3cb1eeffa8ef1682c29e3162"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\4_04.shx",
+              "bytes": 108,
+              "sha256": "74db2ad668a95baec60764493145f89c640e73e0afd28bbfc4468870b7908c57"
+            }
+          ]
+        },
+        {
+          "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\4_05.shp",
+          "crs": "EPSG:7405",
+          "geometry_type": "Polygon Z",
+          "features": 1,
+          "has_z": true,
+          "bounds_xy": [
+            368174.0099274335,
+            169324.92309950525,
+            368174.808315301,
+            169325.6316707174
+          ],
+          "sha256": "f1d27d52e1de9bb46b51f0c4d1b08ef564e9135cb49981766f20308e1a0641b7",
+          "components": [
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\4_05.dbf",
+              "bytes": 113,
+              "sha256": "eb12a69b75588689876a4496411f08621c0b14b0b697af183a4dcb237e297ad5"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\4_05.prj",
+              "bytes": 874,
+              "sha256": "2a19f04dce0dca31cf9fede41d1fa73271731a793653341b6d19caff0a36f91d"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\4_05.shp",
+              "bytes": 652,
+              "sha256": "27592b8ea340ecaf9fdd99cafc8c4c54c84b306f76a9902ed16509147eed7dde"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\4_05.shx",
+              "bytes": 108,
+              "sha256": "c5cb38a578308cedcc29ef3bc7ebe91354b33507fcfa2fdafb47096f82c9b0ff"
+            }
+          ]
+        },
+        {
+          "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\4_08.shp",
+          "crs": "EPSG:7405",
+          "geometry_type": "Polygon Z",
+          "features": 1,
+          "has_z": true,
+          "bounds_xy": [
+            368173.9949823467,
+            169324.97997089956,
+            368174.790843095,
+            169325.5786125232
+          ],
+          "sha256": "583ae3380b9cb0d8f836dfb533f2b25ee106f03ca9466599bd06aa6effe87fea",
+          "components": [
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\4_08.dbf",
+              "bytes": 113,
+              "sha256": "72b26bf84baf5b3cd9e6d7d7458192c996097de1acb9902b4a6c7421958bdc34"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\4_08.prj",
+              "bytes": 874,
+              "sha256": "2a19f04dce0dca31cf9fede41d1fa73271731a793653341b6d19caff0a36f91d"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\4_08.shp",
+              "bytes": 724,
+              "sha256": "30a5388c4139ae803e592a775d206d5d4afbe8913ab7c6e516e955bd826dce72"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\4_08.shx",
+              "bytes": 108,
+              "sha256": "2063601de8bb515c49bf14e4a4cfbbb0641d87a3afd449b22555376b14637be9"
+            }
+          ]
+        },
+        {
+          "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\4_11.shp",
+          "crs": "EPSG:7405",
+          "geometry_type": "Polygon Z",
+          "features": 1,
+          "has_z": true,
+          "bounds_xy": [
+            368174.12469969905,
+            169325.00593280685,
+            368174.6747409628,
+            169325.4764797331
+          ],
+          "sha256": "41bb9c8d06fb2b01be4c93463e1699a2ea1ff7e441171306ea77b3f3c58dded6",
+          "components": [
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\4_11.dbf",
+              "bytes": 113,
+              "sha256": "04019a85b70704b3711cad4038e49efa0ef19ccf4b9a6dcd80fb961f3a68e5da"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\4_11.prj",
+              "bytes": 874,
+              "sha256": "2a19f04dce0dca31cf9fede41d1fa73271731a793653341b6d19caff0a36f91d"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\4_11.shp",
+              "bytes": 652,
+              "sha256": "758028a76e4cca76755d76451e75546eb69bb94449b62802e8e1593543e9f4dd"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\4_11.shx",
+              "bytes": 108,
+              "sha256": "c5cb38a578308cedcc29ef3bc7ebe91354b33507fcfa2fdafb47096f82c9b0ff"
+            }
+          ]
+        },
+        {
+          "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\4_13.shp",
+          "crs": "EPSG:7405",
+          "geometry_type": "Polygon Z",
+          "features": 1,
+          "has_z": true,
+          "bounds_xy": [
+            368174.2314538266,
+            169325.06467582542,
+            368174.57806450967,
+            169325.40758874308
+          ],
+          "sha256": "6edc57a564b3f55e08994daa7872a4fc892aa0588bc3c578a234c5859f991470",
+          "components": [
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\4_13.dbf",
+              "bytes": 113,
+              "sha256": "0a1018394d899fa53c91086bc4875b7286db0252006a55cf5b72dcd7e5996a9d"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\4_13.prj",
+              "bytes": 874,
+              "sha256": "2a19f04dce0dca31cf9fede41d1fa73271731a793653341b6d19caff0a36f91d"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\4_13.shp",
+              "bytes": 628,
+              "sha256": "431de4918014ce20c2c448128819ffda7475bc482e6c51921f3cc15ca5fe08f8"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\4_13.shx",
+              "bytes": 108,
+              "sha256": "74db2ad668a95baec60764493145f89c640e73e0afd28bbfc4468870b7908c57"
+            }
+          ]
+        },
+        {
+          "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\5_02.shp",
+          "crs": "EPSG:7405",
+          "geometry_type": "Polygon Z",
+          "features": 1,
+          "has_z": true,
+          "bounds_xy": [
+            368177.35460801644,
+            169328.3229413784,
+            368178.6970297057,
+            169329.222344979
+          ],
+          "sha256": "35b6411e91d2f378faa9b0176cc8575c2d04c7b12e70a51dbba7d7e99efca813",
+          "components": [
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\5_02.dbf",
+              "bytes": 113,
+              "sha256": "46df1e3d691f52a97c9b54cffa9b5661d2d389d7db61ebddc5bb0b423651f27a"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\5_02.prj",
+              "bytes": 874,
+              "sha256": "2a19f04dce0dca31cf9fede41d1fa73271731a793653341b6d19caff0a36f91d"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\5_02.shp",
+              "bytes": 580,
+              "sha256": "9d02da7793e4416e362f811018b5ac1852b5c64c027c679ba54a279de777b305"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\5_02.shx",
+              "bytes": 108,
+              "sha256": "f69ee0e927ee122625607882923bcd67ec36023c17ece27756d889f1e17e7a6d"
+            }
+          ]
+        },
+        {
+          "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\5_03.shp",
+          "crs": "EPSG:7405",
+          "geometry_type": "Polygon Z",
+          "features": 1,
+          "has_z": true,
+          "bounds_xy": [
+            368177.4055579071,
+            169328.35566196387,
+            368178.23877527966,
+            169329.2050843741
+          ],
+          "sha256": "ea3739e9942bc2850927cd3689d3f9ff11f3722e21738bfd10ea4475c0d042ae",
+          "components": [
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\5_03.dbf",
+              "bytes": 113,
+              "sha256": "5a21081216b6dca84bfa960e7f4052cefefc0e894218956b993013f100bdc56f"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\5_03.prj",
+              "bytes": 874,
+              "sha256": "2a19f04dce0dca31cf9fede41d1fa73271731a793653341b6d19caff0a36f91d"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\5_03.shp",
+              "bytes": 820,
+              "sha256": "33d9b1999276710fffc9abf81bc0d2f620d86c514d08fc788b7bd64b47bb38ca"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\5_03.shx",
+              "bytes": 108,
+              "sha256": "9e1eb2894c51bb6da0fb726a3fe6283e98e3d0fd22a1cd778cc0084c099ab655"
+            }
+          ]
+        },
+        {
+          "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\5_04.shp",
+          "crs": "EPSG:7405",
+          "geometry_type": "Polygon Z",
+          "features": 1,
+          "has_z": true,
+          "bounds_xy": [
+            368177.4106201036,
+            169328.48800754204,
+            368177.92154113064,
+            169329.1429789998
+          ],
+          "sha256": "ff2a9f020e0a3d804a31aa77f83b791feae22635aa70881883015187a43bc0d3",
+          "components": [
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\5_04.dbf",
+              "bytes": 113,
+              "sha256": "c87f71e64a3a3402c1c82e608d5184ab5e948b6c0c50c41767ef429ada2dc59d"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\5_04.prj",
+              "bytes": 874,
+              "sha256": "2a19f04dce0dca31cf9fede41d1fa73271731a793653341b6d19caff0a36f91d"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\5_04.shp",
+              "bytes": 724,
+              "sha256": "e7137ade8bb9974d70a5145b1787665691950e1166f2b46d136e001af8f4d8a6"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\5_04.shx",
+              "bytes": 108,
+              "sha256": "2063601de8bb515c49bf14e4a4cfbbb0641d87a3afd449b22555376b14637be9"
+            }
+          ]
+        },
+        {
+          "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\5_05.shp",
+          "crs": "EPSG:7405",
+          "geometry_type": "Polygon Z",
+          "features": 1,
+          "has_z": true,
+          "bounds_xy": [
+            368177.4423471415,
+            169328.50481066966,
+            368177.919759708,
+            169328.9730248262
+          ],
+          "sha256": "f795703386a1b476f568928e426e613d2bae93998aa328673a83a5d390172e34",
+          "components": [
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\5_05.dbf",
+              "bytes": 113,
+              "sha256": "47496d1c2fec4c3b57a527ac96556d83bed0fdf1046e8d491b0171b85535511d"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\5_05.prj",
+              "bytes": 874,
+              "sha256": "2a19f04dce0dca31cf9fede41d1fa73271731a793653341b6d19caff0a36f91d"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\5_05.shp",
+              "bytes": 772,
+              "sha256": "35521a7abf2256e8a1db02675dbc5ace2f5bc5956b65fd995c8779aea6cbe6a0"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\5_05.shx",
+              "bytes": 108,
+              "sha256": "d91e3db9e6bef47c6121da5faf2efc9025f280816f21ab2a52670b26cd60113e"
+            }
+          ]
+        },
+        {
+          "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\6_01.shp",
+          "crs": "EPSG:7405",
+          "geometry_type": "Polygon Z",
+          "features": 1,
+          "has_z": true,
+          "bounds_xy": [
+            368188.1323479255,
+            169326.28813562432,
+            368189.287200354,
+            169327.22858801187
+          ],
+          "sha256": "e6cd4d96ba859c2c51bbfe669be8df4aaea07e04e10fb21ae2639e9ca8982a25",
+          "components": [
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\6_01.dbf",
+              "bytes": 113,
+              "sha256": "6eb9138b9b5e6df298efdd1db151a28e5a7d20d230dcdcc76c4328f98081f76b"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\6_01.prj",
+              "bytes": 874,
+              "sha256": "2a19f04dce0dca31cf9fede41d1fa73271731a793653341b6d19caff0a36f91d"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\6_01.shp",
+              "bytes": 772,
+              "sha256": "a92a1c97b86e4462d3debda2d0e51d4ec35cc1d32b25e2b3f6bfea8e167c6808"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\6_01.shx",
+              "bytes": 108,
+              "sha256": "d91e3db9e6bef47c6121da5faf2efc9025f280816f21ab2a52670b26cd60113e"
+            }
+          ]
+        },
+        {
+          "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\6_02.shp",
+          "crs": "EPSG:7405",
+          "geometry_type": "Polygon Z",
+          "features": 1,
+          "has_z": true,
+          "bounds_xy": [
+            368188.1582890528,
+            169326.36226605403,
+            368189.17418190563,
+            169327.25060547463
+          ],
+          "sha256": "34d463c7c96c952874504663907b341abd24d88c4bd1265413abc331cf755d17",
+          "components": [
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\6_02.dbf",
+              "bytes": 113,
+              "sha256": "70a63be71e914a9a54ee9f72828d7889b1b9dd7e20e314608c1278be6496c54f"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\6_02.prj",
+              "bytes": 874,
+              "sha256": "2a19f04dce0dca31cf9fede41d1fa73271731a793653341b6d19caff0a36f91d"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\6_02.shp",
+              "bytes": 772,
+              "sha256": "6cc4cc71084d390a05f0c01654b221855678e08aa956b64d768ecb5ae241c5da"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\6_02.shx",
+              "bytes": 108,
+              "sha256": "d91e3db9e6bef47c6121da5faf2efc9025f280816f21ab2a52670b26cd60113e"
+            }
+          ]
+        },
+        {
+          "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\6_04.shp",
+          "crs": "EPSG:7405",
+          "geometry_type": "Polygon Z",
+          "features": 1,
+          "has_z": true,
+          "bounds_xy": [
+            368188.28327296855,
+            169326.9670239342,
+            368189.2097618048,
+            169327.14126308318
+          ],
+          "sha256": "2063d0c26c5a9e7817a0917f515297643bf603b7c36febe29197761aadf22f4e",
+          "components": [
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\6_04.dbf",
+              "bytes": 113,
+              "sha256": "8d95e67121eda34c5f85d7bf1b175d4db644ce0b8e121c1aa1ec73cd4fc6ed78"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\6_04.prj",
+              "bytes": 874,
+              "sha256": "2a19f04dce0dca31cf9fede41d1fa73271731a793653341b6d19caff0a36f91d"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\6_04.shp",
+              "bytes": 604,
+              "sha256": "ce6efe01b11cfc36012d8f2622821ce012a209f05301dbd99626ecb79a1ccd09"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\6_04.shx",
+              "bytes": 108,
+              "sha256": "391e5b7dbd7a90c86ff2533ffe4d635407dd6b25a61f1df8e80e8dbea099ea5f"
+            }
+          ]
+        },
+        {
+          "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\6_06.shp",
+          "crs": "EPSG:7405",
+          "geometry_type": "Polygon Z",
+          "features": 1,
+          "has_z": true,
+          "bounds_xy": [
+            368188.0853127119,
+            169326.4063722182,
+            368188.36738125555,
+            169327.13175864695
+          ],
+          "sha256": "eb445dce07d793e1fbb036ff4d7f28d4c275e6bddda71fff40565a97c4cf112a",
+          "components": [
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\6_06.dbf",
+              "bytes": 113,
+              "sha256": "78a539f49fe3ca1927a036ebad15c6667e8444f713764070219252f82fdae714"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\6_06.prj",
+              "bytes": 874,
+              "sha256": "2a19f04dce0dca31cf9fede41d1fa73271731a793653341b6d19caff0a36f91d"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\6_06.shp",
+              "bytes": 820,
+              "sha256": "9f8d42e22f64c64b80134da8e898b571b82001c013908c87a77955f4114caa94"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\6_06.shx",
+              "bytes": 108,
+              "sha256": "9e1eb2894c51bb6da0fb726a3fe6283e98e3d0fd22a1cd778cc0084c099ab655"
+            }
+          ]
+        },
+        {
+          "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\6_07.shp",
+          "crs": "EPSG:7405",
+          "geometry_type": "Polygon Z",
+          "features": 1,
+          "has_z": true,
+          "bounds_xy": [
+            368188.0864766327,
+            169326.26819435804,
+            368189.203813737,
+            169327.07052162662
+          ],
+          "sha256": "2973210dbd057b3c886e66581089abb7f38c6129053f148740875a4dc3d3a0e3",
+          "components": [
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\6_07.dbf",
+              "bytes": 113,
+              "sha256": "a12b2cb8a5cff6648ad30f860841954738c40da18e59e37c2408a2529818bb9d"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\6_07.prj",
+              "bytes": 874,
+              "sha256": "2a19f04dce0dca31cf9fede41d1fa73271731a793653341b6d19caff0a36f91d"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\6_07.shp",
+              "bytes": 892,
+              "sha256": "d1eafa103d7ec8ba3c9528f41fcb1b4dcd17d93d2ccd888c9a654a055212be73"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\6_07.shx",
+              "bytes": 108,
+              "sha256": "6005e6de53b26dd837d8be1235ed745588c928b43bce64457c7d06dbd8b6f6a5"
+            }
+          ]
+        },
+        {
+          "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\6_08.shp",
+          "crs": "EPSG:7405",
+          "geometry_type": "Polygon Z",
+          "features": 1,
+          "has_z": true,
+          "bounds_xy": [
+            368188.1245082185,
+            169326.29380314102,
+            368189.18943692674,
+            169327.0361494997
+          ],
+          "sha256": "9512c8604bb30c76418e06e1a8254f527ce2fb5ba0c6e891765da602a438f396",
+          "components": [
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\6_08.dbf",
+              "bytes": 113,
+              "sha256": "6ebdac651b70413880b4ba66e6480680188b2b9a868ca0a5033dbdadcabe2e7a"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\6_08.prj",
+              "bytes": 874,
+              "sha256": "2a19f04dce0dca31cf9fede41d1fa73271731a793653341b6d19caff0a36f91d"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\6_08.shp",
+              "bytes": 820,
+              "sha256": "fb24514ecd22de5ab2abc04297a109f37233809d17ad0eeb740e7dad9b77e410"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\6_08.shx",
+              "bytes": 108,
+              "sha256": "9e1eb2894c51bb6da0fb726a3fe6283e98e3d0fd22a1cd778cc0084c099ab655"
+            }
+          ]
+        },
+        {
+          "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\6_09.shp",
+          "crs": "EPSG:7405",
+          "geometry_type": "Polygon Z",
+          "features": 1,
+          "has_z": true,
+          "bounds_xy": [
+            368188.12294549606,
+            169326.28438090044,
+            368189.2072809109,
+            169327.0536977513
+          ],
+          "sha256": "7a0329881f23acce8c435de7a678c414b8653cc11e2b8f61344abd4fe8dd6ff6",
+          "components": [
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\6_09.dbf",
+              "bytes": 113,
+              "sha256": "08151405745d3fa5045cadec4f9e2ac1b983a94b88177f025d614b9763fa12f2"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\6_09.prj",
+              "bytes": 874,
+              "sha256": "2a19f04dce0dca31cf9fede41d1fa73271731a793653341b6d19caff0a36f91d"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\6_09.shp",
+              "bytes": 1132,
+              "sha256": "dac9dc1619503e2b3f4be9f5776854ebbcad93af5f82f9459672b88149220280"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\6_09.shx",
+              "bytes": 108,
+              "sha256": "faea35424dc902727aa41a7e7f59d21d71385882878ff9d7a0eb8d2d476a25c6"
+            }
+          ]
+        },
+        {
+          "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\6_11.shp",
+          "crs": "EPSG:7405",
+          "geometry_type": "Polygon Z",
+          "features": 1,
+          "has_z": true,
+          "bounds_xy": [
+            368188.82516783354,
+            169326.5960034012,
+            368188.9478575253,
+            169326.7226014296
+          ],
+          "sha256": "3823eeb0ba633a8a302cfe7c00a95207755bafeb86f6b199e2a42ef9e8858854",
+          "components": [
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\6_11.dbf",
+              "bytes": 113,
+              "sha256": "dd209bcf0c4bc14c7c66eb78c85f823b6cab5d82dcd66cb388a3ff4dc892adab"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\6_11.prj",
+              "bytes": 874,
+              "sha256": "2a19f04dce0dca31cf9fede41d1fa73271731a793653341b6d19caff0a36f91d"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\6_11.shp",
+              "bytes": 700,
+              "sha256": "7e6a3c1fdfad6220b3d55797b1f2f95332b803f9e317c7c78679a01a20efde97"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\6_11.shx",
+              "bytes": 108,
+              "sha256": "1a55149467480cf8f1f38120f47d2572fd92a3b738cdbbac479e7786643e33f1"
+            }
+          ]
+        },
+        {
+          "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\6_12.shp",
+          "crs": "EPSG:7405",
+          "geometry_type": "Polygon Z",
+          "features": 1,
+          "has_z": true,
+          "bounds_xy": [
+            368188.1202066763,
+            169326.2638460043,
+            368189.202630646,
+            169327.0635385469
+          ],
+          "sha256": "2a06e76b296148ba97e14dcf30528a30148fea8667c734c4a8e9d52c1d85d27a",
+          "components": [
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\6_12.dbf",
+              "bytes": 113,
+              "sha256": "619ed1faf3618ea749d71c65b3885572ddaec1d31a76954c1113e15fb3d95174"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\6_12.prj",
+              "bytes": 874,
+              "sha256": "2a19f04dce0dca31cf9fede41d1fa73271731a793653341b6d19caff0a36f91d"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\6_12.shp",
+              "bytes": 628,
+              "sha256": "2649e09fe801a8e8a5ce0b6acc4c3c143584a982937ee39914051d24e6f8fbed"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\6_12.shx",
+              "bytes": 108,
+              "sha256": "74db2ad668a95baec60764493145f89c640e73e0afd28bbfc4468870b7908c57"
+            }
+          ]
+        },
+        {
+          "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\TP4 LOE_2.shp",
+          "crs": "EPSG:7405",
+          "geometry_type": "LineString Z",
+          "features": 1,
+          "has_z": true,
+          "bounds_xy": [
+            368173.92928826733,
+            169324.82288668098,
+            368175.0623402189,
+            169325.79847006034
+          ],
+          "sha256": "619ab6af29b26ec5b7fa881bfffdd31e17f729fd85380b6fa0b1995a757edbf5",
+          "components": [
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\TP4 LOE_2.dbf",
+              "bytes": 118,
+              "sha256": "2da33cd63e3da7fce86d5bf93f3a0732992e3cf94c02ed78c102bc6003261d22"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\TP4 LOE_2.prj",
+              "bytes": 874,
+              "sha256": "2a19f04dce0dca31cf9fede41d1fa73271731a793653341b6d19caff0a36f91d"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\TP4 LOE_2.shp",
+              "bytes": 388,
+              "sha256": "b8e0867ad6a4cee0c2d90ec5cc1a228ced3ea8a83b40a87603aab3e96f7f8515"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\TP4 LOE_2.shx",
+              "bytes": 108,
+              "sha256": "27537d28662a21a544a9c7a6206fbea6ab50d2276b492bfe724b8f96a9eedaed"
+            }
+          ]
+        }
+      ],
+      "path": "D:\\DOCUMENTS\\PYTHON_STUFF\\arcstrat\\stratlib\\tools\\layered_viewer\\fixtures\\smb20-test-pits\\assets\\spit-outlines.glb",
+      "sha256": "facbf8e48203f8125a2190fa58964455a5f404d76acdf6d1f9671e9fee834646",
+      "bytes": 34148,
+      "segments": 1393,
+      "vertices": 2786,
+      "bounds": {
+        "min": [
+          -16.800983428955078,
+          -3.1542348861694336,
+          -4.222344875335693
+        ],
+        "max": [
+          6.587954521179199,
+          -1.774086594581604,
+          1.8142081499099731
+        ]
+      }
+    },
+    "tp7_contours": {
+      "name": "tp7-contours",
+      "source_crs": "EPSG:7405",
+      "source_features": 56,
+      "simplification_tolerance_m": 0.003,
+      "sources": [
+        {
+          "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\plan_view\\7_20 contours.shp",
+          "crs": "EPSG:7405",
+          "geometry_type": "LineString Z",
+          "features": 56,
+          "has_z": true,
+          "bounds_xy": [
+            368184.6941457863,
+            169325.8817732946,
+            368185.2368533563,
+            169327.17516062106
+          ],
+          "sha256": "e530e08ef5db0225ff34fe70da18e7eae4c340a03b0639fa9d15758b2137cb00",
+          "components": [
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\plan_view\\7_20 contours.dbf",
+              "bytes": 2201,
+              "sha256": "45f486e28fe70b63a09bbb73ca623a57248d6b088a4f2cf57775e8e9ad95d1d2"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\plan_view\\7_20 contours.prj",
+              "bytes": 874,
+              "sha256": "2a19f04dce0dca31cf9fede41d1fa73271731a793653341b6d19caff0a36f91d"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\plan_view\\7_20 contours.shp",
+              "bytes": 333244,
+              "sha256": "6ab2c1af66bcaa86740668892241c247013eb944b3fe2a1155769ab850d80ec6"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\plan_view\\7_20 contours.shx",
+              "bytes": 548,
+              "sha256": "3b6a39309c9d19abf59e863cee8b2ad648beadcfd9aab20663dbe440d631990a"
+            }
+          ]
+        }
+      ],
+      "path": "D:\\DOCUMENTS\\PYTHON_STUFF\\arcstrat\\stratlib\\tools\\layered_viewer\\fixtures\\smb20-test-pits\\assets\\tp7-contours.glb",
+      "sha256": "7ab5aa9cab50acb919b5b83752243a72306df33cb31608e68eeb7ef19c7c87a2",
+      "bytes": 11588,
+      "segments": 453,
+      "vertices": 906,
+      "bounds": {
+        "min": [
+          -5.3056864738464355,
+          -3.37074875831604,
+          -2.1751606464385986
+        ],
+        "max": [
+          -4.763146877288818,
+          -3.0142948627471924,
+          -0.881987988948822
+        ]
+      }
+    },
+    "site_outline": {
+      "name": "site-outline",
+      "source_crs": "EPSG:7405",
+      "source_features": 87434,
+      "simplification_tolerance_m": 0.5,
+      "sources": [
+        {
+          "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\full_contour\\whole_low_res_with_spire.shp",
+          "crs": "EPSG:7405",
+          "geometry_type": "LineString Z",
+          "features": 87434,
+          "has_z": true,
+          "bounds_xy": [
+            368117.22139190655,
+            169288.03489311354,
+            368260.7888663655,
+            169403.96060833122
+          ],
+          "sha256": "4d212cea872f768fdc12caed78ea8058ac15d79d57f6130c160ebffa481acd84",
+          "components": [
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\full_contour\\whole_low_res_with_spire.dbf",
+              "bytes": 3147785,
+              "sha256": "975e32ce78b3f7bece5b7e17d73798cdaed2ac42bf9e6c27ceca482f50ecc8b6"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\full_contour\\whole_low_res_with_spire.prj",
+              "bytes": 874,
+              "sha256": "2a19f04dce0dca31cf9fede41d1fa73271731a793653341b6d19caff0a36f91d"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\full_contour\\whole_low_res_with_spire.shp",
+              "bytes": 139568764,
+              "sha256": "4b1cab9ce5ddaf65ff5f8098ab10a4e6dec29e397cb8cc1f780bcc20f0c0d06c"
+            },
+            {
+              "path": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\full_contour\\whole_low_res_with_spire.shx",
+              "bytes": 699572,
+              "sha256": "73418ebaff633769b4461784d3f1c7644d4868adf9086d5d51d4cbfdf4a803ca"
+            }
+          ]
+        }
+      ],
+      "path": "D:\\DOCUMENTS\\PYTHON_STUFF\\arcstrat\\stratlib\\tools\\layered_viewer\\fixtures\\smb20-test-pits\\assets\\site-outline.glb",
+      "sha256": "b9c4bdba5ae9ee2be6718d6d86bd3eb1c077e6650a10482453ea2bb70d5d757e",
+      "bytes": 8431872,
+      "segments": 351298,
+      "vertices": 702596,
+      "bounds": {
+        "min": [
+          -72.77861022949219,
+          -3.1000003814697266,
+          -78.96060943603516
+        ],
+        "max": [
+          70.78886413574219,
+          24.799999237060547,
+          36.96510696411133
+        ]
+      }
+    }
+  },
+  "figures": [
+    {
+      "id": "tp7-full",
+      "title": "TP7 full test-pit mesh",
+      "note": "Technical render of the selected full TP7 derivative.",
+      "image": "figures/tp7-full.jpg",
+      "source": "generated from D:\\DOCUMENTS\\PYTHON_STUFF\\arcstrat\\stratlib\\tools\\layered_viewer\\fixtures\\smb20-test-pits\\assets\\tp7-full-textured.glb",
+      "source_page": null,
+      "source_sha256": "eea7dcf930aae5f412ae83bf4671abf6b556976027955d97717ade3b593feb23",
+      "source_dimensions": [
+        1400,
+        1000
+      ],
+      "output_dimensions": [
+        1400,
+        1000
+      ],
+      "output_sha256": "d7d0b98253e45351c51fd3fa052402b0d15a3cb0ad7c261507e5344b466f9132",
+      "source_render": "tp7-full.png",
+      "generation": {
+        "renderer": "PyVista/VTK offscreen technical render",
+        "camera_direction_local": [
+          1.2,
+          0.8,
+          1.4
+        ],
+        "camera_up_local": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "source_assets": [
+          {
+            "path": "D:\\DOCUMENTS\\PYTHON_STUFF\\arcstrat\\stratlib\\tools\\layered_viewer\\fixtures\\smb20-test-pits\\assets\\tp7-full-textured.glb",
+            "sha256": "4bacb6bc4e5ec74946b93b29a7533e72673af22b8803540dfddb07e842cfdeef"
+          }
+        ]
+      }
+    },
+    {
+      "id": "tp7-7-20",
+      "title": "TP7 context 7_20 surface",
+      "note": "Technical render of the context 7_20 stage surface.",
+      "image": "figures/tp7-7-20.jpg",
+      "source": "generated from D:\\DOCUMENTS\\PYTHON_STUFF\\arcstrat\\stratlib\\tools\\layered_viewer\\fixtures\\smb20-test-pits\\assets\\tp7-7-20-surface-textured.glb",
+      "source_page": null,
+      "source_sha256": "54ed010e06e2cbb79a5b6af34b43432425f62e7c09f58f70e545db2aa566c66e",
+      "source_dimensions": [
+        1400,
+        1000
+      ],
+      "output_dimensions": [
+        1400,
+        1000
+      ],
+      "output_sha256": "df2e025e7c9615005875fd874692807721a86d5410756e052f296916be03d420",
+      "source_render": "tp7-7-20.png",
+      "generation": {
+        "renderer": "PyVista/VTK offscreen technical render",
+        "camera_direction_local": [
+          1.0,
+          1.8,
+          1.1
+        ],
+        "camera_up_local": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "source_assets": [
+          {
+            "path": "D:\\DOCUMENTS\\PYTHON_STUFF\\arcstrat\\stratlib\\tools\\layered_viewer\\fixtures\\smb20-test-pits\\assets\\tp7-7-20-surface-textured.glb",
+            "sha256": "a4ccfb59ef53c70edf384e3b4f240c0b5b5c8c7e111228b039bc484636ac0a7f"
+          }
+        ]
+      }
+    },
+    {
+      "id": "tp7-7-24",
+      "title": "TP7 context 7_24 surface",
+      "note": "Technical render of the context 7_24 stage surface.",
+      "image": "figures/tp7-7-24.jpg",
+      "source": "generated from D:\\DOCUMENTS\\PYTHON_STUFF\\arcstrat\\stratlib\\tools\\layered_viewer\\fixtures\\smb20-test-pits\\assets\\tp7-7-24-surface-textured.glb",
+      "source_page": null,
+      "source_sha256": "94cf064beb7df2b0f8bd45c329cbc1cd49144e60ab2627fff0ece38045e42b7c",
+      "source_dimensions": [
+        1400,
+        1000
+      ],
+      "output_dimensions": [
+        1400,
+        1000
+      ],
+      "output_sha256": "9b0f8f98aee90dbea9d14a443fc0d2ed3984df7d14a59f1b0ef2df92256a9533",
+      "source_render": "tp7-7-24.png",
+      "generation": {
+        "renderer": "PyVista/VTK offscreen technical render",
+        "camera_direction_local": [
+          1.0,
+          1.8,
+          1.1
+        ],
+        "camera_up_local": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "source_assets": [
+          {
+            "path": "D:\\DOCUMENTS\\PYTHON_STUFF\\arcstrat\\stratlib\\tools\\layered_viewer\\fixtures\\smb20-test-pits\\assets\\tp7-7-24-surface-textured.glb",
+            "sha256": "1057ff1fbbf87a6b7ef8ea104bebd3aa03c2ef4278affed8dbdb3d8c527b6933"
+          }
+        ]
+      }
+    },
+    {
+      "id": "tp6-foundations",
+      "title": "TP6 foundations",
+      "note": "Technical render of the TP6 foundation derivative.",
+      "image": "figures/tp6-foundations.jpg",
+      "source": "generated from D:\\DOCUMENTS\\PYTHON_STUFF\\arcstrat\\stratlib\\tools\\layered_viewer\\fixtures\\smb20-test-pits\\assets\\tp6-foundations-textured.glb",
+      "source_page": null,
+      "source_sha256": "7b37f2c6c1e7b75187f66551b2f6547bf5c47f6eaa042614ce3f1356a3b367e9",
+      "source_dimensions": [
+        1400,
+        1000
+      ],
+      "output_dimensions": [
+        1400,
+        1000
+      ],
+      "output_sha256": "cb7c4db7d2ca3ce6e69e02cc5bdfb64cce9200aaa8376ec0f48d730cfe633edd",
+      "source_render": "tp6-foundations.png",
+      "generation": {
+        "renderer": "PyVista/VTK offscreen technical render",
+        "camera_direction_local": [
+          1.2,
+          0.9,
+          1.3
+        ],
+        "camera_up_local": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "source_assets": [
+          {
+            "path": "D:\\DOCUMENTS\\PYTHON_STUFF\\arcstrat\\stratlib\\tools\\layered_viewer\\fixtures\\smb20-test-pits\\assets\\tp6-foundations-textured.glb",
+            "sha256": "a24bca83cc5f46327fda14085d8b779a9e4743fde0dada8915d41d4a84b3b8c5"
+          }
+        ]
+      }
+    },
+    {
+      "id": "tp1-sections",
+      "title": "TP1 sections",
+      "note": "Technical render of the combined TP1 north/west and south/east section derivatives.",
+      "image": "figures/tp1-sections.jpg",
+      "source": "generated from D:\\DOCUMENTS\\PYTHON_STUFF\\arcstrat\\stratlib\\tools\\layered_viewer\\fixtures\\smb20-test-pits\\assets\\tp1-north-west-sections-textured.glb, D:\\DOCUMENTS\\PYTHON_STUFF\\arcstrat\\stratlib\\tools\\layered_viewer\\fixtures\\smb20-test-pits\\assets\\tp1-south-east-sections-textured.glb",
+      "source_page": null,
+      "source_sha256": "ab638dfe795e45cec63ce98029e6424f3d0bd71375f59d4abf67bb500f97409b",
+      "source_dimensions": [
+        1400,
+        1000
+      ],
+      "output_dimensions": [
+        1400,
+        1000
+      ],
+      "output_sha256": "d2097633df41b83bbe874d6b515315e5a4a25129299cd386decdd5815d893804",
+      "source_render": "tp1-sections.png",
+      "generation": {
+        "renderer": "PyVista/VTK offscreen technical render",
+        "camera_direction_local": [
+          1.2,
+          0.9,
+          1.3
+        ],
+        "camera_up_local": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "source_assets": [
+          {
+            "path": "D:\\DOCUMENTS\\PYTHON_STUFF\\arcstrat\\stratlib\\tools\\layered_viewer\\fixtures\\smb20-test-pits\\assets\\tp1-north-west-sections-textured.glb",
+            "sha256": "dd883b04775d1cad25430f4a8e2e1e2daf73c5490a02b344f37201bf90251182"
+          },
+          {
+            "path": "D:\\DOCUMENTS\\PYTHON_STUFF\\arcstrat\\stratlib\\tools\\layered_viewer\\fixtures\\smb20-test-pits\\assets\\tp1-south-east-sections-textured.glb",
+            "sha256": "72d54563e32a39d0dfc3dc36a4aa6908dd7decb3336906f910e769bb11ba0139"
+          }
+        ]
+      }
+    },
+    {
+      "id": "gis-plan",
+      "title": "GIS context plan",
+      "note": "North-up technical plan of context polygons, outlines, hachures and TP7 contours.",
+      "image": "figures/gis-plan.jpg",
+      "source": "generated from D:\\DOCUMENTS\\PYTHON_STUFF\\arcstrat\\stratlib\\tools\\layered_viewer\\fixtures\\smb20-test-pits\\assets\\context-polygons.glb, D:\\DOCUMENTS\\PYTHON_STUFF\\arcstrat\\stratlib\\tools\\layered_viewer\\fixtures\\smb20-test-pits\\assets\\context-outlines.glb, D:\\DOCUMENTS\\PYTHON_STUFF\\arcstrat\\stratlib\\tools\\layered_viewer\\fixtures\\smb20-test-pits\\assets\\hachures.glb, D:\\DOCUMENTS\\PYTHON_STUFF\\arcstrat\\stratlib\\tools\\layered_viewer\\fixtures\\smb20-test-pits\\assets\\tp7-contours.glb",
+      "source_page": null,
+      "source_sha256": "54bdd4ffd8280a63b3326659314d47498d6ac2bd297718c28838a28f5c8a2d71",
+      "source_dimensions": [
+        1400,
+        1000
+      ],
+      "output_dimensions": [
+        1400,
+        1000
+      ],
+      "output_sha256": "49731539a9bb87555da01e300bc7ddfa348f202badacb47ea5a8f4cedc337b91",
+      "source_render": "gis-plan.png",
+      "generation": {
+        "renderer": "PyVista/VTK offscreen technical plan",
+        "camera_direction_local": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "camera_up_local": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "source_assets": [
+          {
+            "path": "D:\\DOCUMENTS\\PYTHON_STUFF\\arcstrat\\stratlib\\tools\\layered_viewer\\fixtures\\smb20-test-pits\\assets\\context-polygons.glb",
+            "sha256": "6ce6caabc61336dc15820107f5475e51671747510d380c9150786fb2d37c0495"
+          },
+          {
+            "path": "D:\\DOCUMENTS\\PYTHON_STUFF\\arcstrat\\stratlib\\tools\\layered_viewer\\fixtures\\smb20-test-pits\\assets\\context-outlines.glb",
+            "sha256": "a2766bea6f07ecd9a62ae9c4b7f61652e7a2705c4a82f5c0ecf6e7eeb749dc6f"
+          },
+          {
+            "path": "D:\\DOCUMENTS\\PYTHON_STUFF\\arcstrat\\stratlib\\tools\\layered_viewer\\fixtures\\smb20-test-pits\\assets\\hachures.glb",
+            "sha256": "b3d0c1bc022e1269b50c833ce2d9f4aa9789b4f99cc7f15b1de16e1ba020e6c3"
+          },
+          {
+            "path": "D:\\DOCUMENTS\\PYTHON_STUFF\\arcstrat\\stratlib\\tools\\layered_viewer\\fixtures\\smb20-test-pits\\assets\\tp7-contours.glb",
+            "sha256": "7ab5aa9cab50acb919b5b83752243a72306df33cb31608e68eeb7ef19c7c87a2"
+          }
+        ]
+      }
+    },
+    {
+      "id": "test-pit-section",
+      "title": "Test-pit cross-section",
+      "note": "Technical cross-section illustration from the SMB20 test-pit sequence.",
+      "image": "figures/test-pit-section.jpg",
+      "source": "D:\\EXPORTS\\SMB20_test-pit_cross_section.jpg",
+      "source_page": null,
+      "source_sha256": "e6b50798e2c296a2a95252e66d02ecbdd4f9c27d48a1598455fea8acedff8355",
+      "source_dimensions": [
+        1478,
+        602
+      ],
+      "output_dimensions": [
+        1478,
+        602
+      ],
+      "output_sha256": "9a9137f897e1b7a38c8bcc5d04f1951ae777f9d869783ab8f02d6b9c4755548c"
+    }
+  ],
+  "unavailable_sources": [
+    {
+      "kind": "Metashape project archives",
+      "reason": "The inspected .psx and project.zip files are stubs; no usable project archive was available for this package."
+    },
+    {
+      "kind": "Complete graveyard Metashape/source-cloud material",
+      "reason": "The complete source set is unavailable; no graveyard model was added to this package."
+    }
+  ],
+  "omissions": [
+    {
+      "source": "D:/EXPORTS/SMB20_TP7.obj",
+      "reason": "Higher-resolution 35,734,500-triangle alternative not used; the approved 5,000,000-triangle tp7_whole.obj provides the full TP7 derivative."
+    },
+    {
+      "source": "D:/EXPORTS/SMB20_TP6_foundations_sections.obj",
+      "reason": "Separate TP6 section export omitted from the first detail package to avoid duplicating the selected foundation mesh."
+    },
+    {
+      "source": "D:/EXPORTS/SMB20_TP7_foundations_and_threshold_no_buttress.dae",
+      "reason": "Additional TP7 foundation/threshold model omitted from the first detail package; the full TP7 and stage surfaces are included."
+    },
+    {
+      "source": "D:/EXPORTS/tp1/*_LOCAL@.dae",
+      "reason": "Local-coordinate TP1 variants omitted; the georeferenced TP1 section exports are used."
+    },
+    {
+      "source": "//Daisyx/x/share/PhotoscanProjects/SMB20 shapefiles_old",
+      "reason": "Older local-metre shapefiles excluded; the current EPSG:7405 tree is used without an implicit coordinate transform."
+    }
+  ],
+  "texture_processing": {
+    "max_dimension": 2048,
+    "jpeg_quality": 90,
+    "embedded_texture_count": 34,
+    "uv_aware_decimation": true,
+    "material_boundary_rule": "Rounded point MaterialId plus per-triangle majority; mixed-boundary count recorded per mesh"
+  }
+}

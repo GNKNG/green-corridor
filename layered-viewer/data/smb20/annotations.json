@@ -1,60 +1,271 @@
 {
   "coordinate_system": "EPSG:27700",
-  "origin_osgb": [368190.0, 169325.0, 20.0],
+  "origin_osgb": [
+    368190.0,
+    169325.0,
+    20.0
+  ],
   "annotations": [
     {
       "id": "graveyard",
-      "offset": [-148, -42],
+      "offset": [
+        -148,
+        -42
+      ],
       "label": "Graveyard / 52 paving polygons",
       "source": "//Daisyx/x/share/PhotoscanProjects/SMB20_shapes/plan_view/TR1 gravestone paving.shp",
       "features": 52,
-      "osgb": [368173.8013356086, 169329.65770435816, 17.920967549704823],
-      "local": [-16.19866439141333, -2.079032450295177, -4.657704358163755]
+      "osgb": [
+        368173.8013356086,
+        169329.65770435816,
+        17.920967549704823
+      ],
+      "local": [
+        -16.19866439141333,
+        -2.079032450295177,
+        -4.657704358163755
+      ]
     },
     {
       "id": "boundary-wall",
-      "offset": [-142, 34],
+      "offset": [
+        -142,
+        34
+      ],
       "label": "Boundary wall base",
       "source": "//Daisyx/x/share/PhotoscanProjects/SMB20_shapes/plan_view/TR1 wall base.shp",
       "features": 1,
-      "osgb": [368186.5556215995, 169323.9209223144, 18.079014102384473],
-      "local": [-3.4443784005125053, -1.9209858976155267, 1.079077685601078]
+      "osgb": [
+        368186.5556215995,
+        169323.9209223144,
+        18.079014102384473
+      ],
+      "local": [
+        -3.4443784005125053,
+        -1.9209858976155267,
+        1.079077685601078
+      ]
     },
     {
       "id": "threshold",
-      "offset": [24, -58],
+      "offset": [
+        24,
+        -58
+      ],
       "label": "Threshold",
       "source": "//Daisyx/x/share/PhotoscanProjects/SMB20_shapes/plan_view/TR1 threshold.shp",
       "features": 1,
-      "osgb": [368185.83730245236, 169328.04074569634, 18.202514400311962],
-      "local": [-4.1626975476392545, -1.797485599688038, -3.040745696343947]
+      "osgb": [
+        368185.83730245236,
+        169328.04074569634,
+        18.202514400311962
+      ],
+      "local": [
+        -4.1626975476392545,
+        -1.797485599688038,
+        -3.040745696343947
+      ]
     },
     {
       "id": "drains",
-      "offset": [26, 30],
+      "offset": [
+        26,
+        30
+      ],
       "label": "Drain inlets / 17 features",
       "source": "//Daisyx/x/share/PhotoscanProjects/SMB20_shapes/plan_view/TR1 drain inlets.shp",
       "features": 17,
-      "osgb": [368211.3036335157, 169324.1088417956, 17.946911845368934],
-      "local": [21.30363351572305, -2.053088154631066, 0.8911582044092938]
+      "osgb": [
+        368211.3036335157,
+        169324.1088417956,
+        17.946911845368934
+      ],
+      "local": [
+        21.30363351572305,
+        -2.053088154631066,
+        0.8911582044092938
+      ]
     },
     {
       "id": "tp7",
-      "offset": [-168, 70],
+      "offset": [
+        -168,
+        70
+      ],
       "label": "TP7 / limits of excavation",
       "source": "//Daisyx/x/share/PhotoscanProjects/SMB20_shapes/plan_view/TP7 LOE main.shp",
       "features": 4,
-      "osgb": [368185.0635785094, 169326.7304734584, 16.881834094436318],
-      "local": [-4.936421490623616, -3.118165905563682, -1.7304734583885875]
+      "osgb": [
+        368185.0635785094,
+        169326.7304734584,
+        16.881834094436318
+      ],
+      "local": [
+        -4.936421490623616,
+        -3.118165905563682,
+        -1.7304734583885875
+      ]
     },
     {
       "id": "tp6",
-      "offset": [30, 78],
+      "offset": [
+        30,
+        78
+      ],
       "label": "TP6 / limits of excavation",
       "source": "//Daisyx/x/share/PhotoscanProjects/SMB20_shapes/plan_view/TP6 LOE.shp",
       "features": 9,
-      "osgb": [368188.963014331, 169326.18423242983, 17.9800512538513],
-      "local": [-1.0369856689940207, -2.0199487461486996, -1.1842324298340827]
+      "osgb": [
+        368188.963014331,
+        169326.18423242983,
+        17.9800512538513
+      ],
+      "local": [
+        -1.0369856689940207,
+        -2.0199487461486996,
+        -1.1842324298340827
+      ]
+    },
+    {
+      "id": "detail-tp7-full",
+      "label": "TP7 full mesh",
+      "local": [
+        -5.217266030609608,
+        -0.603426456451416,
+        -2.5068585872650146
+      ],
+      "offset": [
+        18,
+        -28
+      ],
+      "source": "D:\\EXPORTS\\tp7_whole.obj"
+    },
+    {
+      "id": "detail-tp7-7-20",
+      "label": "Context 7_20 surface",
+      "local": [
+        -5.0439534187316895,
+        -3.184805989265442,
+        -1.5637825429439545
+      ],
+      "offset": [
+        -150,
+        -46
+      ],
+      "source": "D:\\EXPORTS\\SMB20_TP7_7_20_surface.dae"
+    },
+    {
+      "id": "detail-tp7-7-24",
+      "label": "Context 7_24 surface",
+      "local": [
+        -5.119068145751953,
+        -3.2938510179519653,
+        -1.583620011806488
+      ],
+      "offset": [
+        22,
+        22
+      ],
+      "source": "D:\\EXPORTS\\SMB20_TP7_7_24_surface.dae"
+    },
+    {
+      "id": "detail-tp6",
+      "label": "TP6 foundations",
+      "local": [
+        -1.3889575451612473,
+        -2.2612024545669556,
+        -1.9626526832580566
+      ],
+      "offset": [
+        22,
+        -30
+      ],
+      "source": "D:\\EXPORTS\\SMB20_TP6_foundations.obj"
+    },
+    {
+      "id": "detail-tp1",
+      "label": "TP1 sections",
+      "local": [
+        5.845589518547058,
+        -2.269442766904831,
+        -1.207778662443161
+      ],
+      "offset": [
+        24,
+        30
+      ],
+      "source": "D:/EXPORTS/tp1"
+    },
+    {
+      "id": "detail-context",
+      "label": "Context polygons",
+      "local": [
+        -3.3688196426373906,
+        -2.8738792525289227,
+        0.4529056622995995
+      ],
+      "offset": [
+        -130,
+        54
+      ],
+      "source": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\plan_view\\3_12 plan.shp"
+    },
+    {
+      "id": "detail-hachures",
+      "label": "Hachure interpretation",
+      "local": [
+        -5.0644653723575175,
+        -3.133956975314046,
+        -1.7473074783047196
+      ],
+      "offset": [
+        -160,
+        -70
+      ],
+      "source": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\plan_view\\7_24 hachure.shp"
+    },
+    {
+      "id": "detail-spits",
+      "label": "3D spit outlines",
+      "local": [
+        -3.2090008365921676,
+        -2.093946793523191,
+        0.7245320382353384
+      ],
+      "offset": [
+        26,
+        58
+      ],
+      "source": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\spits\\3_04cut.shp"
+    },
+    {
+      "id": "detail-contours",
+      "label": "TP7 contours",
+      "local": [
+        -5.084918406151701,
+        -3.248835170952777,
+        -0.920023219223367
+      ],
+      "offset": [
+        30,
+        -54
+      ],
+      "source": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\plan_view\\7_20 contours.shp"
+    },
+    {
+      "id": "detail-site-outline",
+      "label": "Site outline",
+      "local": [
+        -0.994873046875,
+        10.84999942779541,
+        -20.997751235961914
+      ],
+      "offset": [
+        24,
+        -30
+      ],
+      "source": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\SMB20_shapes\\full_contour\\whole_low_res_with_spire.shp"
     }
-  ]
+  ],
+  "detail_coordinate_system": "EPSG:7405"
 }

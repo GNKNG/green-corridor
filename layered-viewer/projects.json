@@ -11,6 +11,18 @@
       "path": "data/synthetic/project.json",
       "summary": "Synthetic two-project fixture",
       "title": "Test Ridge Survey"
+    },
+    {
+      "id": "axe",
+      "path": "data/axe/project.json",
+      "summary": "Canonical PhotoScan model / AXE_NEW active chunk 28",
+      "title": "Quartzite Axe"
+    },
+    {
+      "id": "head",
+      "path": "data/head/project.json",
+      "summary": "Canonical PhotoScan model / headII active chunk 3",
+      "title": "Head"
     }
   ],
   "schema_version": "1.0"

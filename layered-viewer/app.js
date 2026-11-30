@@ -1,6 +1,6 @@
-import { mountLayeredViewer } from "./viewer.js?v=2d1ff6f8f2ac";
+import { mountLayeredViewer } from "./viewer.js?v=bd1e32399d14";
 
-const APP_VERSION = "2d1ff6f8f2ac";
+const APP_VERSION = "bd1e32399d14";
 const layout = document.getElementById("app-layout");
 const indexPanel = document.getElementById("project-index");
 const cardHost = document.querySelector("[data-project-cards]");

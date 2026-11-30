@@ -1,0 +1,101 @@
+[
+  {
+    "id": "head-overview",
+    "title": "Head - Overview",
+    "note": "Textured overview render from the final canonical PhotoScan derivative.",
+    "image": "figures/head-overview.jpg",
+    "source": "generated from D:\\DOCUMENTS\\PYTHON_STUFF\\arcstrat\\stratlib\\tools\\layered_viewer\\fixtures\\head\\assets\\head-textured.glb",
+    "source_page": null,
+    "source_sha256": "2cdd93ceb651b29aefa0d0325fdc4db3b709ee9f0019207a9855583caddb6aad",
+    "source_dimensions": [
+      1400,
+      1000
+    ],
+    "output_dimensions": [
+      1400,
+      1000
+    ],
+    "output_sha256": "93641709aa07fa3b16f4c3028c9f85c5b8c87530d6b19b0341bf06454f18323d",
+    "source_render": "head-overview.png",
+    "generation": {
+      "renderer": "PyVista/VTK offscreen technical render",
+      "camera_direction_local": [
+        1.2,
+        0.9,
+        1.4
+      ],
+      "source_assets": [
+        {
+          "path": "D:\\DOCUMENTS\\PYTHON_STUFF\\arcstrat\\stratlib\\tools\\layered_viewer\\fixtures\\head\\assets\\head-textured.glb",
+          "sha256": "208c6c5edbf1ee7acfbe0283307b4f21ead82a88417655007cfa68b0e21b7f22"
+        }
+      ]
+    }
+  },
+  {
+    "id": "head-profile",
+    "title": "Head - Profile",
+    "note": "Textured profile render from the final canonical PhotoScan derivative.",
+    "image": "figures/head-profile.jpg",
+    "source": "generated from D:\\DOCUMENTS\\PYTHON_STUFF\\arcstrat\\stratlib\\tools\\layered_viewer\\fixtures\\head\\assets\\head-textured.glb",
+    "source_page": null,
+    "source_sha256": "15dd01e933754c77cf3c1ebf53a43621a2b51081b2dc871348415b61d4277515",
+    "source_dimensions": [
+      1400,
+      1000
+    ],
+    "output_dimensions": [
+      1400,
+      1000
+    ],
+    "output_sha256": "1ae0c587a86171300eec9450642627cf6c9f5cbca87e88950560920d301f5e04",
+    "source_render": "head-profile.png",
+    "generation": {
+      "renderer": "PyVista/VTK offscreen technical render",
+      "camera_direction_local": [
+        1.8,
+        0.35,
+        0.25
+      ],
+      "source_assets": [
+        {
+          "path": "D:\\DOCUMENTS\\PYTHON_STUFF\\arcstrat\\stratlib\\tools\\layered_viewer\\fixtures\\head\\assets\\head-textured.glb",
+          "sha256": "208c6c5edbf1ee7acfbe0283307b4f21ead82a88417655007cfa68b0e21b7f22"
+        }
+      ]
+    }
+  },
+  {
+    "id": "head-reverse",
+    "title": "Head - Reverse",
+    "note": "Textured reverse render from the final canonical PhotoScan derivative.",
+    "image": "figures/head-reverse.jpg",
+    "source": "generated from D:\\DOCUMENTS\\PYTHON_STUFF\\arcstrat\\stratlib\\tools\\layered_viewer\\fixtures\\head\\assets\\head-textured.glb",
+    "source_page": null,
+    "source_sha256": "20415b6ed2db3686043e9224f837323e323eca058ce24bc258c12305181f8f48",
+    "source_dimensions": [
+      1400,
+      1000
+    ],
+    "output_dimensions": [
+      1400,
+      1000
+    ],
+    "output_sha256": "85fb714aa5e78e16ac307572fd0b2931797abd2f16e20caf21f1667a66cdb174",
+    "source_render": "head-reverse.png",
+    "generation": {
+      "renderer": "PyVista/VTK offscreen technical render",
+      "camera_direction_local": [
+        -1.2,
+        0.8,
+        -1.4
+      ],
+      "source_assets": [
+        {
+          "path": "D:\\DOCUMENTS\\PYTHON_STUFF\\arcstrat\\stratlib\\tools\\layered_viewer\\fixtures\\head\\assets\\head-textured.glb",
+          "sha256": "208c6c5edbf1ee7acfbe0283307b4f21ead82a88417655007cfa68b0e21b7f22"
+        }
+      ]
+    }
+  }
+]

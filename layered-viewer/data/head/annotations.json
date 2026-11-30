@@ -1,0 +1,24 @@
+{
+  "coordinate_system": "Local Coordinates (m)",
+  "origin_local": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "annotations": [
+    {
+      "id": "model",
+      "label": "Textured model",
+      "local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "offset": [
+        24,
+        -28
+      ],
+      "source": "\\\\Daisyx\\x\\share\\PhotoscanProjects\\headII.files\\3\\0\\model.1\\model.zip"
+    }
+  ]
+}

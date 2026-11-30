@@ -126,6 +126,7 @@
   ],
   "presentation": {
     "fit_scale": 2.5,
+    "mode": "scene",
     "nav_ball_default": false,
     "poster": null,
     "rotation": [

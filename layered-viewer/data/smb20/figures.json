@@ -22,5 +22,267 @@
     "image": "smb20-georef-production.png",
     "source": "D:/Pictures/SMB20-PRODUCTION.pdf",
     "source_page": 1
+  },
+  {
+    "id": "tp7-full",
+    "title": "TP7 full test-pit mesh",
+    "note": "Technical render of the selected full TP7 derivative.",
+    "image": "figures/tp7-full.jpg",
+    "source": "generated from D:\\DOCUMENTS\\PYTHON_STUFF\\arcstrat\\stratlib\\tools\\layered_viewer\\fixtures\\smb20-test-pits\\assets\\tp7-full-textured.glb",
+    "source_page": null,
+    "source_sha256": "eea7dcf930aae5f412ae83bf4671abf6b556976027955d97717ade3b593feb23",
+    "source_dimensions": [
+      1400,
+      1000
+    ],
+    "output_dimensions": [
+      1400,
+      1000
+    ],
+    "output_sha256": "d7d0b98253e45351c51fd3fa052402b0d15a3cb0ad7c261507e5344b466f9132",
+    "source_render": "tp7-full.png",
+    "generation": {
+      "renderer": "PyVista/VTK offscreen technical render",
+      "camera_direction_local": [
+        1.2,
+        0.8,
+        1.4
+      ],
+      "camera_up_local": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "source_assets": [
+        {
+          "path": "D:\\DOCUMENTS\\PYTHON_STUFF\\arcstrat\\stratlib\\tools\\layered_viewer\\fixtures\\smb20-test-pits\\assets\\tp7-full-textured.glb",
+          "sha256": "4bacb6bc4e5ec74946b93b29a7533e72673af22b8803540dfddb07e842cfdeef"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tp7-7-20",
+    "title": "TP7 context 7_20 surface",
+    "note": "Technical render of the context 7_20 stage surface.",
+    "image": "figures/tp7-7-20.jpg",
+    "source": "generated from D:\\DOCUMENTS\\PYTHON_STUFF\\arcstrat\\stratlib\\tools\\layered_viewer\\fixtures\\smb20-test-pits\\assets\\tp7-7-20-surface-textured.glb",
+    "source_page": null,
+    "source_sha256": "54ed010e06e2cbb79a5b6af34b43432425f62e7c09f58f70e545db2aa566c66e",
+    "source_dimensions": [
+      1400,
+      1000
+    ],
+    "output_dimensions": [
+      1400,
+      1000
+    ],
+    "output_sha256": "df2e025e7c9615005875fd874692807721a86d5410756e052f296916be03d420",
+    "source_render": "tp7-7-20.png",
+    "generation": {
+      "renderer": "PyVista/VTK offscreen technical render",
+      "camera_direction_local": [
+        1.0,
+        1.8,
+        1.1
+      ],
+      "camera_up_local": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "source_assets": [
+        {
+          "path": "D:\\DOCUMENTS\\PYTHON_STUFF\\arcstrat\\stratlib\\tools\\layered_viewer\\fixtures\\smb20-test-pits\\assets\\tp7-7-20-surface-textured.glb",
+          "sha256": "a4ccfb59ef53c70edf384e3b4f240c0b5b5c8c7e111228b039bc484636ac0a7f"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tp7-7-24",
+    "title": "TP7 context 7_24 surface",
+    "note": "Technical render of the context 7_24 stage surface.",
+    "image": "figures/tp7-7-24.jpg",
+    "source": "generated from D:\\DOCUMENTS\\PYTHON_STUFF\\arcstrat\\stratlib\\tools\\layered_viewer\\fixtures\\smb20-test-pits\\assets\\tp7-7-24-surface-textured.glb",
+    "source_page": null,
+    "source_sha256": "94cf064beb7df2b0f8bd45c329cbc1cd49144e60ab2627fff0ece38045e42b7c",
+    "source_dimensions": [
+      1400,
+      1000
+    ],
+    "output_dimensions": [
+      1400,
+      1000
+    ],
+    "output_sha256": "9b0f8f98aee90dbea9d14a443fc0d2ed3984df7d14a59f1b0ef2df92256a9533",
+    "source_render": "tp7-7-24.png",
+    "generation": {
+      "renderer": "PyVista/VTK offscreen technical render",
+      "camera_direction_local": [
+        1.0,
+        1.8,
+        1.1
+      ],
+      "camera_up_local": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "source_assets": [
+        {
+          "path": "D:\\DOCUMENTS\\PYTHON_STUFF\\arcstrat\\stratlib\\tools\\layered_viewer\\fixtures\\smb20-test-pits\\assets\\tp7-7-24-surface-textured.glb",
+          "sha256": "1057ff1fbbf87a6b7ef8ea104bebd3aa03c2ef4278affed8dbdb3d8c527b6933"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tp6-foundations",
+    "title": "TP6 foundations",
+    "note": "Technical render of the TP6 foundation derivative.",
+    "image": "figures/tp6-foundations.jpg",
+    "source": "generated from D:\\DOCUMENTS\\PYTHON_STUFF\\arcstrat\\stratlib\\tools\\layered_viewer\\fixtures\\smb20-test-pits\\assets\\tp6-foundations-textured.glb",
+    "source_page": null,
+    "source_sha256": "7b37f2c6c1e7b75187f66551b2f6547bf5c47f6eaa042614ce3f1356a3b367e9",
+    "source_dimensions": [
+      1400,
+      1000
+    ],
+    "output_dimensions": [
+      1400,
+      1000
+    ],
+    "output_sha256": "cb7c4db7d2ca3ce6e69e02cc5bdfb64cce9200aaa8376ec0f48d730cfe633edd",
+    "source_render": "tp6-foundations.png",
+    "generation": {
+      "renderer": "PyVista/VTK offscreen technical render",
+      "camera_direction_local": [
+        1.2,
+        0.9,
+        1.3
+      ],
+      "camera_up_local": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "source_assets": [
+        {
+          "path": "D:\\DOCUMENTS\\PYTHON_STUFF\\arcstrat\\stratlib\\tools\\layered_viewer\\fixtures\\smb20-test-pits\\assets\\tp6-foundations-textured.glb",
+          "sha256": "a24bca83cc5f46327fda14085d8b779a9e4743fde0dada8915d41d4a84b3b8c5"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tp1-sections",
+    "title": "TP1 sections",
+    "note": "Technical render of the combined TP1 north/west and south/east section derivatives.",
+    "image": "figures/tp1-sections.jpg",
+    "source": "generated from D:\\DOCUMENTS\\PYTHON_STUFF\\arcstrat\\stratlib\\tools\\layered_viewer\\fixtures\\smb20-test-pits\\assets\\tp1-north-west-sections-textured.glb, D:\\DOCUMENTS\\PYTHON_STUFF\\arcstrat\\stratlib\\tools\\layered_viewer\\fixtures\\smb20-test-pits\\assets\\tp1-south-east-sections-textured.glb",
+    "source_page": null,
+    "source_sha256": "ab638dfe795e45cec63ce98029e6424f3d0bd71375f59d4abf67bb500f97409b",
+    "source_dimensions": [
+      1400,
+      1000
+    ],
+    "output_dimensions": [
+      1400,
+      1000
+    ],
+    "output_sha256": "d2097633df41b83bbe874d6b515315e5a4a25129299cd386decdd5815d893804",
+    "source_render": "tp1-sections.png",
+    "generation": {
+      "renderer": "PyVista/VTK offscreen technical render",
+      "camera_direction_local": [
+        1.2,
+        0.9,
+        1.3
+      ],
+      "camera_up_local": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "source_assets": [
+        {
+          "path": "D:\\DOCUMENTS\\PYTHON_STUFF\\arcstrat\\stratlib\\tools\\layered_viewer\\fixtures\\smb20-test-pits\\assets\\tp1-north-west-sections-textured.glb",
+          "sha256": "dd883b04775d1cad25430f4a8e2e1e2daf73c5490a02b344f37201bf90251182"
+        },
+        {
+          "path": "D:\\DOCUMENTS\\PYTHON_STUFF\\arcstrat\\stratlib\\tools\\layered_viewer\\fixtures\\smb20-test-pits\\assets\\tp1-south-east-sections-textured.glb",
+          "sha256": "72d54563e32a39d0dfc3dc36a4aa6908dd7decb3336906f910e769bb11ba0139"
+        }
+      ]
+    }
+  },
+  {
+    "id": "gis-plan",
+    "title": "GIS context plan",
+    "note": "North-up technical plan of context polygons, outlines, hachures and TP7 contours.",
+    "image": "figures/gis-plan.jpg",
+    "source": "generated from D:\\DOCUMENTS\\PYTHON_STUFF\\arcstrat\\stratlib\\tools\\layered_viewer\\fixtures\\smb20-test-pits\\assets\\context-polygons.glb, D:\\DOCUMENTS\\PYTHON_STUFF\\arcstrat\\stratlib\\tools\\layered_viewer\\fixtures\\smb20-test-pits\\assets\\context-outlines.glb, D:\\DOCUMENTS\\PYTHON_STUFF\\arcstrat\\stratlib\\tools\\layered_viewer\\fixtures\\smb20-test-pits\\assets\\hachures.glb, D:\\DOCUMENTS\\PYTHON_STUFF\\arcstrat\\stratlib\\tools\\layered_viewer\\fixtures\\smb20-test-pits\\assets\\tp7-contours.glb",
+    "source_page": null,
+    "source_sha256": "54bdd4ffd8280a63b3326659314d47498d6ac2bd297718c28838a28f5c8a2d71",
+    "source_dimensions": [
+      1400,
+      1000
+    ],
+    "output_dimensions": [
+      1400,
+      1000
+    ],
+    "output_sha256": "49731539a9bb87555da01e300bc7ddfa348f202badacb47ea5a8f4cedc337b91",
+    "source_render": "gis-plan.png",
+    "generation": {
+      "renderer": "PyVista/VTK offscreen technical plan",
+      "camera_direction_local": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "camera_up_local": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "source_assets": [
+        {
+          "path": "D:\\DOCUMENTS\\PYTHON_STUFF\\arcstrat\\stratlib\\tools\\layered_viewer\\fixtures\\smb20-test-pits\\assets\\context-polygons.glb",
+          "sha256": "6ce6caabc61336dc15820107f5475e51671747510d380c9150786fb2d37c0495"
+        },
+        {
+          "path": "D:\\DOCUMENTS\\PYTHON_STUFF\\arcstrat\\stratlib\\tools\\layered_viewer\\fixtures\\smb20-test-pits\\assets\\context-outlines.glb",
+          "sha256": "a2766bea6f07ecd9a62ae9c4b7f61652e7a2705c4a82f5c0ecf6e7eeb749dc6f"
+        },
+        {
+          "path": "D:\\DOCUMENTS\\PYTHON_STUFF\\arcstrat\\stratlib\\tools\\layered_viewer\\fixtures\\smb20-test-pits\\assets\\hachures.glb",
+          "sha256": "b3d0c1bc022e1269b50c833ce2d9f4aa9789b4f99cc7f15b1de16e1ba020e6c3"
+        },
+        {
+          "path": "D:\\DOCUMENTS\\PYTHON_STUFF\\arcstrat\\stratlib\\tools\\layered_viewer\\fixtures\\smb20-test-pits\\assets\\tp7-contours.glb",
+          "sha256": "7ab5aa9cab50acb919b5b83752243a72306df33cb31608e68eeb7ef19c7c87a2"
+        }
+      ]
+    }
+  },
+  {
+    "id": "test-pit-section",
+    "title": "Test-pit cross-section",
+    "note": "Technical cross-section illustration from the SMB20 test-pit sequence.",
+    "image": "figures/test-pit-section.jpg",
+    "source": "D:\\EXPORTS\\SMB20_test-pit_cross_section.jpg",
+    "source_page": null,
+    "source_sha256": "e6b50798e2c296a2a95252e66d02ecbdd4f9c27d48a1598455fea8acedff8355",
+    "source_dimensions": [
+      1478,
+      602
+    ],
+    "output_dimensions": [
+      1478,
+      602
+    ],
+    "output_sha256": "9a9137f897e1b7a38c8bcc5d04f1951ae777f9d869783ab8f02d6b9c4755548c"
   }
 ]

@@ -1,6 +1,6 @@
 import * as THREE from "three";
 import { GLTFLoader } from "./vendor/GLTFLoader.js";
-import { mountFigureGallery } from "./figure-gallery.js?v=2d1ff6f8f2ac";
+import { mountFigureGallery } from "./figure-gallery.js?v=bd1e32399d14";
 
 const CAMERA_TARGET = new THREE.Vector3(0, -0.05, 0);
 const YAW_AXIS = new THREE.Vector3(0, 1, 0);
@@ -37,6 +37,7 @@ export function mountLayeredViewer(container, options) {
   const layerHost = panel.querySelector("[data-layer-controls]");
   const presetHost = panel.querySelector("[data-preset-controls]");
   const metadataHost = panel.querySelector("[data-project-metadata]");
+  const modeLabel = container.querySelector("[data-presentation-mode]");
   const galleryTab = document.getElementById("tab-gallery");
 
   if (!canvas || !navBall || !annotationLayer || !layerHost || !presetHost) {
@@ -63,6 +64,16 @@ export function mountLayeredViewer(container, options) {
   const fillLight = new THREE.DirectionalLight(0xbfd7ff, 0.72);
   fillLight.position.set(3, 1.5, -2);
   scene.add(fillLight);
+
+  const ground = new THREE.Mesh(
+    new THREE.PlaneGeometry(20, 20),
+    new THREE.ShadowMaterial({ opacity: 0.2 }),
+  );
+  ground.rotation.x = -Math.PI / 2;
+  ground.position.y = -2;
+  ground.receiveShadow = true;
+  ground.visible = false;
+  scene.add(ground);
 
   const turntable = new THREE.Group();
   const normalized = new THREE.Group();
@@ -161,6 +172,7 @@ export function mountLayeredViewer(container, options) {
   let defaultViewId = null;
   let activePanel = "layers";
   let manifest = null;
+  let presentationMode = null;
   let crsLabel = "project coordinate frame";
   let figureGallery = null;
   let fitScale = 3.4;
@@ -219,6 +231,40 @@ export function mountLayeredViewer(container, options) {
       return { color: "#00a8e8", transparent: true, depthTest: false, depthWrite: false };
     }
     return { color: "#7d8d99", transparent: false, depthTest: true, depthWrite: true };
+  }
+
+  function applyPresentationMode(mode) {
+    if (mode !== "object" && mode !== "scene") {
+      throw new Error("Project manifest has an invalid presentation.mode");
+    }
+    presentationMode = mode;
+    const objectMode = mode === "object";
+    renderer.shadowMap.enabled = objectMode;
+    renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+    renderer.toneMappingExposure = objectMode ? 1.1 : 1.05;
+    hemisphere.intensity = objectMode ? 1.5 : 1.8;
+    keyLight.intensity = objectMode ? 3.1 : 2.4;
+    keyLight.position.set(...(objectMode ? [-3, 5, 4] : [0, 6, 0]));
+    keyLight.castShadow = objectMode;
+    keyLight.shadow.mapSize.set(2048, 2048);
+    keyLight.shadow.camera.left = -3;
+    keyLight.shadow.camera.right = 3;
+    keyLight.shadow.camera.top = 3;
+    keyLight.shadow.camera.bottom = -3;
+    keyLight.shadow.camera.near = 0.1;
+    keyLight.shadow.camera.far = 15;
+    keyLight.shadow.bias = -0.0002;
+    keyLight.shadow.normalBias = 0.02;
+    fillLight.intensity = objectMode ? 0.75 : 0.35;
+    ground.visible = objectMode;
+    ground.position.y = -fitScale * 0.62 - 0.05;
+    container.classList.toggle("mode-object", objectMode);
+    container.classList.toggle("mode-scene", !objectMode);
+    container.dataset.mode = mode;
+    if (modeLabel) {
+      modeLabel.textContent = objectMode ? "Object lightbox" : "Scene";
+      modeLabel.hidden = false;
+    }
   }
 
   function sphereFromPoint(clientX, clientY, bounds, radius) {
@@ -473,6 +519,8 @@ export function mountLayeredViewer(container, options) {
     root.traverse((child) => {
       child.userData.layer = def.layer_id;
       if (child.isMesh) {
+        child.castShadow = true;
+        child.receiveShadow = true;
         if (!child.geometry.attributes.normal) child.geometry.computeVertexNormals();
         const materials = Array.isArray(child.material) ? child.material : [child.material];
         for (const material of materials) {
@@ -617,6 +665,7 @@ export function mountLayeredViewer(container, options) {
     appendMetadataField("Title", projectInfo.title);
     appendMetadataField("Subtitle", projectInfo.subtitle);
     appendMetadataField("Project ID", manifestData.project_id);
+    appendMetadataField("Presentation mode", manifestData.presentation?.mode === "object" ? "Object lightbox" : "Scene");
     appendMetadataField("Description", projectInfo.description);
     appendMetadataField("Revision", manifestData.revision);
     appendMetadataField("Coordinate system", manifestData.crs?.label || manifestData.crs?.code);
@@ -732,6 +781,7 @@ export function mountLayeredViewer(container, options) {
     }
     const presentation = manifest.presentation || {};
     fitScale = Number(presentation.fit_scale) || 3.4;
+    applyPresentationMode(presentation.mode);
     const rotation = Array.isArray(presentation.rotation) ? presentation.rotation : [0, 0, 0];
     const defaultEulerLoaded = new THREE.Euler(rotation[0], rotation[1], rotation[2], "YXZ");
     const loadedQuaternion = new THREE.Quaternion().setFromEuler(defaultEulerLoaded);
@@ -1119,6 +1169,10 @@ export function mountLayeredViewer(container, options) {
     getState: () => ({
       ready,
       autoRotate,
+      presentationMode,
+      shadowMapEnabled: renderer.shadowMap.enabled,
+      groundVisible: ground.visible,
+      keyLightCastShadow: keyLight.castShadow,
       cameraPosition: camera.position.toArray(),
       cameraFov: camera.fov,
       keyLightPosition: keyLight.position.toArray(),
