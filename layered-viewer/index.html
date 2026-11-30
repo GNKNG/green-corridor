@@ -4,11 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Layered Viewer</title>
-  <link rel="stylesheet" href="./style.css?v=00b7aedab834">
+  <link rel="stylesheet" href="./style.css?v=ec768f2b0a79">
   <script type="importmap">
     {
       "imports": {
-        "three": "./vendor/three.module.js?v=00b7aedab834"
+        "three": "./vendor/three.module.js?v=ec768f2b0a79"
       }
     }
   </script>
@@ -17,10 +17,11 @@
   <main class="layered-layout" id="app-layout" hidden>
     <aside class="layer-panel" aria-label="Layer and view controls">
       <div class="layer-panel__header">
+        <button id="tab-projects" type="button" class="layer-panel__projects" data-action="projects">Projects</button>
         <div class="layer-panel__tabs" role="tablist" aria-label="Sidebar panel">
           <button id="tab-layers" type="button" role="tab" data-panel-tab="layers" class="is-active" aria-selected="true" aria-controls="panel-layers">Layers</button>
           <button id="tab-gallery" type="button" role="tab" data-panel-tab="gallery" aria-selected="false" aria-controls="panel-gallery">Gallery <span data-gallery-count>0</span></button>
-          <button id="tab-projects" type="button" role="tab" data-panel-tab="projects" aria-selected="false">Projects</button>
+          <button id="tab-details" type="button" role="tab" data-panel-tab="details" aria-selected="false" aria-controls="panel-details">Details</button>
         </div>
         <h2 data-panel-title>Scene layers</h2>
         <p data-panel-description>Toggle independently. Opacity applies to the selected geometry layer.</p>
@@ -53,13 +54,20 @@
           <div class="layer-panel__gallery-grid" aria-label="Survey figure gallery"></div>
         </section>
       </div>
+
+      <div id="panel-details" data-panel-content="details" role="tabpanel" aria-labelledby="tab-details" hidden>
+        <section class="layer-panel__section">
+          <h3>Project metadata</h3>
+          <div class="project-metadata" data-project-metadata></div>
+        </section>
+      </div>
     </aside>
 
     <section class="viewer-column" aria-label="Interactive layered survey">
       <div
         id="viewer"
         class="object-viewer layered-viewer"
-        data-app-version="00b7aedab834">
+        data-app-version="ec768f2b0a79">
         <header class="page-header">
           <div>
             <h1 data-project-title hidden></h1>
@@ -103,7 +111,6 @@
           <span class="object-viewer__navball-axis object-viewer__navball-axis--z">Z</span>
         </div>
         <div class="object-viewer__controls">
-          <button type="button" data-action="projects">Projects</button>
           <button type="button" data-action="nav-ball" aria-pressed="false" disabled>Nav ball</button>
           <button type="button" data-action="zoom-out" aria-label="Zoom out" disabled>-</button>
           <button type="button" data-action="zoom-in" aria-label="Zoom in" disabled>+</button>
@@ -136,6 +143,6 @@
     <button type="button" data-action="help-close">Close</button>
   </dialog>
 
-  <script type="module" src="./app.js?v=00b7aedab834"></script>
+  <script type="module" src="./app.js?v=ec768f2b0a79"></script>
 </body>
 </html>

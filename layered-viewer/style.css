@@ -68,6 +68,25 @@ body {
   background: #f7fafb;
 }
 
+.layer-panel__projects {
+  width: 100%;
+  margin-bottom: 0.65rem;
+  padding: 0.45rem 0.65rem;
+  border: 1px solid #245f86;
+  border-radius: 0.38rem;
+  background: #ffffff;
+  color: #245f86;
+  font: inherit;
+  font-size: 0.78rem;
+  font-weight: 650;
+  text-align: left;
+  cursor: pointer;
+}
+
+.layer-panel__projects:hover {
+  background: #eef6fb;
+}
+
 .layer-panel__tabs {
   display: flex;
   flex-wrap: wrap;
@@ -113,6 +132,55 @@ body {
   margin: 0.25rem 0 0;
   color: #647784;
   font-size: 0.78rem;
+}
+
+.project-metadata__list {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 0.35rem 0.6rem;
+  margin: 0;
+}
+
+.project-metadata__row {
+  display: contents;
+}
+
+.project-metadata dt {
+  color: #647784;
+  font-size: 0.7rem;
+  line-height: 1.4;
+}
+
+.project-metadata dd {
+  margin: 0;
+  color: #294355;
+  font-size: 0.72rem;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+
+.project-metadata h4 {
+  margin: 0.9rem 0 0.35rem;
+  color: #536a79;
+  font-size: 0.7rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.project-metadata__paths {
+  margin: 0;
+  padding-left: 1rem;
+  color: #405b6c;
+  font-size: 0.68rem;
+  line-height: 1.45;
+}
+
+.project-metadata__paths li + li {
+  margin-top: 0.25rem;
+}
+
+.project-metadata__paths li {
+  overflow-wrap: anywhere;
 }
 
 .layer-panel__section + .layer-panel__section {

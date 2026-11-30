@@ -1,13 +1,12 @@
-import { mountLayeredViewer } from "./viewer.js?v=00b7aedab834";
+import { mountLayeredViewer } from "./viewer.js?v=ec768f2b0a79";
 
-const APP_VERSION = "00b7aedab834";
+const APP_VERSION = "ec768f2b0a79";
 const layout = document.getElementById("app-layout");
 const indexPanel = document.getElementById("project-index");
 const cardHost = document.querySelector("[data-project-cards]");
 const errorBox = document.querySelector("[data-project-error]");
 const viewer = document.getElementById("viewer");
 const projectsButton = document.querySelector('[data-action="projects"]');
-const projectsTab = document.getElementById("tab-projects");
 
 let projects = [];
 let loadedId = null;
@@ -146,7 +145,6 @@ function openIndex() {
 }
 
 projectsButton?.addEventListener("click", openIndex);
-projectsTab?.addEventListener("click", openIndex);
 window.addEventListener("hashchange", () => {
   const route = routeFromHash();
   if (route.kind === "project" && route.id !== loadedId) {

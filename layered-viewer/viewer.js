@@ -1,6 +1,6 @@
 import * as THREE from "three";
 import { GLTFLoader } from "./vendor/GLTFLoader.js";
-import { mountFigureGallery } from "./figure-gallery.js?v=00b7aedab834";
+import { mountFigureGallery } from "./figure-gallery.js?v=ec768f2b0a79";
 
 const CAMERA_TARGET = new THREE.Vector3(0, -0.05, 0);
 const YAW_AXIS = new THREE.Vector3(0, 1, 0);
@@ -36,6 +36,7 @@ export function mountLayeredViewer(container, options) {
   const panelDescription = panel.querySelector("[data-panel-description]");
   const layerHost = panel.querySelector("[data-layer-controls]");
   const presetHost = panel.querySelector("[data-preset-controls]");
+  const metadataHost = panel.querySelector("[data-project-metadata]");
   const galleryTab = document.getElementById("tab-gallery");
 
   if (!canvas || !navBall || !annotationLayer || !layerHost || !presetHost) {
@@ -361,10 +362,8 @@ export function mountLayeredViewer(container, options) {
   }
 
   function setPanelTab(identifier) {
-    if (identifier === "projects") return;
     activePanel = identifier;
     for (const button of panel.querySelectorAll("[data-panel-tab]")) {
-      if (button.dataset.panelTab === "projects") continue;
       const selected = button.dataset.panelTab === identifier;
       button.classList.toggle("is-active", selected);
       button.setAttribute("aria-selected", String(selected));
@@ -372,12 +371,14 @@ export function mountLayeredViewer(container, options) {
     for (const content of panel.querySelectorAll("[data-panel-content]")) {
       content.hidden = content.dataset.panelContent !== identifier;
     }
-    if (panelTitle) panelTitle.textContent = identifier === "gallery" ? "Survey figures" : "Scene layers";
-    if (panelDescription) {
-      panelDescription.textContent = identifier === "gallery"
-        ? "Curated technical figures for this project."
-        : "Toggle independently. Opacity applies to the selected geometry layer.";
-    }
+    const titles = { layers: "Scene layers", gallery: "Survey figures", details: "Project details" };
+    const descriptions = {
+      layers: "Toggle independently. Opacity applies to the selected geometry layer.",
+      gallery: "Curated technical figures for this project.",
+      details: "Project identity, coordinate frame and source provenance.",
+    };
+    if (panelTitle) panelTitle.textContent = titles[identifier] || "Scene layers";
+    if (panelDescription) panelDescription.textContent = descriptions[identifier] || descriptions.layers;
   }
 
   function setLayerVisible(identifier, visible) {
@@ -588,6 +589,83 @@ export function mountLayeredViewer(container, options) {
     presetHost.append(resetButtonControl);
   }
 
+  function appendMetadataField(label, value) {
+    if (value === null || value === undefined || value === "") return;
+    const text = Array.isArray(value)
+      ? value.map((item) => String(item)).join(", ")
+      : typeof value === "object"
+        ? JSON.stringify(value)
+        : String(value);
+    const row = document.createElement("div");
+    row.className = "project-metadata__row";
+    const term = document.createElement("dt");
+    term.textContent = label;
+    const detail = document.createElement("dd");
+    detail.textContent = text;
+    row.append(term, detail);
+    const target = metadataHost.querySelector(".project-metadata__list") || metadataHost;
+    target.append(row);
+  }
+
+  function buildMetadata(manifestData) {
+    if (!metadataHost) return;
+    metadataHost.replaceChildren();
+    const list = document.createElement("dl");
+    list.className = "project-metadata__list";
+    metadataHost.append(list);
+    const projectInfo = manifestData.project || {};
+    appendMetadataField("Project ID", manifestData.project_id);
+    appendMetadataField("Description", projectInfo.description);
+    appendMetadataField("Revision", manifestData.revision);
+    appendMetadataField("Coordinate system", manifestData.crs?.label || manifestData.crs?.code);
+    appendMetadataField("CRS code", manifestData.crs?.code);
+    appendMetadataField("Units", manifestData.crs?.units);
+    appendMetadataField("Origin", manifestData.origin);
+    appendMetadataField("Axis mapping", manifestData.axis_mapping);
+
+    const sources = Array.isArray(projectInfo.source_files) ? projectInfo.source_files : [];
+    if (sources.length > 0) {
+      const heading = document.createElement("h4");
+      heading.textContent = "Source files";
+      const items = document.createElement("ul");
+      items.className = "project-metadata__paths";
+      for (const source of sources) {
+        const item = document.createElement("li");
+        const label = source.kind ? `${source.kind}: ` : "";
+        const note = source.note ? ` (${source.note})` : "";
+        item.textContent = `${label}${source.path || ""}${note}`;
+        items.append(item);
+      }
+      metadataHost.append(heading, items);
+    }
+
+    const runtimePaths = [];
+    const annotationsPath = typeof manifestData.annotations === "string" ? manifestData.annotations : manifestData.annotations?.path;
+    const figuresPath = typeof manifestData.figures === "string" ? manifestData.figures : manifestData.figures?.path;
+    if (annotationsPath) runtimePaths.push(`Annotations: ${annotationsPath}`);
+    if (figuresPath) runtimePaths.push(`Figures: ${figuresPath}`);
+    for (const layer of manifestData.layers || []) {
+      if (layer.asset) runtimePaths.push(`${layer.title || layer.layer_id}: ${layer.asset}`);
+    }
+    if (runtimePaths.length > 0) {
+      const heading = document.createElement("h4");
+      heading.textContent = "Runtime data";
+      const items = document.createElement("ul");
+      items.className = "project-metadata__paths";
+      for (const value of runtimePaths) {
+        const item = document.createElement("li");
+        item.textContent = value;
+        items.append(item);
+      }
+      metadataHost.append(heading, items);
+    }
+
+    const provenance = manifestData.provenance || {};
+    for (const key of Object.keys(provenance).sort()) {
+      appendMetadataField(key.replace(/_/g, " "), provenance[key]);
+    }
+  }
+
   function buildAnnotations(data) {
     const records = Array.isArray(data) ? data : (data?.annotations || []);
     for (const record of records) {
@@ -676,6 +754,7 @@ export function mountLayeredViewer(container, options) {
       projectSubtitle.hidden = !projectInfo.subtitle;
     }
 
+    buildMetadata(manifest);
     buildControls(manifest);
     buildPresets(views, defaultViewId);
     const annotationsPath = typeof manifest.annotations === "string" ? manifest.annotations : manifest.annotations?.path;
