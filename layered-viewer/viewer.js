@@ -1,6 +1,6 @@
 import * as THREE from "three";
 import { GLTFLoader } from "./vendor/GLTFLoader.js";
-import { mountFigureGallery } from "./figure-gallery.js?v=79a8f742e81b";
+import { mountFigureGallery } from "./figure-gallery.js?v=2d1ff6f8f2ac";
 
 const CAMERA_TARGET = new THREE.Vector3(0, -0.05, 0);
 const YAW_AXIS = new THREE.Vector3(0, 1, 0);

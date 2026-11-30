@@ -4,11 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Layered Viewer</title>
-  <link rel="stylesheet" href="./style.css?v=79a8f742e81b">
+  <link rel="stylesheet" href="./style.css?v=2d1ff6f8f2ac">
   <script type="importmap">
     {
       "imports": {
-        "three": "./vendor/three.module.js?v=79a8f742e81b"
+        "three": "./vendor/three.module.js?v=2d1ff6f8f2ac"
       }
     }
   </script>
@@ -67,7 +67,7 @@
       <div
         id="viewer"
         class="object-viewer layered-viewer"
-        data-app-version="79a8f742e81b">
+        data-app-version="2d1ff6f8f2ac">
         <header class="page-header">
           <div>
             <h1 data-project-title hidden></h1>
@@ -110,13 +110,13 @@
           <span class="object-viewer__navball-axis object-viewer__navball-axis--y">Y</span>
           <span class="object-viewer__navball-axis object-viewer__navball-axis--z">Z</span>
         </div>
-        <div class="object-viewer__controls">
-          <button type="button" data-action="nav-ball" aria-pressed="false" disabled>Nav ball</button>
-          <button type="button" data-action="zoom-out" aria-label="Zoom out" disabled>-</button>
-          <button type="button" data-action="zoom-in" aria-label="Zoom in" disabled>+</button>
-          <button type="button" data-action="auto" aria-pressed="false" disabled>Auto-rotate</button>
-          <button type="button" data-action="reset" disabled>Reset</button>
-          <button type="button" data-action="help" aria-label="Show viewer help" aria-haspopup="dialog" disabled>?</button>
+        <div class="object-viewer__controls" role="toolbar" aria-label="Viewer controls">
+          <button type="button" data-action="nav-ball" aria-label="Nav ball" title="Nav ball (N)" aria-pressed="false" disabled><span>Nav</span><span>ball</span></button>
+          <button type="button" data-action="zoom-out" aria-label="Zoom out" title="Zoom out" disabled>-</button>
+          <button type="button" data-action="zoom-in" aria-label="Zoom in" title="Zoom in" disabled>+</button>
+          <button type="button" data-action="auto" aria-label="Auto-rotate" title="Auto-rotate (Space)" aria-pressed="false" disabled><span>Auto</span><span>rotate</span></button>
+          <button type="button" data-action="reset" aria-label="Reset view" title="Reset view (Home)" disabled><span>Reset</span><span>view</span></button>
+          <button type="button" data-action="help" aria-label="Show viewer help" title="Viewer help" aria-haspopup="dialog" disabled>?</button>
         </div>
       </div>
     </section>
@@ -143,6 +143,6 @@
     <button type="button" data-action="help-close">Close</button>
   </dialog>
 
-  <script type="module" src="./app.js?v=79a8f742e81b"></script>
+  <script type="module" src="./app.js?v=2d1ff6f8f2ac"></script>
 </body>
 </html>

@@ -771,6 +771,191 @@ body {
   font-size: 0.8rem;
 }
 
+*,
+*::before,
+*::after {
+  border-radius: 0 !important;
+}
+
+.layer-panel,
+.object-viewer.layered-viewer,
+.layered-viewer__figures,
+#viewer-help-dialog,
+.project-index,
+.layered-viewer__annotation,
+.layered-viewer__annotation-dot,
+.layer-swatch,
+.object-viewer__navball {
+  box-shadow: none;
+}
+
+.layer-panel__projects {
+  border-left: 0;
+  border-right: 0;
+  border-top: 0;
+  border-bottom: 1px solid #c7d3db;
+  background: #f8fafb;
+}
+
+.layer-panel__tabs {
+  gap: 0;
+  border: 1px solid #c7d3db;
+}
+
+.layer-panel__tabs button {
+  flex: 1 1 0;
+  justify-content: center;
+  border: 0;
+  border-right: 1px solid #c7d3db;
+  background: #ffffff;
+}
+
+.layer-panel__tabs button:last-child {
+  border-right: 0;
+}
+
+.layer-panel__tabs button span {
+  border-radius: 0;
+}
+
+.preset-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-auto-rows: minmax(2.2rem, auto);
+  gap: 0;
+  border-top: 1px solid #c7d3db;
+  border-left: 1px solid #c7d3db;
+}
+
+.preset-grid button {
+  width: 100%;
+  min-width: 0;
+  border: 0;
+  border-right: 1px solid #c7d3db;
+  border-bottom: 1px solid #c7d3db;
+  background: #f8fafb;
+}
+
+.selection-info {
+  box-shadow: none;
+}
+
+.layer-panel__gallery-grid {
+  gap: 0;
+  border-top: 1px solid #cbd6dd;
+  border-left: 1px solid #cbd6dd;
+}
+
+.layer-panel__gallery-card {
+  border: 0;
+  border-right: 1px solid #cbd6dd;
+  border-bottom: 1px solid #cbd6dd;
+}
+
+.object-viewer__controls {
+  left: 0.5rem;
+  right: auto;
+  top: 25%;
+  bottom: auto;
+  transform: translateY(-50%);
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  gap: 0;
+  width: 4.75rem;
+  max-width: calc(100% - 1rem);
+  overflow: visible;
+  border: 1px solid #aab4bd;
+  background: #f8fafb;
+}
+
+.object-viewer__controls button {
+  flex: 0 0 auto;
+  width: 100%;
+  min-height: 2.35rem;
+  padding: 0.3rem 0.2rem;
+  border: 0;
+  border-bottom: 1px solid #aab4bd;
+  background: transparent;
+  font-size: 0.68rem;
+  font-weight: 650;
+  line-height: 1.05;
+  text-align: center;
+  white-space: nowrap;
+}
+
+.object-viewer__controls button span {
+  display: block;
+}
+
+.object-viewer__controls button:last-child {
+  border-bottom: 0;
+}
+
+.object-viewer__controls button[data-action="zoom-out"],
+.object-viewer__controls button[data-action="zoom-in"],
+.object-viewer__controls button[data-action="help"] {
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.object-viewer__controls button[data-action="help"] {
+  min-width: 0;
+  padding: 0.3rem 0.25rem;
+  text-align: center;
+}
+
+.object-viewer__status,
+.object-viewer__error {
+  border-radius: 0;
+}
+
+.layered-viewer__figures {
+  top: 0;
+  right: 0;
+  border-radius: 0;
+}
+
+.layered-viewer__figures-actions {
+  gap: 0;
+  border: 1px solid #c5d1d9;
+}
+
+.layered-viewer__figures-header button {
+  border: 0;
+  border-right: 1px solid #c5d1d9;
+  background: #f8fafb;
+}
+
+.layered-viewer__figures-header button:last-child {
+  border-right: 0;
+}
+
+.layered-viewer__figure-image {
+  border-radius: 0;
+}
+
+#viewer-help-dialog button {
+  display: block;
+  width: 100%;
+}
+
+.project-index__grid {
+  gap: 0;
+  border-top: 1px solid #c7d3db;
+  border-left: 1px solid #c7d3db;
+}
+
+.project-index__card {
+  border: 0;
+  border-right: 1px solid #c7d3db;
+  border-bottom: 1px solid #c7d3db;
+}
+
+.project-index__error {
+  border-radius: 0;
+}
+
 @media (max-width: 920px) {
   .layered-layout {
     grid-template-columns: 1fr;
